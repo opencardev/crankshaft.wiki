@@ -7,7 +7,7 @@ This is very messy, I hope to clean up this one day, but this is my notes for bu
 
 - http://www.florisdriessen.nl/electronics/getting-qt5-with-opengl-es-20-support-on-raspberry-pi/
 - http://www.tal.org/tutorials/building_qt_5_for_raspberrypi_jessie
-- sudo apt-get build-dep qt5-default
+- sudo apt-get build-dep qt5-default (do not need this, only if you build with X11)
 - sudo apt update; sudo apt install  apt-get install build-essential libfontconfig1-dev libdbus-1-dev libfreetype6-dev libicu-dev libsqlite3-dev libssl-dev libjpeg9-dev libglib2.0-dev  bluez libbluetooth-dev   libasound2-dev pulseaudio libpulse-dev libgstreamer0.10-dev libgstreamer-plugins-base1.0-dev 
 - sudo apt clean 
 - wget https://download.qt.io/official_releases/qt/5.10/5.10.1/single/qt-everywhere-src-5.10.1.tar.xz
@@ -15,6 +15,15 @@ This is very messy, I hope to clean up this one day, but this is my notes for bu
 - pi@elsa:~ $ mkdir build; pi@elsa:~ $ cd build/
 - rpi-update
 - ../qt-everywhere-src-5.10.1/configure -v -opengl es2 -device linux-rasp-pi-g++ -device-option CROSS_COMPILE=/usr/bin/ -opensource -confirm-license -optimized-qmake -reduce-exports -release -nomake examples -no-compile-examples -skip qtwayland -skip qtwebengine -release -ssl -evdev -make libs -prefix /usr/local/qt5 -sysroot / -recheck | tee output
+make -j8 (wait a day for it to cross compile)
+sudo make install
+
+```
+
+
+
+
+```
 
 mkdir code
 cd code
