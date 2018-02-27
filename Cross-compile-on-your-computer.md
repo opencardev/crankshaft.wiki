@@ -2,7 +2,7 @@ First, use Linux :) I'm using Ubuntu artful. Fedora 27 should work too.
 
 Clone this repository.
 
-Edit the `make-crankshaft.sh` file, look for this lines:
+Edit the `make-crankshaft.sh` file, look for this line:
 
     IMAGE_FILE_CUSTOMIZED=crankshaft-${TODAY_EXT}.img
 
@@ -26,7 +26,14 @@ So you have 8GB free for stuff to compile.
 Then look for these lines:
 
     chroot ${TEMP_CHROOT_DIR} /bin/bash /root/customize-image-pi.sh
-    #chroot ${TEMP_CHROOT_DIR} /bin/bash # <-- uncomment this line
+    #chroot ${TEMP_CHROOT_DIR} /bin/bash
+
+Uncomment the second line so it reads:
+
+    chroot ${TEMP_CHROOT_DIR} /bin/bash /root/customize-image-pi.sh
+    chroot ${TEMP_CHROOT_DIR} /bin/bash
+
+So the script will drop you into the shell after it does all of its magic.
 
 Run the script as `sudo`.
 
