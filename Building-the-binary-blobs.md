@@ -40,7 +40,7 @@ Building on: linux-g++ (arm, CPU features: <none>)
 Building for: devices/linux-rasp-pi2-g++ (arm, CPU features: neon)
 Configuration: cross_compile use_gold_linker enable_new_dtags largefile neon precompile_header shared rpath release c++11 c++14 c++1z concurrent dbus reduce_exports release_tools stl
 Build options:
-  Mode ................................... release; optimized tools
+  Mode ................................... release; optimized tools <---
   Optimize release build for size ........ no
   Building shared libraries .............. yes
   Using C++ standard ..................... C++1z
@@ -50,13 +50,13 @@ Build options:
   Using precompiled headers .............. yes
   Using LTCG ............................. no
   Target compiler supports:
-    NEON ................................. yes
+    NEON ................................. yes <---
   Build parts ............................ libs
 
 Qt Gui:
   OpenGL:
     Desktop OpenGL ....................... no
-    OpenGL ES 2.0 ........................ yes
+    OpenGL ES 2.0 ........................ yes <---
     OpenGL ES 3.0 ........................ no
     OpenGL ES 3.1 ........................ no
     OpenGL ES 3.2 ........................ no
@@ -64,16 +64,16 @@ Qt Gui:
   Session Management ..................... yes
 
 Features used by QPA backends:
-  evdev .................................. yes
-  libinput ............................... yes
+  evdev .................................. yes <---
+  libinput ............................... yes <---
   INTEGRITY HID .......................... no
   mtdev .................................. no
   tslib .................................. no
-  xkbcommon-evdev ........................ yes
+  xkbcommon-evdev ........................ yes <---
 
 QPA backends:
   DirectFB ............................... no
-  EGLFS .................................. yes
+  EGLFS .................................. yes <---
   EGLFS details:
     EGLFS OpenWFD ........................ no
     EGLFS i.Mx6 .......................... no
@@ -82,40 +82,40 @@ QPA backends:
     EGLFS EGLDevice ...................... no
     EGLFS GBM ............................ no
     EGLFS Mali ........................... no
-    EGLFS Raspberry Pi ................... yes
+    EGLFS Raspberry Pi ................... yes <---
     EGL on X11 ........................... no
   LinuxFB ................................ yes
-  VNC .................................... yes
+  VNC .................................... yes <---
   Mir client ............................. no
   X11:
     Using system-provided XCB libraries .. no
     EGL on X11 ........................... no
-    Xinput2 .............................. yes
-    XCB XKB .............................. yes
-    XLib ................................. yes
-    XCB render ........................... yes
-    XCB GLX .............................. yes
-    XCB Xlib ............................. yes
+    Xinput2 .............................. yes <---
+    XCB XKB .............................. yes <---
+    XLib ................................. yes <---
+    XCB render ........................... yes <---
+    XCB GLX .............................. yes <---
+    XCB Xlib ............................. yes <---
     Using system-provided xkbcommon ...... no
-    Native painting (experimental) ....... yes
+    Native painting (experimental) ....... yes <---
 
 Qt Wayland Drivers:
   EGL .................................... no
-  Raspberry Pi ........................... yes
+  Raspberry Pi ........................... yes <---
   XComposite EGL ......................... no
   XComposite GLX ......................... no
   DRM EGL ................................ no
   libhybris EGL .......................... no
-Qt Wayland Client ........................ yes
-Qt Wayland Compositor .................... yes
+Qt Wayland Client ........................ yes <---
+Qt Wayland Compositor .................... yes <---
 
 Qt Multimedia:
-  ALSA ................................... yes
-  GStreamer 1.0 .......................... yes
+  ALSA ................................... yes <---
+  GStreamer 1.0 .......................... yes <---
   GStreamer 0.10 ......................... no
-  Video for Linux ........................ yes
+  Video for Linux ........................ yes <---
   OpenAL ................................. no
-  PulseAudio ............................. yes
+  PulseAudio ............................. yes <---
   Resource Policy (libresourceqt5) ....... no
   Windows Audio Services ................. no
   DirectShow ............................. no
