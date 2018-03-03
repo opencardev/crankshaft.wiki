@@ -8,3 +8,7 @@ I try to declare what I want from this project to be, for the near future. If yo
 - It will not be a backup cam.
 - It will not be a dash cam either.
 - It will not play music on its own. It will not have its own media player. If you want something like that, have a look at [this project](https://github.com/viktorgino/headunit-desktop).
+- It will try to be practical first - you may want free VC4 and whatnot, but OMX player and EGL2.0 works right now.
+- It will not support your obscure screen or touchscreen. 
+
+*For now, anything that is not an RPi3B is not supported unless something drastic happens.
