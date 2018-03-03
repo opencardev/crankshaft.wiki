@@ -9,9 +9,10 @@ What it will not be:
 - A replacement for the car stereo in your dash.
 - A retropie/kodi/xbmc system.
 - A backup cam.
-- A dash cam either.
+- A dash cam.
 - A standalone Media/music player. If you want something like that, have a look at [this project](https://github.com/viktorgino/headunit-desktop).
 - A central controller for your car. You would have to fork your project (and I'm totally happy to see/support it with what I know).
+- A money printer for the author.
 
 Things that might be possible in the future, but not right now:
 
@@ -20,7 +21,3 @@ Things that might be possible in the future, but not right now:
 - Bluetooth integration.
 - Custom touchscreens/screen sizes.
 - Custom boards other than the Pi.
-
-Things that are unlikely to be true:
-
-- Commercializing this project.
