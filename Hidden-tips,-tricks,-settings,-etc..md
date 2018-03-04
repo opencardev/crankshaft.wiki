@@ -3,3 +3,5 @@
 - **Flip the screen**: By putting a jumper on GPIO21/Ground (Pin 39-40 - that's the last row of pins), Crankshaft will rotate the screen and reboot. You only need to do this once, then you can take out the jumper.
 
 - **Save the settings**: As Crankshaft is designed as a "plug-n-play" solution, it mostly doesn't need to be configured. But if you want to save the settings or change the system a bit, you could do so by mounting the system read-write. To do so, put a jumper on GPIO4/Ground (Pin 07-09). Beware that as of 03/02/2018, Crankshaft seems to have problems with this workaround.
+
+- **Turn on the Pi with a button**: You can shut down the Pi easily with a touchscreen, but how about turning it on after you shut it down? Solder a momentary switch to the RUN header near the GPIO pin row, and you're good to go!
