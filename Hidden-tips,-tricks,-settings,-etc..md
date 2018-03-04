@@ -1,4 +1,4 @@
-- **Putting the car in park mode**: Press the "car snooze" button on the main interface. It will turn the screen off until you connect the phone again.
+- **Put the car in park mode**: Press the "car snooze" button on the main interface. It will turn the screen off until you connect the phone again. It will drain your battery, so I wouldn't put it in park mode for more than a day or so. In my calculation, it will take about 4 days before the car battery dies if you run a Raspberry Pi with it.
 
 - **Flip the screen**: By putting a jumper on GPIO21/Ground (Pin 39-40 - that's the last row of pins), Crankshaft will rotate the screen and reboot. You only need to do this once, then you can take out the jumper.
 
