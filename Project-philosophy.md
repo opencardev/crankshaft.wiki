@@ -2,22 +2,24 @@ I try to declare what I want from this project to be, for the near future.
 
 - Well-thought introduction of features.
 - Support as many phones as it can.
-- Practicality first. For example, you may want free VC4 and whatnot, but OMX player and EGL2.0 works right now.
+- Be stable and practical to use.
+- Usability as a tradeoff for ideology. For example, some may want to see VC4 drivers, but OMX player and EGL2.0 works right now.
 
-What it will not be:
+Things that are planned in the future, but not considered high priority right now:
+
+- Custom touchscreens/screen sizes.
+- Ham radio/Software-defined radio.
+- ODB-II.
+- Bluetooth integration.
+- Custom boards other than the Pi.
+
+What it will not likely be:
 
 - A replacement for the car stereo in your dash.
 - A retropie/kodi/xbmc system.
 - A backup cam.
 - A dash cam.
 - A standalone Media/music player. If you want something like that, have a look at [this project](https://github.com/viktorgino/headunit-desktop).
-- A central controller for your car. You would have to fork your project (and I'm totally happy to see/support it with what I know).
+- A central controller for your car. You would have to fork to make your own project (and I'm totally happy to see/support any effort with what I know).
 - A money printer for the author.
 
-Things that might be possible in the future, but not right now:
-
-- Ham radio/Software-defined radio.
-- ODB-II.
-- Bluetooth integration.
-- Custom touchscreens/screen sizes.
-- Custom boards other than the Pi.
