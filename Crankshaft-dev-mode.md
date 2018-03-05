@@ -44,4 +44,4 @@ sed -i 's/\/usr\/local\/bin\/autoapp/\/usr\/bin\/xinit/' /etc/systemd/system/aut
 
 Then pull out the dev jumper and restart `sudo reboot`.
 
-This might be automated in the future.
+If this turns out to be an effective way to get HDMI screens to work, it will be automated in the future.
