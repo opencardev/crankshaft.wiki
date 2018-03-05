@@ -20,9 +20,11 @@ To quit dev mode, remove the jumper, then issue `sudo reboot`. It will reboot tw
 Test OpenAuto under X11 (compatibility mode)
 --
 
-First, enable dev mode and log in. Then, issue:
+First, enable dev mode and log in. Plug a network cable in the back of the pi. Then, issue:
 
 ```
+sudo apt update
+
 sudo apt -y install xserver-xorg xterm xinit
 
 # if you're on SSH, you need to do this command next, otherwise skip
