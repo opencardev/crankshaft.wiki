@@ -42,6 +42,6 @@ If it does, then you need to make it start in X11 compat mode by default, type i
 sed -i 's/\/usr\/local\/bin\/autoapp/\/usr\/bin\/xinit/' /etc/systemd/system/autoapp.service
 ```
 
-Then try restarting and if that works, pull out the dev jumper and restart.
+Then pull out the dev jumper and restart `sudo reboot`.
 
 This might be automated in the future.
