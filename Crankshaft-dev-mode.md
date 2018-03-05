@@ -17,7 +17,7 @@ To quit dev mode, remove the jumper, then issue `sudo reboot`. It will reboot tw
 - It will enable the OpenSSH daemon. Plug a wired connection in, and you can SSH into the system (on Mac & Linux, `ssh pi@crankshaft`, on Windows, use PuTTY).
 - Note: Every time you enable dev mode, it will generate a new key. When you SSH in, your computer might warn you about changed host signatures - that's OK. Just remove the old sigs so it doesn't complain anymore.
 
-Test app under X11 (compatibility mode)
+Test OpenAuto under X11 (compatibility mode)
 --
 
 First, enable dev mode and log in. Then, issue:
