@@ -2,7 +2,7 @@
 
 - **Flip the screen**: By putting a jumper on GPIO21/Ground (Pin 39-40 - that's the last row of pins), Crankshaft will rotate the screen and reboot. You only need to do this once, then you can take out the jumper.
 
-- **Development mode**: As Crankshaft is designed as a "plug-n-play" solution, it mostly doesn't need to be configured. But if you want to save the settings or change the system a bit, you could do so by starting it in dev mode. It will not start the head unit app automatically until you ask it to (issue `sudo systemctl start autoapp`). To enable dev mode, put a jumper on GPIO4/Ground (Pin 07-09). Dev mode will be available as a feature starting on image 2018-03-05 on.
+- **Development mode**: As Crankshaft is designed as a "plug-n-play" solution, it mostly doesn't need to be configured. But if you want to save the settings or change the system, you could do so by [starting it in dev mode](https://github.com/htruong/crankshaft/wiki/Crankshaft-dev-mode).
 
 - **Turn on the Pi with a button**: You can shut down the Pi easily with a touchscreen, but how about turning it on after you shut it down? Solder a momentary switch to the RUN header near the GPIO pin row, and you're good to go!
 
