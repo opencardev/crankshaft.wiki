@@ -17,17 +17,16 @@ To quit dev mode, remove the jumper, then issue `sudo reboot`. It will reboot tw
 - It will enable the OpenSSH daemon. Plug a wired connection in, and you can SSH into the system (on Mac & Linux, `ssh pi@crankshaft`, on Windows, use PuTTY).
 - Note: Every time you enable dev mode, it will generate a new key. When you SSH in, your computer might warn you about changed host signatures - that's OK. Just remove the old sigs so it doesn't complain anymore.
 
-Test OpenAuto under X11 (compatibility mode)
+Run OpenAuto under X11 (compatibility mode)
 --
 
-First, enable dev mode and log in. Plug a network cable in the back of the pi. Then, issue:
+First, enable dev mode and log in. Plug a network cable into the back of the pi. Then, issue:
 
 ```
 sudo apt update
 
 sudo apt -y install xserver-xorg xterm xinit
 
-# if you're on SSH, you need to do this command next, otherwise skip
 echo "allowed_users=anybody" > /etc/X11/Xwrapper.config
 
 echo "exec autoapp --platform xcb" > ~/.xinitrc
