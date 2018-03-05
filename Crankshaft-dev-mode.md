@@ -23,8 +23,7 @@ Enable dev mode. Issue:
 sudo apt -y install xserver-xorg xterm xinit
 
 # if you're on SSH, you need to do this command next, otherwise skip
-# choose "Anybody"
-sudo dpkg-reconfigure xserver-xorg-legacy
+echo "allowed_users=anybody" > /etc/X11/Xwrapper.config
 
 echo "exec autoapp --platform xcb" > ~/.xinitrc
 
