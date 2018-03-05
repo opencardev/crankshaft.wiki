@@ -13,7 +13,7 @@ To quit dev mode, remove the jumper, then issue `sudo reboot`. It will reboot tw
 
 - It will enable network services that are normally not enabled.
 - It will mount the system in the read-write mode so your changes are saved.
-- It will not start the head unit app automatically until you ask it to (issue `sudo systemctl start autoapp`). 
+- It will not start the head unit app automatically until you ask it to (issue `sudo systemctl start autoapp.service`). 
 - It will enable the OpenSSH daemon. Plug a wired connection in, and you can SSH into the system (on Mac & Linux, `ssh pi@crankshaft`, on Windows, use PuTTY).
 - Note: Every time you enable dev mode, it will generate a new key. When you SSH in, your computer might warn you about changed host signatures - that's OK. Just remove the old sigs so it doesn't complain anymore.
 
