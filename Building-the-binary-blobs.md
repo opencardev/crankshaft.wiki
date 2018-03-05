@@ -125,7 +125,7 @@ mkdir aasdk-build
 cd  aasdk-build
 cmake ../aasdk
 cd ..
-git clone https://github.com/f1xpl/openauto.git
+git clone https://github.com/htruong/openauto
 cd /opt/vc/src/hello_pi/libs/ilclient
 make
 cd /home/pi/code
@@ -133,3 +133,5 @@ mkdir openauto-build/
 cmake -DCMAKE_BUILD_TYPE=Release -DRPI3_BUILD=TRUE -DAASDK_INCLUDE_DIRS="/home/pi/code/aasdk/include" -DAASDK_LIBRARIES="/home/pi/code/aasdk/lib/libaasdk.so" -DAASDK_PROTO_INCLUDE_DIRS="/home/pi/code/aasdk-build" -DAASDK_PROTO_LIBRARIES="/home/pi/code/aasdk/lib/libaasdk_proto.a"  ../openauto
 
 ```
+
+Note: The forked crankshaft OpenAuto is here: https://github.com/htruong/openauto - My philosophy is to put what I enhanced back to the upstream as much as possible. However, as f1xpl and I may not have the same needs, our copy of OpenAuto might have some minor divergences.
