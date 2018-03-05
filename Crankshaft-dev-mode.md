@@ -7,7 +7,9 @@ To enable dev mode, put a jumper on GPIO4/Ground (Pin 07-09). Then start the sys
 
 To quit dev mode, remove the jumper, then issue `sudo reboot`. It will reboot twice, and you'll be out of dev mode.
 
+- It will enable network, ssh, avahi service that is normally not enabled.
+- It will mount the system in read-write mode so your changes are saved.
 - It will not start the head unit app automatically until you ask it to (issue `sudo systemctl start autoapp`). 
-- It will enable network and sshd. Plug a wired connection in, and you can SSH into the system (on Mac & Linux, `ssh pi@crankshaft`, on Windows, use PuTTY).
+- It will enable network and sshd. Plug a wired connection in, and you can SSH into the system (on Mac & Linux, `ssh pi@crankshaft`, on Windows, use PuTTY). Use default username `pi` and password `raspberry`.
 
 There will be more interesting features regarding the dev mode, check back this page later for more tips and tricks.
