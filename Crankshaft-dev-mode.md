@@ -30,3 +30,5 @@ echo "exec autoapp --platform xcb" > ~/.xinitrc
 
 xinit
 ```
+
+See if that works better for you. If it does, then edit the file `/etc/systemd/system/autoapp.service`. Find the line where it says: `ExecStart=/usr/local/bin/autoapp` and replace it with just `/usr/bin/xinit`. This might be automated in the future.
