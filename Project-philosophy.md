@@ -20,6 +20,7 @@ What it will not likely be:
 - A backup cam.
 - A dash cam.
 - A standalone Media/music player. If you want something like that, have a look at [this project](https://github.com/viktorgino/headunit-desktop).
+- Have it run on an Android tablet. If you want something that runs on a tablet, use [this project](https://play.google.com/store/apps/details?id=gb.xxy.hr&hl=en).
 - A central controller for your car. You would have to fork to make your own project (and I'm totally happy to see/support any effort with what I know).
 - A money printer for the author.
 
