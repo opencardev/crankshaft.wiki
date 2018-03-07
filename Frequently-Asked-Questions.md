@@ -3,6 +3,11 @@ What is the relationship between Crankshaft and OpenAuto?
 
 Crankshaft is like McDonald's, OpenAuto is like the hamburger (or the recipe that makes a hamburger). Crankshaft provides OpenAuto in a nice package like McDonald's sells hamburgers in a reasonable amount of calories. We usually love each other and share resources and ideas. If you want a system that works right now on your Pi 3, get Crankshaft. If you want a system that you can develop new features, test new ideas, then try to clone and compile OpenAuto.
 
+I have a Pi3. How can I test Crankshaft compatibility with my phone before I spend the money to buy the official screen?
+-------------
+
+Write the Crankshaft image. Connect it to an HDMI screen. When you see the black Android with the USB icon, plug your phone in. If you see the interface, Crankshaft is most definitely going to work with your phone.
+
 I see a lightning bolt in the upper right corner.  What is it for?
 -------------
 The lighting bolt comes from the kernel for the pi. It's telling you that it is currently being underpowered.
