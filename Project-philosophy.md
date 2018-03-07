@@ -9,7 +9,7 @@ Things that are planned in the future, but not considered high priority right no
 
 - Custom touchscreens/screen sizes.
 - Ham radio/Software-defined radio.
-- ODB-II.
+- OBD-II.
 - Bluetooth integration.
 - Custom boards other than the Pi.
 
