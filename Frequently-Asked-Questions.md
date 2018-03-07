@@ -6,7 +6,7 @@ Crankshaft is like McDonald's, OpenAuto is like the hamburger (or the recipe tha
 I have a Pi3. How can I test Crankshaft compatibility with my phone before I spend the money to buy the official screen?
 -------------
 
-Write the Crankshaft image on a microSD card. Connect the Pi to an HDMI monitor. When you see the black Android with the USB icon, plug your phone in. If you see the Android Auto interface displayed on the HDMI monitor, Crankshaft is most definitely going to work with your phone. You can't control the mouse cursor now, but the official screen will take care of that.
+Write the Crankshaft image on a microSD card. Connect the Pi to an HDMI monitor. When you see the black Android with the USB icon, plug your phone in. If you see the Android Auto interface displayed on the HDMI monitor, Crankshaft is extremely likely going to work with your phone. You can't control the mouse cursor now, but the official screen will take care of that problem.
 
 I see a lightning bolt in the upper right corner.  What is it for?
 -------------
