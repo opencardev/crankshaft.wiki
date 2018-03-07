@@ -1,3 +1,8 @@
+What is the relationship between Crankshaft and OpenAuto?
+-------------
+
+Crankshaft is like McDonald's, OpenAuto is like the hamburger (or the recipe that makes a hamburger). Crankshaft provides OpenAuto in a nice package like McDonald's sells hamburgers in a reasonable amount of calories. We usually love each other and share resources and ideas. If you want a system that works right now on your Pi 3, get Crankshaft. If you want a system that you can develop new features, test new ideas, then try to clone and compile OpenAuto.
+
 I see a lightning bolt in the upper right corner.  What is it for?
 -------------
 The lighting bolt comes from the kernel for the pi. It's telling you that it is currently being underpowered.
@@ -14,4 +19,12 @@ of Android Auto are as follows:
 
 I want to run this on an Android tablet...
 ------------
-Use [this program: Android Auto Head Unit Emulator](https://play.google.com/store/apps/details?id=gb.xxy.hr&hl=en) :).
+Say no more. Use [this program: Android Auto Head Unit Emulator](https://play.google.com/store/apps/details?id=gb.xxy.hr&hl=en) :).
+
+I want feature X, Y, Z...
+------------
+
+The distro is in an early stage of development, so certain things are more prioritized than others. For example, if possible, bugs get prioritized over enhancements. Earlier milestone bugs are prioritized over others when possible. To see in general what the developer(s) are prioritizing, please see the [philosophy](https://github.com/htruong/crankshaft/wiki/Project-philosophy) page. 
+
+Personally, Huan is currently writing his thesis so he might get extremely busy and none of the things that he promised to do might happen at a reasonable time at all. However, this project is hoping to get to a point that anyone can build the system automatically, so Huan can step down from being the dictator to release new versions of Crankshaft.
+
