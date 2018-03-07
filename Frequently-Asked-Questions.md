@@ -1,7 +1,7 @@
 What is the relationship between Crankshaft and OpenAuto?
 -------------
 
-Crankshaft is like McDonald's, OpenAuto is like the hamburger (or the recipe that makes a hamburger). Crankshaft provides OpenAuto in a nice package like McDonald's sells hamburgers in a reasonable amount of calories. We usually love each other and share resources and ideas. If you want a system that works right now on your Pi 3, get Crankshaft. If you want a system that you can develop new features, test new ideas, then try to clone and compile OpenAuto.
+Crankshaft is like McDonald's, OpenAuto is like the hamburger (or the recipe that makes a hamburger). Crankshaft provides OpenAuto in a nice package like McDonald's sells hamburgers in a reasonable amount of calories. We usually _in an open relationship_ with each other and share resources and ideas. If you want a system that works right now on your Pi 3, get Crankshaft. If you want a system that you can develop new features, test new ideas, then try to clone and compile OpenAuto.
 
 I have a Pi3. How can I test Crankshaft compatibility with my phone before I spend the money to buy the official screen?
 -------------
