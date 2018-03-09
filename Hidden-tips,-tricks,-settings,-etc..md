@@ -8,4 +8,7 @@
 
 - **Minimize janking/stuttering**: I am still unsure what exactly causes the screen to stutter. To minimize the stuttering, don't make it draw maps (switch to any other tab other than maps).
 
-- **OK Google**: OK Google works, buy a microphone [like this](https://www.amazon.com/gp/product/B072Q2GH99/) and plug in the USB port of the Pi.
+OK Google
+--
+
+**OK Google** works, you need to buy a microphone [like this](https://www.amazon.com/gp/product/B072Q2GH99/) and plug in the USB port of the Pi. The linked microphone is not an affiliated link, it's just a cheap basic microphone that has a long wire and has been verified to work with Crankshaft.
