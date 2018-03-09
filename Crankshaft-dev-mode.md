@@ -27,10 +27,6 @@ sudo apt update
 
 sudo apt -y install xserver-xorg xterm xinit
 
-sudo su 
-
-# at this point you will see the prompt having the # sign
-
 sudo sh -c 'echo "allowed_users=anybody" > /etc/X11/Xwrapper.config'
 
 sudo sh -c 'echo "exec autoapp --platform xcb" > ~/.xinitrc'
