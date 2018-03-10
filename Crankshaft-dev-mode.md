@@ -17,33 +17,9 @@ To quit dev mode, remove the jumper, then issue `sudo reboot`. It will reboot tw
 - It will enable the OpenSSH daemon. Plug a wired connection in, and you can SSH into the system (on Mac & Linux, `ssh pi@crankshaft`, on Windows, use PuTTY).
 - Note: Every time you enable dev mode, it will generate a new key. When you SSH in, your computer might warn you about changed host signatures - that's OK. Just remove the old sigs so it doesn't complain anymore.
 
-Run OpenAuto under X11 (compatibility mode)
+Run OpenAuto under X11
 --
 
-First, enable dev mode and log in. Plug a network cable into the back of the pi. Then, issue:
+If you use a custom screen or touch layer, it probably will have a better chance to work if you use X11. From image alpha 0.1.7 2018-03-10 on, if you want to start OpenAuto under X11, put a jumper on GPIO26-Ground (that the two pins next to each other at the very end of the first row). 
 
-```
-sudo apt update
-
-sudo apt -y install xserver-xorg xterm xinit
-
-sudo sh -c 'echo "allowed_users=anybody" > /etc/X11/Xwrapper.config'
-
-sudo sh -c 'echo "exec autoapp --platform xcb" > ~/.xinitrc'
-
-
-
-xinit
-```
-
-See if that works better for you. 
-
-If it does, then you need to make it start in X11 compat mode by default, type in
-
-```
-sudo sed -i 's/\/local\/bin\/autoapp/\/bin\/xinit/' /etc/systemd/system/autoapp.service
-```
-
-Then pull out the dev jumper and restart `sudo reboot`.
-
-If this turns out to be an effective way to get HDMI screens to work, it will be automated in the future.
+You don't need to worry about activating the dev mode.
