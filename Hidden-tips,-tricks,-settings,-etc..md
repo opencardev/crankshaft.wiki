@@ -16,7 +16,12 @@ You can shut down the Pi easily with a touchscreen, but how about turning it on 
 
 Minimize janking/stuttering
 --
-I am still unsure what exactly causes the screen to stutter. To minimize the stuttering, don't make it draw maps (switch to any other tab other than maps).
+I am still unsure what exactly causes the screen to stutter. To minimize the stuttering, don't make it draw maps (switch to any other tab other than maps). This is a high-priority bug and will be investigated seriously.
+
+Customize Crankshaft: Use a wallpaper!
+--
+
+[Yes we can!](https://github.com/htruong/crankshaft/wiki/Customizing-Crankshaft).
 
 OK Google
 --
