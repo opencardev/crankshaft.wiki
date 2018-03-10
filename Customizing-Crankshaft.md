@@ -1,4 +1,4 @@
 Wallpaper 💖
 --
 
-From image 2018-03-09 on, to use a wallpaper for the "plug the phone in" screen, simply put a PNG file named `wallpaper.png` (it might be case sensitive, the `.png` is lowercase, be careful) to the `boot` partition. If you use Windows, that's the one that shows up on your computer. Just drag the PNG file in.
+From image 2018-03-09 on, to use a wallpaper for the "plug the phone in" screen, simply put a PNG file named `wallpaper.png` (it might be case sensitive, the `.png` is lowercase, be careful) to the `boot` partition. If you use Windows, that's the one that shows up on your computer when you plug the SD card in the computer. Just drag the PNG file onto the drive. Enjoy your beautiful car screen :)
