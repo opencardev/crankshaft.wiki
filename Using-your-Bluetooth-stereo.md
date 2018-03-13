@@ -12,9 +12,9 @@ There are four audio channels that your phone talks to an Android Auto:
 3. Speech output (navigation, messages readouts)
 4. Notification output
 
-From my experiment, it is not possible to avoid taking 1 & 4, but it is possible for an Android Auto head unit to avoid taking 2 & 3.
+From my experiment, it is not possible for the Pi to avoid taking the 1 & 4 channel, but it is possible for it to avoid taking the 2 & 3 channel.
 
-From image 0.1.8 on, you can expect to be able to deregister the Pi from taking over 2 & 3 Path. Go to settings (the cog) --> Audio, and uncheck both choices. 
+To do it, just pair with your Bluetooth stereo as usual. Deregister the Pi from taking over 2 & 3 Path. Go to Settings (the cog) --> Audio, and uncheck both choices. Press save. There you have it.
 
 If your Android Auto app gives you error #2, then your phone doesn't like it. There is nothing we could do at this point -- sorry! However, it seems like Pixel and Nexus phones have better luck than Xiaomi phones. 
 
