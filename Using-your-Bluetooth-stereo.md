@@ -14,4 +14,8 @@ There are four audio channels that your phone talks to an Android Auto:
 
 From my experiment, it is not possible to avoid taking 1 & 4, but it is possible for an Android Auto head unit to avoid taking 2 & 3.
 
-From image 0.1.8 on, you can expect to be able to deregister the Pi from taking over 2 & 3 Path. Go to settings and uncheck both choices. If your Android Auto app gives you error #2, then your phone doesn't like it. There is nothing we could do at this point -- sorry! However, it seems like Pixel and Nexus phones have better luck than Xiaomi phones. Anyone working for Google, if you are reading this, can you lift the limitation of the head unit not taking over audio channels? Thanks a lot!
+From image 0.1.8 on, you can expect to be able to deregister the Pi from taking over 2 & 3 Path. Go to settings (the cog) --> Audio, and uncheck both choices. 
+
+If your Android Auto app gives you error #2, then your phone doesn't like it. There is nothing we could do at this point -- sorry! However, it seems like Pixel and Nexus phones have better luck than Xiaomi phones. 
+
+Anyone working for Google, if you are reading this, can you lift the limitation of the head unit not taking over audio channels? Thanks a lot!
