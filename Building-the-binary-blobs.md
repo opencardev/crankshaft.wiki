@@ -121,7 +121,7 @@ Qt Multimedia:
 Building OpenAuto
 --
 
-Note: You should build aasdk and OpenAuto on your Pi. For some reason cross compiling will cause performance issues.
+Note: You should build aasdk and OpenAuto on your Pi. For some reason cross compiling will cause performance issues. Refer to this if you have difficulties: https://github.com/novaspirit/androidauto_rpi_install/blob/master/install.sh (You don't need the first line of apt-get stuff, use the apt-get I suggested down here.)
 
 ```
 
