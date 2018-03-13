@@ -115,6 +115,8 @@ Qt Multimedia:
 ```
 
 
+Note: You should build this on your Pi. For some reason cross compiling will cause performance issues.
+
 ```
 
 mkdir code
