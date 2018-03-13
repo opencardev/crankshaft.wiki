@@ -115,7 +115,7 @@ Qt Multimedia:
 ```
 
 
-Note: You should build this on your Pi. For some reason cross compiling will cause performance issues.
+Note: You should build aasdk and OpenAuto on your Pi. For some reason cross compiling will cause performance issues.
 
 ```
 
