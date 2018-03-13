@@ -17,9 +17,16 @@ To quit dev mode, remove the jumper, then issue `sudo reboot`. It will reboot tw
 - It will enable the OpenSSH daemon. Plug a wired connection in, and you can SSH into the system (on Mac & Linux, `ssh pi@crankshaft`, on Windows, use PuTTY).
 - Note: Every time you enable dev mode, it will generate a new key. When you SSH in, your computer might warn you about changed host signatures - that's OK. Just remove the old sigs so it doesn't complain anymore.
 
+
+Building OpenAuto in dev mode
+--
+
+Yes you can: See here - https://github.com/htruong/crankshaft/wiki/Building-the-binary-blobs#building-openauto
+
+
 Run OpenAuto under X11
 --
 
 If you use a custom screen or touch layer, it probably will have a better chance to work if you use X11. From image alpha 0.1.7 2018-03-10 on, if you want to start OpenAuto under X11, put a jumper on GPIO26-Ground (that the two pins next to each other at the very end of the first row). 
 
-You don't need to worry about activating the dev mode.
+You don't need to worry about activating the dev mode or anything, just do this and it will boot into X11.
