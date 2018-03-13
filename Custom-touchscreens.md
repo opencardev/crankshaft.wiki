@@ -1,0 +1,1 @@
+If you use a custom screen or touch layer, it probably will have a better chance to work if you use X11. From image alpha 0.1.7 2018-03-10 on, if you want to start OpenAuto under X11, put a jumper on GPIO26-Ground (that the two pins next to each other at the very end of the first row). 
