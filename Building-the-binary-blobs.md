@@ -1,3 +1,6 @@
+Building Qt 5 with Open GL ES
+--
+
 This is very messy, I hope to clean up this one day, but this is my notes for building the binary blobs. I just paste here everything I did to build the software, especially the OpenGL ES2-enabled Qt5.
 
 
@@ -114,6 +117,9 @@ Qt Multimedia:
 
 ```
 
+
+Building OpenAuto
+--
 
 Note: You should build aasdk and OpenAuto on your Pi. For some reason cross compiling will cause performance issues.
 
