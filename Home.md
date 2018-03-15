@@ -15,6 +15,6 @@ There will be pre-alpha versions, 2 alpha versions, 2 beta versions, 2 release-c
 
 - Beta versions will have version numbers 0.7->0.8. Beta versions will guarantee functionality and compatibility and upgradability. It will also offer a full reproducible build environment.
 
-- Release-candidates will stop integrating new features to perfect remaining bugs, and hopefully offers some ability for the packages to be installed as a standalone on a vanilla Raspbian environment.
+- Release-candidates will have version number 0.9. We will stop integrating new features to perfect remaining bugs, and hopefully offers some ability for the packages to be installed as a standalone on a vanilla Raspbian environment.
 
 - Release 1.0 will hopefully be regarded as a stable version that we can offer to anyone with a reasonable expectation of functionality and compatibility.
