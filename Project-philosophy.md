@@ -3,7 +3,8 @@ I try to declare what I want from this project to be, for the near future.
 - Well-thought introduction of features.
 - Support as many phones as it can.
 - Be stable and practical to use.
-- Usability as a tradeoff for ideology. For example, some may want to see VC4 drivers, but OMX player and EGL2.0 works right now.
+- Usability as a temporary tradeoff for ideology when there is no viable alternative choices. \
+  For example, some may want to see free VC4 drivers, but OMX player and EGL2.0 works right now.
 
 Things that are planned in the future, but not considered high priority right now:
 
