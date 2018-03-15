@@ -1,10 +1,12 @@
-I try to declare what I want from this project to be, for the near future.
+I try to declare what I want from this project, for the near future.
 
 - Well-thought introduction of features.
 - Support as many phones as it can.
 - Be stable and practical to use.
-- Usability as a temporary tradeoff for ideology when there is no viable alternative choices. \
+- Usability as a temporary tradeoff for ideology when there are no viable alternative choices. \
   For example, some may want to see free VC4 drivers, but OMX player and EGL2.0 works right now.
+- Finally, the project is a social experiment of the author instead of being a venture capital: \
+  A form of expression in individual creativity, social freedom, and sense of belonging.
 
 Things that are planned in the future, but not considered high priority right now:
 
