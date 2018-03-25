@@ -5,7 +5,7 @@ Android Auto in a nutshell
 
 What is an Android Auto head unit, and what does it do? In a nutshell, an Android Auto head unit is just a glorified projector for your phone. 
 
-The head unit does not run apps by itself, it just projects the video/audio and whatever the Android Auto app tells it to. By in large, the head unit has very little control over what the phone wants to do or what apps are running on it. There is no way we can make Skype work, for example, if Android Auto app on your phone doesn't want to allow you to run it.
+The head unit does not run apps by itself, it just projects the video/audio and whatever the Android Auto app tells it to. By in large, the head unit has very little control over what the phone wants to do or what apps are running on it. 
 
 There are two things the Android Auto phone app sends to the head unit: 1, Video 2, Audio. There is one thing the head unit sends back: Touches (and maybe potentially sensory data). 
 
@@ -27,7 +27,7 @@ You'll need the following
 1. Cigarette lighter to USB converter. Get a proper one with high amperage (2 Amp or more). Don't buy the cheap ones at the dollar stores.
 1. USB cable to micro USB to power the Pi.
 1. Some kind of mount for the PI/Touchscreen and maybe even one for the Phone. Several choices are available: [Here](https://www.amazon.com/Case-Official-Raspberry-Touchscreen-Display/dp/B01HV97F64/) or [here](https://www.amazon.com/GeeekPi-Transparent-Official-Raspberry-Touchscreen/dp/B071RD1G78/) or [here](https://www.amazon.com/Raspberry-Pi-7-Inch-Touch-Screen/dp/B01GQFUWIC/).
-1. Stereo or amplifier to play music on car speakers. A [3.5mm male-to-male audio cable](https://www.amazon.com/AmazonBasics-3-5mm-Stereo-Audio-Cable/dp/B00NO73MUQ). Optional [if you could get Bluetooth audio to work](https://github.com/htruong/crankshaft/wiki/Using-your-Bluetooth-stereo).
+1. Stereo or amplifier to play music on car speakers. A [3.5mm male-to-male audio cable](https://www.amazon.com/AmazonBasics-3-5mm-Stereo-Audio-Cable/dp/B00NO73MUQ). The audio cable is optional [if you could get Bluetooth audio to work](https://github.com/htruong/crankshaft/wiki/Using-your-Bluetooth-stereo).
 1. [If you want OK Google to work](https://github.com/htruong/crankshaft/wiki/Hidden-tips,-tricks,-settings,-etc.#ok-google), you need to buy a USB microphone. [Here is one](https://www.amazon.com/gp/product/B072Q2GH99/).
 
 All the links above on Amazon are not affiliated and are linked for reference only. You are encouraged to search for better prices elsewhere and buy at local stores to support their businesses. Usually, MicroCenter has better prices on at least the Pi and the touchscreen.
