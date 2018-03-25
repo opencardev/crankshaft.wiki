@@ -1,6 +1,6 @@
 This guide is still being actively worked on, especially on the assemble the hardware section and the video, so check back often if you have difficulties.
 
-Understanding Android Auto at a higher level
+Android Auto in a nutshell
 --
 
 What is an Android Auto head unit, and what does it do? In a nutshell, an Android Auto head unit is just a glorified projector for your phone. 
