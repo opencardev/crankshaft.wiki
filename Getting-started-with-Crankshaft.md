@@ -22,17 +22,13 @@ All the links above on Amazon are not affiliated and are linked for reference on
 If you buy on Amazon, I would encourage you to use http://smile.amazon.com and select a charity of your choice (Free Software Foundation/FSF and Electronic Frontier Foundation/EFF are what I recommend you to donate to).
 
 
-Assembly guide
---
-
-Coming soon!
-
 Video
 --
 
-[A good video](https://www.youtube.com/watch?v=Q9gHsR4foLM).
+[A good video](https://www.youtube.com/watch?v=Q9gHsR4foLM). More videos are coming soon!
 
 Credits
 -- 
 
-Thanks to https://www.reddit.com/user/Khyl
+Thanks to https://www.reddit.com/user/Khyl for the materials list. Thanks to ETA PRIME/Youtube for the video.
+
