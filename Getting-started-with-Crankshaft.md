@@ -1,3 +1,5 @@
+This guide is still being actively worked on, especially on the assemble the hardware section and the video, so check back often if you have difficulties.
+
 Hardware you'll need
 --
 
