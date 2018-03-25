@@ -1,7 +1,10 @@
 Hardware you'll need
 --
 
-You'll need the following:
+You'll need the following
+
+https://user-images.githubusercontent.com/146489/37870552-e20619ca-2fa6-11e8-8590-584724c83a6c.jpg
+
 
 1. Raspberry Pi 2B or 3B: 3B has built-in WLAN and Bluetooth. [Don't get the 3B+ yet, wait for confirmations it's not worse than the 3B in terms of power consumption](https://www.reddit.com/r/crankshaft/comments/84d4m3/happy_pi_day_a_word_about_the_pi_3b/).
 1. A microSD card that is 4GB or larger. Samsung branded ones (the EVO line) and Sandisk ones are great.
