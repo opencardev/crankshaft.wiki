@@ -16,6 +16,11 @@ You'll need the following:
 
 All the links above on Amazon are not affiliated and are linked for reference only. You are encouraged to search for better prices elsewhere and buy at local stores to support their businesses. Usually, MicroCenter has better prices on at least the Pi and the touchscreen.
 
+Assembly guide
+--
+
+Coming soon!
+
 Video
 --
 
