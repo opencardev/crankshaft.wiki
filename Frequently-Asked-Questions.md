@@ -1,7 +1,7 @@
 What is the relationship between Crankshaft and OpenAuto?
 -------------
 
-OpenAuto is the heart of Crankshaft and makes everything possible. Crankshaft makes it easy for newcomers.
+OpenAuto is the heart of Crankshaft, the very core software that makes Android Auto communicates with the Pi, and makes everything possible. Crankshaft is a layer on top of OpenAuto and Crankshaft makes it easy for newcomers so you don't have to worry about compiling and tweaking your Raspberry Pi to make OpenAuto work well.
 
 If you want a system that works right now on your Pi 3, get Crankshaft. If you want a system that you can develop new features, test new ideas, then try to clone and compile OpenAuto.
 
