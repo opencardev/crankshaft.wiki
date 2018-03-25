@@ -3,7 +3,7 @@ This guide is still being actively worked on, especially on the assemble the har
 Understanding Android Auto at a higher level
 --
 
-In a nutshell, an Android Auto head unit is just a glorified projector for your phone. 
+What is an Android Auto head unit, and what does it do? In a nutshell, an Android Auto head unit is just a glorified projector for your phone. 
 
 The head unit does not run apps by itself, it just projects the video/audio and whatever the Android Auto app tells it to. By in large, the head unit has very little control over what the phone wants to do or what apps are running on it. There is no way we can make Skype work, for example, if Android Auto app on your phone doesn't want to allow you to run it.
 
