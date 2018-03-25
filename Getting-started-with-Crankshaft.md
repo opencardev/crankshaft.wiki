@@ -22,6 +22,20 @@ All the links above on Amazon are not affiliated and are linked for reference on
 If you buy on Amazon, I would encourage you to use http://smile.amazon.com and select a charity of your choice (If you don't have one in mind, please consider Free Software Foundation/FSF and Electronic Frontier Foundation/EFF).
 
 
+Assemble the hardware
+--
+
+If you're confused with the touchscreen, [there is a guide here you can follow](https://thepihut.com/blogs/raspberry-pi-tutorials/45295044-raspberry-pi-7-touch-screen-assembly-guide).
+
+Write Crankshaft to your SD card
+--
+
+Go to the [releases](https://github.com/htruong/crankshaft/releases) section of Crankshaft and download the 500MB-or-so ZIP file to your computer.
+
+Caveat: You can't drag the Crankshaft Zip file you downloaded to the SD card, it won't work :)
+
+You need a software such as [Etcher](https://etcher.io/) to write the Crankshaft image to the SD card. It will ask you for the image you want to write, give it the ZIP file you downloaded and put the SD card in, then proceed to let Etcher write the image.
+
 Video
 --
 
