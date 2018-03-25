@@ -1,5 +1,14 @@
 This guide is still being actively worked on, especially on the assemble the hardware section and the video, so check back often if you have difficulties.
 
+Understanding Android Auto at a higher level
+--
+
+In a nutshell, an Android Auto head unit is just a glorified projector for your phone. 
+
+The head unit does not run apps by itself, it just projects the video/audio and whatever the Android Auto app tells it to. By in large, the head unit has very little control over what the phone wants to do or what apps are running on it. There is no way we can make Skype work, for example, if Android Auto app on your phone doesn't want to allow you to run it.
+
+There are two things the Android Auto phone app sends to the head unit: 1, Video 2, Audio. There is one thing the head unit sends back: Touches (and maybe potentially sensory data). In a limited sense, the head unit can refuse to help the phone take over: Audio, so the head unit can just be a dumb video projector. [It is especially helpful](https://github.com/htruong/crankshaft/wiki/Using-your-Bluetooth-stereo) in cases you already have a Bluetooth stereo system working the way you like on your car.
+
 Hardware you'll need
 --
 
