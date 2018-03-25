@@ -19,7 +19,7 @@ You'll need the following
 
 All the links above on Amazon are not affiliated and are linked for reference only. You are encouraged to search for better prices elsewhere and buy at local stores to support their businesses. Usually, MicroCenter has better prices on at least the Pi and the touchscreen.
 
-If you buy on Amazon, I would encourage you to use http://smile.amazon.com and select a charity of your choice (Free Software Foundation/FSF and Electronic Frontier Foundation/EFF are what I recommend you to donate to).
+If you buy on Amazon, I would encourage you to use http://smile.amazon.com and select a charity of your choice (If you don't have one in mind, please consider Free Software Foundation/FSF and Electronic Frontier Foundation/EFF).
 
 
 Video
