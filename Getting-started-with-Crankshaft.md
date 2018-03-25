@@ -1,0 +1,27 @@
+Hardware you'll need
+--
+
+You'll need the following:
+
+1. Raspberry Pi 2B or 3B: 3B has built-in WLAN and Bluetooth. [Don't get the 3B+ yet, wait for confirmations it's not worse than the 3B in terms of power consumption](https://www.reddit.com/r/crankshaft/comments/84d4m3/happy_pi_day_a_word_about_the_pi_3b/).
+1. A microSD card that is 4GB or larger. Samsung branded ones (the EVO line) and Sandisk ones are great.
+1. [Raspberry Pi Touchscreen](https://www.amazon.com/Raspberry-Pi-7-Touchscreen-Display/dp/B0153R2A9I/): The original 7" works great and no additional power connection required.
+1. A smartphone running Android 5.0 (Lollipop) or newer version.
+1. USB cable to connect the phone to Pi. 
+1. Cigarette lighter to USB converter. Get a proper one with high amperage (2 Amp or more). Don't buy the cheap ones at the dollar stores.
+1. USB cable to micro USB to power the Pi.
+1. Some kind of mount for the PI/Touchscreen and maybe even one for the Phone. Several choices are available: [Here](https://www.amazon.com/Case-Official-Raspberry-Touchscreen-Display/dp/B01HV97F64/) or [here](https://www.amazon.com/GeeekPi-Transparent-Official-Raspberry-Touchscreen/dp/B071RD1G78/) or [here](https://www.amazon.com/Raspberry-Pi-7-Inch-Touch-Screen/dp/B01GQFUWIC/).
+1. Stereo or amplifier to play music on car speakers. A [3.5mm male-to-male audio cable](https://www.amazon.com/AmazonBasics-3-5mm-Stereo-Audio-Cable/dp/B00NO73MUQ). Optional [if you could get Bluetooth audio to work](https://github.com/htruong/crankshaft/wiki/Using-your-Bluetooth-stereo).
+1. [If you want OK Google to work](https://github.com/htruong/crankshaft/wiki/Hidden-tips,-tricks,-settings,-etc.#ok-google), you need to buy a USB microphone. [Here is one](https://www.amazon.com/gp/product/B072Q2GH99/).
+
+All the links above on Amazon are not affiliated and are linked for reference only. You are encouraged to search for better prices elsewhere and buy at local stores to support their businesses. Usually, MicroCenter has better prices on at least the Pi and the touchscreen.
+
+Video
+--
+
+[A good video](https://www.youtube.com/watch?v=Q9gHsR4foLM).
+
+Credits
+-- 
+
+Thanks to https://www.reddit.com/user/Khyl
