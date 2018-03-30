@@ -13,7 +13,7 @@ Things that are planned in the future, but not considered high priority right no
 - Custom touchscreens/screen sizes.
 - Ham radio/Software-defined radio.
 - OBD-II.
-- Bluetooth integration.
+- Bluetooth integration - [Bluetooth workaround works for most phones right now](https://github.com/htruong/crankshaft/wiki/Using-your-Bluetooth-stereo).
 - Custom boards other than the Pi.
 
 What it will not likely be:
