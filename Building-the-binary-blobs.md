@@ -141,7 +141,7 @@ cd /opt/vc/src/hello_pi/libs/ilclient
 make
 cd /home/pi/code
 mkdir openauto-build/
-cmake -DCMAKE_BUILD_TYPE=Release -DRPI3_BUILD=TRUE -DAASDK_INCLUDE_DIRS="/home/pi/code/aasdk/include" -DAASDK_LIBRARIES="/home/pi/code/aasdk/lib/libaasdk.so" -DAASDK_PROTO_INCLUDE_DIRS="/home/pi/code/aasdk-build" -DAASDK_PROTO_LIBRARIES="/home/pi/code/aasdk/lib/libaasdk_proto.a"  ../openauto
+cmake -DCMAKE_BUILD_TYPE=Release -DRPI3_BUILD=TRUE -DAASDK_INCLUDE_DIRS="/home/pi/code/aasdk/include" -DAASDK_LIBRARIES="/home/pi/code/aasdk/lib/libaasdk.so" -DAASDK_PROTO_INCLUDE_DIRS="/home/pi/code/aasdk-build" -DAASDK_PROTO_LIBRARIES="/home/pi/code/aasdk/lib/libaasdk_proto.so"  ../openauto
 
 ```
 
