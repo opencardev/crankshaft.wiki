@@ -1,7 +1,7 @@
 Working on Bluetooth with native audio paths
 --
 
-TL;DR: Pair your phone directly with your bluetooth stereo. In Crankshaft, go to Settings (the cog) --> Audio, and uncheck both choices for media+speech streams. Press save.
+TL;DR: Pair your phone directly with your Bluetooth stereo. In Crankshaft, go to Settings (the cog) --> Audio, and uncheck both choices for media+speech streams. Press save. Connect phone. If it works, congrats. If your phone doesn't like it, nothing we can do, sorry.
 
 From image 0.2.0 you are able to use your Bluetooth-enabled stereo with Crankshaft (perk: all steering wheel enabled controls as well!). This is a workaround, but seems to work quite well. However, to which degree can you use it depends on your phone. 
 
