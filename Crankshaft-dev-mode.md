@@ -7,6 +7,9 @@ As Crankshaft is designed as a "plug-n-play" solution, it mostly doesn't need to
 
 To enable dev mode, put a jumper on GPIO4/Ground (Pin 07-09). Then start the system, then wait for it to restart. Voila! You're in dev mode. The screen is black! You can now plug a keyboard to type directly or SSH into the system.
 
+
+![](https://user-images.githubusercontent.com/146489/38178795-3f254562-35e8-11e8-852d-e0282f05b9ce.png)
+
 Use default username `pi` and password `raspberry`. 
 
 To quit dev mode, remove the jumper, then issue `sudo reboot`. It will reboot twice, and you'll be out of dev mode.
