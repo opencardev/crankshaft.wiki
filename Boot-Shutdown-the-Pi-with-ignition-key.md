@@ -14,7 +14,7 @@ Use in car:
 If you buy a simple 12 volt relay you can make the PI boot/shutdown triggered by ignition.
 Same like any car stereo works.
 
-You need to connect the coil of the relay to your switched power line (the line wich is powered when ignition is on) and to ground.
+You need to connect the coil of the relay to your switched power line (the line which is powered when ignition is on) and to ground.
 The switch contacts of the relay (normally open) you connect one of it to pin5 and the other to pin6 (GPIO3).
 
 Function:
