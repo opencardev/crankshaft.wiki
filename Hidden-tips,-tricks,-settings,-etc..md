@@ -13,6 +13,7 @@ As Crankshaft is designed as a "plug-n-play" solution, it mostly doesn't need to
 Turn on the Pi with a button
 --
 You can shut down the Pi easily with a touchscreen, but how about turning it on after you shut it down? Solder a momentary switch to the RUN header near the GPIO pin row, and you're good to go!
+Instead of the RUN pin you can use GPIO3(pin5/pin6).Just connect a push button and it wakes up the PI after shutdown.Then you need not to solder.
 
 
 Customize Crankshaft: Use a wallpaper!
