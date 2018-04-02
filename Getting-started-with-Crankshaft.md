@@ -19,7 +19,7 @@ You'll need the following
 ![Getting started materials](https://user-images.githubusercontent.com/146489/37870552-e20619ca-2fa6-11e8-8590-584724c83a6c.jpg)
 
 
-1. Raspberry Pi 2B or 3B: 3B has built-in WLAN and Bluetooth. [Don't get the 3B+ yet, wait for confirmations it's not worse than the 3B in terms of power consumption](https://www.reddit.com/r/crankshaft/comments/84d4m3/happy_pi_day_a_word_about_the_pi_3b/).
+1. Raspberry Pi 2B/3B/3B+: 3B/B+ has built-in WLAN and Bluetooth (might be useful in the future). You can use pretty much any Raspberry Pi except for the Pi 0 which doesn't have the DSI connector.
 1. A microSD card that is 4GB or larger. Samsung branded ones (the EVO line) and Sandisk ones are great.
 1. [Raspberry Pi Touchscreen](https://www.amazon.com/Raspberry-Pi-7-Touchscreen-Display/dp/B0153R2A9I/): The original 7" works great and no additional power connection required.
 1. A smartphone running Android 5.0 (Lollipop) or newer version.
