@@ -27,7 +27,11 @@ https://www.amazon.com/Dorman-88069-Universal-Pin-Relay/dp/B00NF0ICSO/ref=sr_1_1
 
 Above is a link to Amazon but any other 12 volt/5 pin relay will work!
 Relay connectors:
+
 pin 85=   SWITCHED power(ignition)
+
 pin 86=   Ground
+
 pin 30=   GPIO pin5
+
 pin 87a=  GPIO pin6
