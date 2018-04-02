@@ -1,7 +1,7 @@
 Screen orientation
 --
 
-Put a jumper on GPIO21/Ground (Pin 39-40 - that's the last row of pins), then restart the system, Crankshaft will flip the screen for you :)
+Put a jumper on GPIO21/Ground (Pin 39-40 - that's the last row of pins), then restart the system, Crankshaft will flip the screen for you. See illustration below.
 
 
 Custom touchscreen
@@ -11,6 +11,8 @@ If you use a custom screen or touch layer, it probably will have a better chance
 
 To check if you're really in X11, press the cursor button or press space bar once when you're in the interface. If the cursor shows up black, you're in X11. If it's white, you're in OpenGL ES.
 
+Visual guide
+--
 
 Refer to the image below if you're confused
 
