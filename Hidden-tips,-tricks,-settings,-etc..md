@@ -4,7 +4,7 @@ Press the "car snooze" button on the main interface. It will turn the screen off
 
 Flip the screen
 --
-By putting a jumper on GPIO21/Ground (Pin 39-40 - that's the last row of pins), Crankshaft will rotate the screen and reboot. You only need to do this once at boot time, then you can take out the jumper.
+By putting a jumper on [GPIO21/Ground (Pin 39-40 - that's the last row of pins)](https://github.com/htruong/crankshaft/wiki/Custom-touchscreens), Crankshaft will rotate the screen and reboot. You only need to do this once at boot time, then you can take out the jumper.
 
 Development mode
 --
