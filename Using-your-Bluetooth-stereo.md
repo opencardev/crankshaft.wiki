@@ -5,7 +5,7 @@ TL;DR: Pair your phone directly with your Bluetooth stereo. In Crankshaft, go to
 
 **The long version**: From image 0.2.0 you are able to use your Bluetooth-enabled stereo with Crankshaft (perk: all steering wheel enabled controls as well!). This is a workaround, but seems to work quite well. However, to which degree can you use it depends on your phone. 
 
-**What is native audio paths**: Normally when you connect your stereo to the Pi (or any Android Auto head unit), the head unit will take over the phone's audio output. This is a good assumption because traditional Android Auto head units are always also amplifiers in the car. In the Pi case though, it actually has a worse DAC than what you'll be able to achieve by just plugging in your phone to your stereo or connecting to it via Bluetooth. I call it "native audio path" (vs "Android Auto path"). In other words, you have the ability to ask the Raspberry Pi to be just a dumb projector for video, but it will (mostly) not interfere with the audio.
+**What is native audio paths**: Normally when you connect your phone to the Pi (or to any Android Auto head unit), the head unit will take over the phone's audio output. This is a good assumption because traditional Android Auto head units are always also amplifiers in the car. In the Pi case though, it actually has a worse DAC than what you'll be able to achieve by just plugging in your phone to your stereo or connecting to it via Bluetooth. I call it "native audio path" (vs "Android Auto path"). In other words, you have the ability to ask the Raspberry Pi to be just a dumb projector for video, but it will (mostly) not interfere with the audio.
 
 There are four audio channels that your phone talks to an Android Auto:
 
