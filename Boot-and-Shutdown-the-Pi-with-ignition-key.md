@@ -32,10 +32,7 @@ Relay connectors:
 
 ```
 pin 85=   SWITCHED power(ignition)
-
 pin 86=   Ground
-
 pin 30=   GPIO pin5
-
 pin 87a=  GPIO pin6
 ```
