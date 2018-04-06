@@ -1,11 +1,13 @@
 You can simply make a ON/OFF button for the Pi using GPIO3 Pins.
 Keep in mind that this ONLY works for GPIO3.
 
+Comments by Huan: This is only applicable if you don't use the official screen.
+
 Instructions:
 
-Open the file "config.txt" in the root folder of the micro sd card.
+Open the file `config.txt` in the root folder of the micro sd card.
 Write this command to the end of the line:
-dtoverlay=gpio-shutdown
+`dtoverlay=gpio-shutdown`
 
 This command makes GPIO3 to an ON/OFF button.
 That just means if you connect a push button to GPIO3 then you get a ON/OFF button.
@@ -28,6 +30,7 @@ https://www.amazon.com/Dorman-88069-Universal-Pin-Relay/dp/B00NF0ICSO/ref=sr_1_1
 Above is a link to Amazon but any other 12 volt/5 pin relay will work!
 Relay connectors:
 
+```
 pin 85=   SWITCHED power(ignition)
 
 pin 86=   Ground
@@ -35,3 +38,4 @@ pin 86=   Ground
 pin 30=   GPIO pin5
 
 pin 87a=  GPIO pin6
+```
