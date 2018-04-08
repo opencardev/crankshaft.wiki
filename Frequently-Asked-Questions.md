@@ -5,7 +5,7 @@ OpenAuto is the heart of Crankshaft, the very core software that makes Android A
 
 Both OpenAuto and Crankshaft offer basic functionalities -- they will work when you connect a phone to the Pi, but many things are not obvious at the first glance. For example, you don't want your car battery to be drained when you forget to turn off the Pi. You don't want the SD card to corrupt when you accidentally lose power to the Pi. While you have to tweak all those matters manually for the vanilla solution of OpenAuto, Crankshaft does it by default for you so you can focus on other more important tasks. 
 
-If you want a system that works right now on your Pi 3, get Crankshaft. If you want a system that you can develop new features, test new ideas, then try to clone and compile OpenAuto.
+If you want a system that works right now on your Pi 3, get Crankshaft. If you want a system that you can develop new features, test new ideas, then try to clone and compile OpenAuto (or compile OpenAuto on Crankshaft in dev mode).
 
 I have a Pi3. How can I test Crankshaft compatibility with my phone before I spend the money to buy the official screen?
 -------------
