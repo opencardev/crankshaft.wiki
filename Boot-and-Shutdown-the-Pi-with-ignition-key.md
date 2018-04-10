@@ -1,7 +1,24 @@
+If you have the official screen
+--
+
+There is not an elegant solution where one button would work. However, you can add two active lows buttons:
+
+- One to reset/Power on the Pi
+- One to power off the Pi
+
+To power on the Pi, solder two pins to the RUN headers right next to the 40-pins row on the board.
+
+To power off the Pi, add any momentary switch button to any pin you like, then add this line to `/boot/config.txt`:
+
+```ini
+dtoverlay=gpio-shutdown,gpio_pin=21,active_low=1,gpio_pull=up
+```
+
+If you don't have the official screen
+--
+
 You can simply make a ON/OFF button for the Pi using GPIO3 Pins.
 Keep in mind that this ONLY works for GPIO3.
-
-Comments by Huan: This is only applicable if you don't use the official screen.
 
 Instructions:
 
