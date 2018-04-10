@@ -10,7 +10,7 @@ From image 2018-03-09 (alpha 0.1.7) on, to use a wallpaper for the "plug the pho
 
 The wallpaper should have the dimensions 800px*480px (if you use the official screen), or whatever your screen resolution is.
 
-GPIO triggers
+GPIO triggers for Open Auto actions
 --
 
 You can add GPIO buttons to do really cool things - click here for diagram. You can use physical buttons to adjust the vol control and brightness control and activate OK Google. Note that all the GPIO pins are customizable. You can change it to whatever you want. Vol control by GPIO is enabled by default, but everything else requires you to open the `boot/crankshaft/gpio2kbd.cfg` and uncomment a single line.
@@ -18,3 +18,25 @@ You can add GPIO buttons to do really cool things - click here for diagram. You 
 Here is one example:
 
 ![Pi Frizing](https://user-images.githubusercontent.com/146489/38453100-22f34c9c-3a1e-11e8-9097-194857ad7c08.png)
+
+You can try looking at the GPIO2kbd config file on boot/crankshaft (just open the SD card with Windows). Rememer to use Sublime text or Notepad++ to open the file. Say you want GPIO23 for NEXT track.
+
+You have to look up what are mappable by looking at this list:
+
+https://github.com/torvalds/linux/blob/master/include/uapi/linux/input-event-codes.h
+
+You see:
+
+https://github.com/torvalds/linux/blob/master/include/uapi/linux/input-event-codes.h#L243
+
+`#define KEY_NEXTSONG 163`
+
+Disregard the 163, it's irrelevant for us. Now, remove the KEY_ in front. NEXTSONG is what we're interested in. Add a line that says:
+
+`NEXTSONG 23`
+
+`GPIO23` should now map to the `NEXTSONG` button. All you have to do now is to boot up Crankshaft, go to OpenAuto settings, go to input and enable the shortcut key for `NEXTSONG`. Save, then you'll be golden.
+
+Currently, OpenAuto has built-in support for those keys:
+
+https://github.com/htruong/openauto/blob/4fa68d1d7c977cccc2c4586b39f893cf9994113a/src/autoapp/UI/SettingsWindow.cpp#L237
