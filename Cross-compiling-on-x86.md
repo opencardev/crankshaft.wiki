@@ -1,4 +1,4 @@
-*I have just discovered that cross-compiling does result in some incorrect CPU feature detection. So before I figure out what's going on, please be careful with the directions provided on this wiki*.
+**DO NOT USE THIS.** *I have just discovered that cross-compiling does result in some incorrect CPU feature detection. So before I figure out what's going on, please be careful with the directions provided on this wiki*.
 
 First, use Linux :) I'm using Ubuntu artful. Fedora 27 should work too.
 
