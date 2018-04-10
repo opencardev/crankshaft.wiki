@@ -1,3 +1,5 @@
+Please refer to https://github.com/htruong/crankshaft/blob/master/COMPILE.md to start.
+
 You generally need to start with a stock raspbian lite image.
 
 Building Qt 5 with Open GL ES
