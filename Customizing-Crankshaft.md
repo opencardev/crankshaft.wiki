@@ -19,6 +19,9 @@ Here is one example:
 
 ![Pi Frizing](https://user-images.githubusercontent.com/146489/38453100-22f34c9c-3a1e-11e8-9097-194857ad7c08.png)
 
+Example: Map GPIO23 to Next Song
+---
+
 You can try looking at the GPIO2kbd config file on boot/crankshaft (just open the SD card with Windows). Rememer to use Sublime text or Notepad++ to open the file. Say you want GPIO23 for NEXT track.
 
 You have to look up what are mappable by looking at this list:
