@@ -12,8 +12,13 @@ As Crankshaft is designed as a "plug-n-play" solution, it mostly doesn't need to
 
 Turn on the Pi with a button
 --
-You can shut down the Pi easily with a touchscreen, but how about turning it on after you shut it down? Solder a momentary switch to the RUN header near the GPIO pin row, and you're good to go!
-Instead of the RUN pin you can use GPIO3(pin5/pin6).Just connect a push button and it wakes up the PI after shutdown.Then you need not to solder.
+
+[The solution is discussed here](https://github.com/htruong/crankshaft/wiki/Boot-and-Shutdown-the-Pi-with-ignition-key).
+
+Use the control on your steering wheel
+--
+
+Many actions built on to your steering wheel can be modded to serve as triggers for actions in Android Auto. [One rough guideline is detailed here](https://github.com/htruong/crankshaft/wiki/Customizing-Crankshaft#gpio-triggers-for-open-auto-actions). There will be more documentation coming in the future, so stay tuned.
 
 
 Customize Crankshaft: Use a wallpaper!
