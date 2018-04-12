@@ -49,6 +49,15 @@ Caveat: You can't drag the Crankshaft Zip file you downloaded to the SD card, it
 
 You need a software such as [Etcher](https://etcher.io/) to write the Crankshaft image to the SD card. It will ask you for the image you want to write, give it the ZIP file you downloaded and put the SD card in, then proceed to let Etcher write the image.
 
+Finally, put the whole thing in and start your car, and connect your phone!
+
+Customizing Crankshaft
+--
+
+Get a nice wallpaper for your car in the pictures section of the getCrankshaft homepage.
+
+Refer to [Customizing Crankshaft](https://github.com/htruong/crankshaft/wiki/Customizing-Crankshaft) if you're more technically inclined.
+
 Video
 --
 
