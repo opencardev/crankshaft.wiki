@@ -5,7 +5,7 @@ You generally need to start with a stock raspbian lite image.
 Building Qt 5 with Open GL ES
 --
 
-[Download and run this script](https://github.com/htruong/crankshaft/blob/master/blob-makers/make-qt5.sh) on a new raspbian lite image, it will build the Qt5 lib for you.
+Run `prebuilt/make-qt5.sh` on a new raspbian lite image, it will build the Qt5 lib for you.
 
 
 Building OpenAuto
