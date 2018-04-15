@@ -11,4 +11,6 @@ Appreciate the assist I am looking through the files now to see if I can make he
 
 -Brian- (bfpa40@gmail.com)
 
-I have since gone into the gpio2kbd.cfg and see the Brightness Up and Brightness Down are comments out. I should have looked before I asked, However the 2 questions above i would still like to have answered. -Thanks- Brian-
+Update #1 I have since gone into the gpio2kbd.cfg and see the Brightness Up and Brightness Down are comments out. I should have looked before I asked, However the 2 questions above i would still like to have answered. -Thanks- Brian-
+
+Update #2 After uncommenting those to lines out it still doesnt work. Thoughts?
