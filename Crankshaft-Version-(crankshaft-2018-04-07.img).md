@@ -10,3 +10,5 @@ I have a couple questions:
 Appreciate the assist I am looking through the files now to see if I can make heads or tails out of anything.
 
 -Brian- (bfpa40@gmail.com)
+
+I have since gone into the gpio2kbd.cfg and see the Brightness Up and Brightness Down are comments out. I should have looked before I asked, However the 2 questions above i would still like to have answered. -Thanks- Brian-
