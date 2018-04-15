@@ -12,10 +12,10 @@ There are two things the Android Auto phone app sends to the head unit: 1, Video
 In a limited sense, the head unit can refuse to help the phone take over the audio, so the head unit can just be a dumb video projector. [It is especially helpful](https://github.com/htruong/crankshaft/wiki/Using-your-Bluetooth-stereo) in cases when you already have a Bluetooth stereo system working the way you like in your car.
 
 
-This is not an official product
+You need to make absolutely sure your safety does not depend on its reliability.
 --
 
-Crankshaft and OpenAuto are DIY/development products and are not endorsed or certified by Google. You need to make absolutely sure your safety does not depend on its reliability. It can break any moment, it can break without warning, and it can stop working with Google's updates should Google decide to do so. Please be advised that although we strive for a quality product that we love to use ourselves, ***this product comes with absolutely no warranty whatsoever**.
+This is not an official product. Crankshaft and OpenAuto are DIY/development products and are not endorsed or certified by Google. It can break any moment, it can break without warning, and it can stop working with Google's updates should Google decide to do so. Please be advised that although we strive for a quality product that we love to use ourselves, ***this product comes with absolutely no warranty whatsoever**.
 
 Crankshaft is generally a one-man job. OpenAuto is another man's one-man job. I publish this software and guide with the hope that it will be useful and fun to you, with the hope that you do your job of being responsible for your safety.
 
