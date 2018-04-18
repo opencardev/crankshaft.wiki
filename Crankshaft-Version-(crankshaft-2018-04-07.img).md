@@ -14,3 +14,9 @@ Appreciate the assist I am looking through the files now to see if I can make he
 Update #1 I have since gone into the gpio2kbd.cfg and see the Brightness Up and Brightness Down are comments out. I should have looked before I asked, However the 2 questions above i would still like to have answered. -Thanks- Brian-
 
 Update #2 After uncommenting those to lines out it still doesnt work. Thoughts?
+
+X11= put a jumper on this gpio pins to boot the PI in x11 mode
+Rotate= put a jumper on this gpio pins to rotate the picture on your screen
+Ok Google= put a momentary push button to this pins to trigger the "ok google" command (same like click on the mic icon on your touch screen)
+
+About brightness: I THINK this works only with the oficial raspberry touchscreen.
