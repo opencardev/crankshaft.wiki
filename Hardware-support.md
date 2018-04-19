@@ -13,7 +13,7 @@ DACs
 
 | DAC Name | HW Highlight | Status | Instructions | 
 |----------|---------------|-----------|-----------------|
-| [Adafruit I2S mic](https://learn.adafruit.com/adafruit-i2s-mems-microphone-breakout?view=all) | Cheap, only uses GPIO, provides OK Google | Will be supported soon | Coming |
+| [Adafruit I2S mic](https://learn.adafruit.com/adafruit-i2s-mems-microphone-breakout?view=all) | Cheap, only uses GPIO, provides OK Google | Supported soon | Coming |
 | [HiFiBerry](https://www.hifiberry.com/) | Very high quality sound, but no mic | Works | [instructions](https://www.reddit.com/r/crankshaft/comments/8dbszq/crankshaft_023_and_development_news/dxnasmd/) |
 | [AudioInjector](http://www.audioinjector.net/) | Cheap, available on Amazon, has mic in | Supported soon | Coming |
 | [Google Voice Bonnet](https://aiyprojects.withgoogle.com/) | Cheap, available on Target, mic onboard (not sure if extensible) | Supported soon | Coming |
