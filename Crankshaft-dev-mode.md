@@ -5,10 +5,7 @@ Development mode
 
 As Crankshaft is designed as a "plug-n-play" solution, it mostly doesn't need to be configured. But if you want to dig deeper, you could do so by starting it in dev mode. This feature is offered on image 2018-03-05 or later.
 
-To enable dev mode, put a jumper on GPIO4/Ground (Pin 07-09). Then start the system, then wait for it to restart. Voila! You're in dev mode. The screen is black! You can now plug a keyboard to type directly or SSH into the system.
-
-
-![](https://user-images.githubusercontent.com/146489/38178795-3f254562-35e8-11e8-852d-e0282f05b9ce.png)
+To enable dev mode, open the file `crankshaft/chrankshaft_env.sh` on the `boot` partition (that's what you see when you open the SD card on Windows) with Sublime Text, then edit so it says `DEV_MODE=1`. Save the file, put the card into the Pi and start it, then wait for it to restart. Voila! You're in dev mode. The screen is black! You can now plug a keyboard to type directly or SSH into the system.
 
 Use default username `pi` and password `raspberry`. 
 
