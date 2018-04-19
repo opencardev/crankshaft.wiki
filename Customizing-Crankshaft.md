@@ -17,7 +17,7 @@ You can add GPIO buttons to do really cool things - click here for diagram. You 
 
 Here is one example:
 
-![Pi Frizing](https://user-images.githubusercontent.com/146489/38453100-22f34c9c-3a1e-11e8-9097-194857ad7c08.png)
+![Pi Frizing](https://user-images.githubusercontent.com/146489/39022422-7d5afccc-4403-11e8-98e5-11b60528104a.png)
 
 Example: Map GPIO23 to Next Song
 ---
