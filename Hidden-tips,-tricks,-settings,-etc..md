@@ -1,10 +1,7 @@
 When you park the car
 --
-Just unplug the phone, the screen will go to sleep after 30 seconds. 
+Just unplug the phone, the screen will go to sleep after 30 seconds. Just plug the phone back in to wake it up, if you just go for a grocery shopping.
 
-Flip the screen
---
-By putting a jumper on [GPIO21/Ground (Pin 39-40 - that's the last row of pins)](https://github.com/htruong/crankshaft/wiki/Custom-touchscreens), Crankshaft will rotate the screen and reboot. You only need to do this once at boot time, then you can take out the jumper.
 
 Development mode
 --
