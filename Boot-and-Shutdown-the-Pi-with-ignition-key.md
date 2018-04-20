@@ -38,6 +38,7 @@ pin 87a=  GPIO pin6
 NOTE:If you notize that your PI restarts automatically a few seconds after it is shuted down then edit config.txt like this:
 
 dtoverlay=gpio-shutdown
+
 dtoverlay=gpio-poweroff
 
 This makes the whole thing bullet proof;)
