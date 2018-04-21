@@ -8,6 +8,8 @@ Open up Ubuntu (or any other distro). Make sure you have kpartx installed and up
 Open a terminal and navigate to where your Crankshaft IMG is.
 Run the following commands. # Reference Here [Convert IMG to SquashFS](https://www.berryterminal.com/doku.php/berryboot/adding_custom_distributions)
 
+
+```
 $ sudo kpartx -av image_you_want_to_convert.img 
 
 add map loop0p1 (252:5): 0 117187 linear /dev/loop0 1
@@ -33,6 +35,7 @@ $ sudo mksquashfs /mnt converted_image_for_berryboot.img -comp lzo -e lib/module
 $ sudo umount /mnt
 
 $ sudo kpartx -d image_you_want_to_convert.img
+```
 
 Now save this Newly converted Image to a USB drive and plug it into your Pi.
 
