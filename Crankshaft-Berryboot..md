@@ -20,7 +20,7 @@ $ sudo rm -f /mnt/etc/systemd/system/multi-user.target.wants/raspberrypi-net-mod
 $ sudo rm -f /mnt/etc/rc3.d/S01resize2fs_once
 $ sudo mksquashfs /mnt converted_image_for_berryboot.img -comp lzo -e lib/modules
 $ sudo umount /mnt
-$ sudo kpartx -d image_you_want_to_convert.img 
+$ sudo kpartx -d image_you_want_to_convert.img ``
 
 Now save this Newly converted Image to a USB drive and plug it into your Pi.
 
