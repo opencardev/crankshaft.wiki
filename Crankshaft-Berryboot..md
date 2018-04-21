@@ -2,11 +2,11 @@
 
 First off Download [Berryboot](https://www.berryterminal.com/doku.php/berryboot)
 
-# Copy the contents to the root of your SDCard.
+Copy the contents to the root of your SDCard.
 
-# Open up Ubuntu (or any other distro). Make sure you have kpartx installed and up to date.
+Open up Ubuntu (or any other distro). Make sure you have kpartx installed and up to date.
 Open a terminal and navigate to where your Crankshaft IMG is.
-# Run the following commands. # Reference Here [Convert IMG to SquashFS](https://www.berryterminal.com/doku.php/berryboot/adding_custom_distributions)
+Run the following commands. # Reference Here [Convert IMG to SquashFS](https://www.berryterminal.com/doku.php/berryboot/adding_custom_distributions)
 
 **$ sudo kpartx -av image_you_want_to_convert.img **
 **add map loop0p1 (252:5): 0 117187 linear /dev/loop0 1**
@@ -24,7 +24,7 @@ Open a terminal and navigate to where your Crankshaft IMG is.
 
 Now save this Newly converted Image to a USB drive and plug it into your Pi.
 
-# Proceed to setup and boot Berryboot.# 
+Proceed to setup and boot Berryboot.
 Once setup is complete go to "Add OS" and long press with either your mouse ( or finger if you're using touch) and select "Copy OS from USB". Navigate to SDA1 and open "Name_of_converted_ image.img" this will copy and place crankshaft along side your other OS's.
 
 ### Audio issues in crankshaft ### 
