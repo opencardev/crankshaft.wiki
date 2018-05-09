@@ -22,8 +22,7 @@ When you turn on the ignition then the relay gets 12 volt and opens the relay sw
 This will set GPIO3 HIGH and the PI boots.
 When you turn the ignition off then the relay closes and GPIO3 is set LOW.The PI shuts down.
 
-Relay:
-https://www.amazon.com/Dorman-88069-Universal-Pin-Relay/dp/B00NF0ICSO/ref=sr_1_18?s=automotive&ie=UTF8&qid=1522690265&sr=1-18&keywords=relay+12v+5+pin
+Relay with wiring harness: https://www.amazon.com/gp/product/B01N66W2XF/
 
 Above is a link to Amazon but any other 12 volt/5 pin relay will work!
 Relay connectors:
