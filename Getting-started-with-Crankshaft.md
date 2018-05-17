@@ -1,4 +1,6 @@
-Video tutorials: [English](https://www.youtube.com/watch?v=Q9gHsR4foLM), [German](https://www.youtube.com/watch?v=ybhn-rSUr-0)
+If you'd rather follow a video tutorial: [English](https://www.youtube.com/watch?v=Q9gHsR4foLM), [German](https://www.youtube.com/watch?v=ybhn-rSUr-0). 
+
+If you prefer to read:
 
 
 Android Auto in a nutshell
