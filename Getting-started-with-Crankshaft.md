@@ -71,10 +71,12 @@ Refer to [Customizing Crankshaft](https://github.com/htruong/crankshaft/wiki/Cus
 Video
 --
 
-[A good video](https://www.youtube.com/watch?v=Q9gHsR4foLM). More videos are coming soon!
+[English with custom touchscreen](https://www.youtube.com/watch?v=Q9gHsR4foLM). More videos are coming soon!
+
+[German](https://www.youtube.com/watch?v=ybhn-rSUr-0)
 
 Credits
 -- 
 
-Thanks to https://www.reddit.com/user/Khyl for the materials list. Thanks to ETA PRIME/Youtube for the video.
+Credits to https://www.reddit.com/user/Khyl for the materials list. Thanks to ETA PRIME/Youtube, Hoerlis Tutorials/Youtube for the video.
 
