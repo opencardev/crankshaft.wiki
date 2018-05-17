@@ -1,4 +1,5 @@
-This guide is still being actively worked on, especially on the assemble the hardware section and the video, so check back often if you have difficulties.
+Video tutorials: [English](https://www.youtube.com/watch?v=Q9gHsR4foLM), [German](https://www.youtube.com/watch?v=ybhn-rSUr-0)
+
 
 Android Auto in a nutshell
 --
@@ -67,13 +68,6 @@ Customizing Crankshaft
 Get a nice wallpaper for your car in the pictures section of the getCrankshaft homepage.
 
 Refer to [Customizing Crankshaft](https://github.com/htruong/crankshaft/wiki/Customizing-Crankshaft) if you're more technically inclined.
-
-Video
---
-
-[English with custom touchscreen](https://www.youtube.com/watch?v=Q9gHsR4foLM). More videos are coming soon!
-
-[German](https://www.youtube.com/watch?v=ybhn-rSUr-0)
 
 Credits
 -- 
