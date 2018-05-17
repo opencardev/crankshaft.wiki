@@ -1,6 +1,6 @@
-If you'd rather follow a video tutorial: [English](https://www.youtube.com/watch?v=Q9gHsR4foLM), [German](https://www.youtube.com/watch?v=ybhn-rSUr-0). 
+This article (15 mins read) will guide you through the basic idea of Crankshaft, the hardware you need to purchase, how to set it up, and some safety tips.
 
-If you prefer to read:
+If you'd rather follow a video tutorial: [English](https://www.youtube.com/watch?v=Q9gHsR4foLM), [German](https://www.youtube.com/watch?v=ybhn-rSUr-0). 
 
 
 Android Auto in a nutshell
