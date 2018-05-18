@@ -1,7 +1,9 @@
 You can simply make a ON/OFF button for the Pi using GPIO3 Pins.
 Keep in mind that this ONLY works for GPIO3.
 
-NOTE: 
+NOTE:
+
+ 
 This description makes just the ignition key to a simple ON/Off button BUT it does not stand your cars Motor starts.
 That means when you start your cars Motor then the relay looses power for a few seconds and this causes the PI to shut down.
 
