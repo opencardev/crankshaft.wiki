@@ -1,7 +1,8 @@
 You can simply make a ON/OFF button for the Pi using GPIO3 AND GPIO27 Pins.
 
 
-NOTE:
+Note:
+You Need a 5 pin relay and the shutdown/reboot script.
 
  
 
@@ -15,9 +16,10 @@ Use in car:
 If you buy a simple 12 volt relay you can make the PI boot/shutdown triggered by ignition.
 Same like any car stereo works.
 
-You need to connect the coil of the relay to your switched power line (the line which is powered when ignition is on) and to ground.
-The switch contact of the relay (normally OPEN) you connect to pin 5(GPIO3).
-The Switch contact of the relay (normally CLOSE) you connect to pin 13(GPIO27).
+You need to connect the coil of the relay (pin86) to your switched power line (the line which is powered when ignition is on) and (pin85) to ground.
+The switch contact 87 of the relay (normally OPEN) you connect to pin 5(GPIO3).
+The Switch contact 87a of the relay (normally CLOSE) you connect to pin 13(GPIO27).
+The common contact 30 of the relay you connect to pin 6(GROUND)
 
 
 Function:
@@ -31,8 +33,8 @@ Above is a link to Amazon but any other 12 volt/5 pin relay will work!
 Relay connectors:
 
 ```
-pin 85=   SWITCHED power(ignition)
-pin 86=   Ground
+pin 86=   SWITCHED power(ignition)
+pin 85=   Ground
 pin 30=   GPIO pin6(Ground)
 pin 87a=  GPIO pin13
 pin 87=   GPIO pin5
