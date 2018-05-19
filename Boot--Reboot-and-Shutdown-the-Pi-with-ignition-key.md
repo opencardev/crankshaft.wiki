@@ -39,11 +39,12 @@ Relay connectors:
 ```
 pin 86=   SWITCHED power(ignition)
 pin 85=   Ground
-pin 30=   GPIO pin6(Ground)
+pin 30=   GPIO pin5 or USB ground(Ground)
 pin 87a=  GPIO pin13
 pin 87=   GPIO pin5
 ```
-
+![](https://images-na.ssl-images-amazon.com/images/I/71vF%2BJbm5bL._SL1500_.jpg)
+![](https://www.raspberrypi.org/documentation/usage/gpio/images/gpio-numbers-pi2.png)
 NOTE:
 
 You can edit the shutdown and reboot times in the script.
