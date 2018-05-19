@@ -11,6 +11,7 @@ Instructions:
 
 BOOT:
 Gpio3 Wakes up the Pi from halt state by Default (short pin 5 to ground)
+
 Reboot/Shutdown:
 download the "reboot/shutdown script from github:https://github.com/scruss/shutdown_button
 
