@@ -26,9 +26,9 @@ The common contact 30 of the relay you connect to pin 6(GROUND)
 
 
 Function:
-When you turn on the ignition then the relay gets 12 volt and closes the relay switch.
+When you turn on the ignition then the relay gets 12 volt and closes the relay Switch(87/30).
 This will set GPIO3 LOW and the PI boots.
-When you turn the ignition off then the relay closes the other Switch contact and GPIO27 is set LOW.The PI shuts down when ignition is off at least for 5 seconds (TIME is setable in the script)
+When you turn the ignition off then the relay closes the  Switch contacts(87a/30) and GPIO27 is set LOW.The PI shuts down when ignition is off at least for 5 seconds (TIME is setable in the script)
 
 Relay with wiring harness: https://www.amazon.com/gp/product/B01N66W2XF/
 
