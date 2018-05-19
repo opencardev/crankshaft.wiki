@@ -10,7 +10,7 @@ As Crankshaft is designed as a "plug-n-play" solution, it mostly doesn't need to
 Turn on the Pi with a button
 --
 
-[The solution is discussed here](https://github.com/htruong/crankshaft/wiki/Boot-and-Shutdown-the-Pi-with-ignition-key).
+[The solution is discussed here](https://github.com/opencardev/crankshaft/wiki/Boot--Reboot-and-Shutdown-the-Pi-with-ignition-key).
 
 Use the control on your steering wheel
 --
