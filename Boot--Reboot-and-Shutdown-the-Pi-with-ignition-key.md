@@ -38,9 +38,9 @@ Relay connectors:
 ```
 pin 86=   SWITCHED power(ignition)
 pin 85=   Ground
-pin 30=   GPIO pin5 or USB ground(Ground)
-pin 87a=  GPIO pin13
-pin 87=   GPIO pin5
+pin 30=   GPIO Physical Pin 5 or USB ground(Ground)
+pin 87a=  GPIO Physical Pin 13
+pin 87=   GPIO Physical Pin 5
 ```
 **Raspberry Pi GPIO pins:** https://www.raspberrypi.org/documentation/usage/gpio/images/gpio-pins-pi2.jpg
 
