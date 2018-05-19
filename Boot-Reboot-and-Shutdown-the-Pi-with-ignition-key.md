@@ -1,0 +1,50 @@
+You can simply make a ON/OFF button for the Pi using GPIO3 AND GPIO27 Pins.
+
+
+NOTE:
+
+ 
+
+
+Instructions:
+
+BOOT:Gpio3 Wakes up the Pi from halt state by Default (short pin 5 to ground)
+Reboot/Shutdown:download the "reboot/shutdown script from github:https://github.com/scruss/shutdown_button
+
+Use in car:
+If you buy a simple 12 volt relay you can make the PI boot/shutdown triggered by ignition.
+Same like any car stereo works.
+
+You need to connect the coil of the relay to your switched power line (the line which is powered when ignition is on) and to ground.
+The switch contact of the relay (normally OPEN) you connect to pin 5(GPIO3).
+The Switch contact of the relay (normally CLOSE) you connect to pin 13(GPIO27).
+
+
+Function:
+When you turn on the ignition then the relay gets 12 volt and closes the relay switch.
+This will set GPIO3 LOW and the PI boots.
+When you turn the ignition off then the relay closes the other Switch contact and GPIO27 is set LOW.The PI shuts down when ignition is off at least for 5 seconds (TIME is setable in the script)
+
+Relay with wiring harness: https://www.amazon.com/gp/product/B01N66W2XF/
+
+Above is a link to Amazon but any other 12 volt/5 pin relay will work!
+Relay connectors:
+
+```
+pin 85=   SWITCHED power(ignition)
+pin 86=   Ground
+pin 30=   GPIO pin6(Ground)
+pin 87a=  GPIO pin13
+pin 87=   GPIO pin5
+```
+
+NOTE:
+
+You can edit the shutdown and reboot times in the script.
+Default time for reboot is 2 seconds and default time for shutdown is 5 seconds.
+That means if you turn the cars ignition OFF then after 5 seconds the PI will shutdown.
+But if you turn ignition off for just 2 seconds and turn ignition ON again then the PI does a reboot.
+I would suggest you to set the reboot time to 5 seconds and the shutdown time to 10 seconds.
+This way you will have no problems of unwanted reboots when you start the motor of your car(The relay looses power while motor starts).
+
+Have Fun :)
