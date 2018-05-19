@@ -9,8 +9,11 @@ You Need a 5 pin relay and the shutdown/reboot script.
 
 Instructions:
 
-BOOT:Gpio3 Wakes up the Pi from halt state by Default (short pin 5 to ground)
-Reboot/Shutdown:download the "reboot/shutdown script from github:https://github.com/scruss/shutdown_button
+BOOT:
+Gpio3 Wakes up the Pi from halt state by Default (short pin 5 to ground)
+Reboot/Shutdown:
+download the "reboot/shutdown script from github:https://github.com/scruss/shutdown_button
+
 
 Use in car:
 If you buy a simple 12 volt relay you can make the PI boot/shutdown triggered by ignition.
