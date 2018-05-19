@@ -42,9 +42,10 @@ pin 30=   GPIO pin5 or USB ground(Ground)
 pin 87a=  GPIO pin13
 pin 87=   GPIO pin5
 ```
-Raspberry Pi GPIO pins:https://www.raspberrypi.org/documentation/usage/gpio/images/gpio-pins-pi2.jpg
-Raspberry Pi GPIO Pin Numbers:https://www.raspberrypi.org/documentation/usage/gpio/images/gpio-numbers-pi2.png
+Raspberry Pi GPIO pins: https://www.raspberrypi.org/documentation/usage/gpio/images/gpio-pins-pi2.jpg
+Raspberry Pi GPIO Pin Numbers: https://www.raspberrypi.org/documentation/usage/gpio/images/gpio-numbers-pi2.png
 Relay Wiring Pinout: https://images-na.ssl-images-amazon.com/images/I/71vF%2BJbm5bL._SL1500_.jpg
+
 NOTE:
 
 You can edit the shutdown and reboot times in the script.
