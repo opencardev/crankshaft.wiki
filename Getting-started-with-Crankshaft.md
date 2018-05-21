@@ -22,7 +22,12 @@ This is not an official product. Crankshaft and OpenAuto are DIY/development pro
 
 Crankshaft is generally a one-man job. OpenAuto is another man's one-man job. I publish this software and guide with the hope that it will be useful and fun to you, with the hope that you do your job of being responsible for your safety.
 
-If you understand that, please proceed.
+If you understand that, please proceed. You'll be guided through 3 steps:
+
+1. Buy the hardware
+2. Assemble the touchscreen to the Raspberry Pi computer
+3. Write Crankshaft to a SD card
+4. Put the SD card to the Pi, power it up, run.
 
 Hardware you'll need
 --
@@ -52,6 +57,8 @@ Assemble the hardware
 --
 
 If you're confused with the touchscreen, [there is a guide here you can follow](https://thepihut.com/blogs/raspberry-pi-tutorials/45295044-raspberry-pi-7-touch-screen-assembly-guide).
+
+Please note that generally you only need to conenct the 5V and GND pins, you do not need to connect the two others. Please be extremely careful when you do so, you will fry your screen/your Pi if you connect it wrong. 
 
 Write Crankshaft to your SD card
 --
