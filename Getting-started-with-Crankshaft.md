@@ -58,7 +58,7 @@ Assemble the hardware
 
 If you're confused with the touchscreen, [there is a guide here you can follow](https://thepihut.com/blogs/raspberry-pi-tutorials/45295044-raspberry-pi-7-touch-screen-assembly-guide).
 
-Please note that generally you only need to conenct the 5V and GND pins, you do not need to connect the two others. Please be extremely careful when you do so, you will fry your screen/your Pi if you connect it wrong. 
+Please note that generally you only need to conenct the 5V and GND pins, you do not need to connect the two others. **Take extra caution when you connect the 5V/GND, because you might fry your screen/your Pi if you connect it wrong**. 
 
 Write Crankshaft to your SD card
 --
