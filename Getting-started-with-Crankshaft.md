@@ -35,7 +35,7 @@ You'll need the following
 1. Raspberry Pi 2B/3B/3B+: 3B/B+ has built-in WLAN and Bluetooth (might be useful in the future). You can use pretty much any Raspberry Pi except for the Pi 0 which doesn't have the DSI connector.
 1. A microSD card that is 4GB or larger. Samsung branded ones (the EVO line) and Sandisk ones are great.
 1. [Raspberry Pi Touchscreen](https://www.amazon.com/Raspberry-Pi-7-Touchscreen-Display/dp/B0153R2A9I/): The original 7" works great and no additional power connection required.
-1. A smartphone running Android 5.0 (Lollipop) or newer version.
+1. A smartphone running Android 5.0 (Lollipop) or newer version. Install [Android Auto Gearhead](https://play.google.com/store/apps/details?id=com.google.android.projection.gearhead)
 1. USB cable to connect the phone to Pi. 
 1. Cigarette lighter to USB converter. Get a proper one with high amperage (2 Amp or more). Don't buy the cheap ones at the dollar stores.
 1. USB cable to micro USB to power the Pi.
