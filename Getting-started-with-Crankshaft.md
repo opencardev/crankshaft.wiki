@@ -64,6 +64,12 @@ _The assembled screen should look like this._
 
 Please note that generally you only need to conenct the 5V and GND pins, you do not need to connect the two others. **Take extra caution when you connect the 5V/GND, because you might fry your screen/your Pi if you connect it wrong**. 
 
+Here is some helpful diagrams:
+
+**Raspberry Pi GPIO pins:** https://www.raspberrypi.org/documentation/usage/gpio/images/gpio-pins-pi2.jpg
+
+**Raspberry Pi GPIO Pin by function:** https://www.raspberrypi.org/documentation/usage/gpio/images/gpio-numbers-pi2.png
+
 Write Crankshaft to your SD card
 --
 
