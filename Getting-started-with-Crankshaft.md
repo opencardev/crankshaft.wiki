@@ -62,13 +62,19 @@ If you're confused with the touchscreen, [there is a guide here you can follow -
 
 _The assembled screen should look like this._
 
-Please note that generally you only need to conenct the 5V and GND pins, you do not need to connect the two others. **Take extra caution when you connect the 5V/GND, because you might fry your screen/your Pi if you connect it wrong**. 
+After connecting the ribbon cable, you'll need to connect two more additional wires.
 
-Here is some helpful diagrams:
+Here are some helpful diagrams:
 
-**Raspberry Pi GPIO pins:** https://www.raspberrypi.org/documentation/usage/gpio/images/gpio-pins-pi2.jpg
+![](https://www.raspberrypi.org/documentation/usage/gpio/images/gpio-pins-pi2.jpg)
 
-**Raspberry Pi GPIO Pin by function:** https://www.raspberrypi.org/documentation/usage/gpio/images/gpio-numbers-pi2.png
+It corresponds to
+
+![](https://www.raspberrypi.org/documentation/usage/gpio/images/gpio-numbers-pi2.png)
+
+You'll need to connect the 2 pins: Ground (GND/black) and 5V (red) to the 2 pins labelled GND and 5V of the touchscreen. Do not connect the two others as the tutorial above said, you do not need it (but it doesn't do anything bad if you do so correctly).
+
+**Take extra caution when you connect the 5V/GND, because you might fry your screen/your Pi if you connect it wrong**. 
 
 Write Crankshaft to your SD card
 --
