@@ -56,7 +56,10 @@ If you buy on Amazon, I would encourage you to use http://smile.amazon.com and s
 Assemble the hardware
 --
 
-If you're confused with the touchscreen, [there is a guide here you can follow](https://thepihut.com/blogs/raspberry-pi-tutorials/45295044-raspberry-pi-7-touch-screen-assembly-guide).
+If you're confused with the touchscreen, [there is a guide here you can follow - Please read the "Building the Screen" section](https://thepihut.com/blogs/raspberry-pi-tutorials/45295044-raspberry-pi-7-touch-screen-assembly-guide).
+
+![Assembled screen](https://cdn.shopify.com/s/files/1/0176/3274/files/assembly6_large.jpg?15351417580605066265)
+_The assembled screen should look like this._
 
 Please note that generally you only need to conenct the 5V and GND pins, you do not need to connect the two others. **Take extra caution when you connect the 5V/GND, because you might fry your screen/your Pi if you connect it wrong**. 
 
