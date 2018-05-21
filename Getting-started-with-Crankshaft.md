@@ -66,11 +66,13 @@ After connecting the ribbon cable, you'll need to connect two more additional wi
 
 Here are some helpful diagrams:
 
-![](https://www.raspberrypi.org/documentation/usage/gpio/images/gpio-pins-pi2.jpg)
+You'll see this:
 
-It corresponds to
+![](https://user-images.githubusercontent.com/146489/40288973-e504d65c-5c83-11e8-9307-dab084eef8b2.jpg)
 
-![](https://www.raspberrypi.org/documentation/usage/gpio/images/gpio-numbers-pi2.png)
+It corresponds to:
+
+![](https://user-images.githubusercontent.com/146489/40288988-f0d603fc-5c83-11e8-9496-d288ef6f44c0.png)
 
 You'll need to connect the 2 pins: Ground (GND/black) and 5V (red) to the 2 pins labelled GND and 5V of the touchscreen. Do not connect the two others as the tutorial above said, you do not need it (but it doesn't do anything bad if you do so correctly).
 
