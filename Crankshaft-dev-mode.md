@@ -7,6 +7,8 @@ As Crankshaft is designed as a "plug-n-play" solution, it mostly doesn't need to
 
 To enable dev mode, open the file `crankshaft/chrankshaft_env.sh` on the `boot` partition (that's what you see when you open the SD card on Windows) with Sublime Text, then edit so it says `DEV_MODE=1`. Save the file, put the card into the Pi and start it, then wait for it to restart. Voila! You're in dev mode. The screen is black! You can now plug a keyboard to type directly or SSH into the system.
 
+**Do not edit Crankshaft files using Windows Notepad, Wordpad, Mac OS's TextEdit.app, Microsoft Word. They will mess things up! Use Notepad++ or Sublime Text or VS Code.**
+
 Use default username `pi` and password `raspberry`. 
 
 To quit dev mode, remove the jumper, then issue `sudo reboot`. It will reboot twice, and you'll be out of dev mode.
