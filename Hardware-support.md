@@ -10,7 +10,8 @@ The list will be lifted from [Here](https://github.com/htruong/crankshaft/issues
 
 Microphones
 --
-
+| MIC Name | HW Highlight | Status | Instructions | 
+|----------|---------------|-----------|-----------------|
 | [Adafruit I2S mic](https://learn.adafruit.com/adafruit-i2s-mems-microphone-breakout?view=all) | Cheap, only uses GPIO, provides OK Google | Supported soon | Coming |
 
 DACs
