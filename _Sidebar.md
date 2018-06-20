@@ -17,3 +17,4 @@
   * [Berryboot Bootloader](https://github.com/opencardev/crankshaft/wiki/Crankshaft-and-Berryboot)
   * [Porting](https://github.com/opencardev/crankshaft/wiki/Porting-guide-for-new-hardware)
   * [Building](https://github.com/opencardev/crankshaft/wiki/Building-the-binary-blobs)
+* [Et Cetera](https://github.com/opencardev/crankshaft/wiki/Hidden-tips,-tricks,-settings,-etc.)
