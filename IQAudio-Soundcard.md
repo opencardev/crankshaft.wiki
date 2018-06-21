@@ -1,8 +1,15 @@
 To get the IQAudio pHAT GPIO Soundcard to work, you will need to tweak a few settings in the OS, please follow the following steps
 1. Remove the SD Card from the Pi, use a card reader to edit config.txt
 1. Please add `dtoverlay=iqaudio-dacplus` to config.txt
-1. Please add or uncomment `dtparam=i2s=on` to config.txt
-1. Please **remove** or **comment out** `dtparam=audio=on`
+1. Please add or uncomment 
+```
+dtparam=i2c_arm=on
+dtparam=i2s=on
+dtparam=spi=on
+```
+in config.txt
+
+4. Please **remove** or **comment out** `dtparam=audio=on`
 1. Put your Pi into console mode, please see [here](https://github.com/opencardev/crankshaft/wiki/Crankshaft-dev-mode) for more info
 1. Use `sudo apt update` and `sudo apt install wiringpi` to install wiringpi, however it should come preinstalled
 1. Use `sudo nano /etc/rc.local` to edit the startup script
