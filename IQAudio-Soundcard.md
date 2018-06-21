@@ -1,13 +1,13 @@
 To get the IQAudio pHAT GPIO Soundcard to work, you will need to tweak a few settings in the OS, please follow the following steps
 1. Remove the SD Card from the Pi, use a card reader to edit config.txt
 1. Please add `dtoverlay=iqaudio-dacplus` to config.txt
-1. Please add or uncomment 
+1. Please add or uncomment the following lines in config.txt
 ```
 dtparam=i2c_arm=on
 dtparam=i2s=on
 dtparam=spi=on
 ```
-in config.txt
+
 
 4. Please **remove** or **comment out** `dtparam=audio=on`
 1. Put your Pi into console mode, please see [here](https://github.com/opencardev/crankshaft/wiki/Crankshaft-dev-mode) for more info
