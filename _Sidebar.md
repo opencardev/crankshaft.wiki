@@ -1,6 +1,6 @@
 ## Welcome
 * [Home](https://github.com/opencardev/crankshaft/wiki)
-  * [Purpose](https://github.com/opencardev/crankshaft/wiki/Project-philosophy)
+  * [Philosophy](https://github.com/opencardev/crankshaft/wiki/Project-philosophy)
 * [Get started](https://github.com/opencardev/crankshaft/wiki/Getting-started-with-Crankshaft)
   * [FAQ](https://github.com/opencardev/crankshaft/wiki/Frequently-Asked-Questions)
 * Hardware
