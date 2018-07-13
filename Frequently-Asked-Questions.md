@@ -10,7 +10,7 @@ If you want a system that works right now on your Pi 3, get Crankshaft. If you w
 I have a Pi3. How can I test Crankshaft compatibility with my phone before I spend the money to buy the official screen?
 -------------
 
-Write the Crankshaft image (later than 2018-03-10) on a microSD card. Connect the Pi to an HDMI monitor. Find a jumper or jumper wire, put it on GPIO26-Ground (they are right next to each other). Start the Pi. When you see the white android, plug your phone in. If you see the Android Auto interface displayed on the HDMI monitor, Crankshaft is extremely likely going to work with your phone. You can't control the mouse cursor now, but the official screen will take care of that problem.
+Write the Crankshaft image (later than 2018-03-10) on a microSD card. Connect the Pi to an HDMI monitor. Start the Pi. When you see the crankshaft wait screen with artwork, plug your phone in. If you see the Android Auto interface displayed on the HDMI monitor, Crankshaft is extremely likely going to work with your phone. You can't control the mouse cursor now, but the official screen will take care of that problem.
 
 I see a lightning bolt in the upper right corner.  What is it for?
 -------------
