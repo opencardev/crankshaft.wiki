@@ -22,7 +22,7 @@ You have 2 ways to do.
 - Power off your system
 - Plug in your stick
 - Power on
-- During startup the usb stick which is containing your zip will be detected.
+- During startup the usb stick which is containing your zip (or .img and the .md5) will be detected.
 - If flash file is a zip it will be unpacked to the usb stick.
 - Now the system is preparing the flash mode and backing up default config files.
   After finish it will reboot into flash mode.
