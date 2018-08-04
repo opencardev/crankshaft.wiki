@@ -23,3 +23,5 @@ Here are some samples:</p>
 `crankshaft gpio status` - This will list the state of configured gpio's used by CS-NG
 
 and so on - i think it will be easy to use.
+
+To get a full list of commands type `crankshaft` in your shell.
