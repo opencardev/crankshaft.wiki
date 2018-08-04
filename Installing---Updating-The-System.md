@@ -15,7 +15,7 @@ You have 2 ways to do.
   configs. Not the best solution...
 - You can upgrade your system via usb stick - the recommended way to preserve your general system setup.
 
-* How you can upgrade your system with an usb stick
+<b>* How you can upgrade your system with an usb stick</b>
 
 - Place the downloaded zip on a usb stick (must be fat32/ext3/ext4 formated and min 2GB)
   As alternate you can place the unpacked .img and the .md5 file on the stick to save time for unpacking on the stick)
