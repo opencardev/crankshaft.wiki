@@ -16,8 +16,10 @@ Feel free to open feature issues if any problem is happening or new commands are
 
 Here are some samples:</p>
 
-'crankshaft rtc ds1307' - this will setup your ds1307 real time clock</p>
-'crankshaft hifiberry dacplus' - this will setup your hifiberry dac plus</p>
-'crankshaft gpio status' - This will list the state of configured gpio's used by CS-NG</p>
+`crankshaft rtc ds1307` - this will setup your ds1307 real time clock
+
+`crankshaft hifiberry dacplus` - this will setup your hifiberry dac plus
+
+`crankshaft gpio status` - This will list the state of configured gpio's used by CS-NG
 
 and so on - i think it will be easy to use.
