@@ -23,4 +23,4 @@
 * [Home](https://github.com/opencardev/crankshaft/wiki)
 * [General Changes / Changelog](https://github.com/opencardev/crankshaft/wiki/General-Changes---Changelog)
 * [Installing / Updating The System](https://github.com/opencardev/crankshaft/wiki/Installing---Updating-The-System)
-* [The Crankshaft Management Tool](https://github.com/opencardev/crankshaft/wiki/The-Crankshaft-Mamangement-Tool)
+* [The Crankshaft Management Tool](https://github.com/opencardev/crankshaft/wiki/The-Crankshaft-Management-Tool)
