@@ -22,4 +22,4 @@ How to enable?
    During boot the file will be detected and the system will boot into debug mode.
 3) You can enable the dev mode inside settings of openauto starting with pre4.
 
-Note: If both modes are enabled debug mode is dominant.
+**_Note: If both modes are enabled debug mode is dominant._**
