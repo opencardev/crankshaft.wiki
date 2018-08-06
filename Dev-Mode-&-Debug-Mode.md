@@ -20,4 +20,4 @@ How to enable?
 1) You can enable the debug mode in /boot/cankshaft/crankshaft_env.sh -> `DEBUG_MODE=1`
 2) You can place a file called `ENABLE_DEBUG` on a usb stick an connect it to the system.
    During boot the file will be detected and the system will boot into debug mode.
-
+3) You can enable the dev mode inside settings of openauto starting with pre4.
