@@ -60,3 +60,9 @@ Special info (what will be backed up during flash):
 - /etc/timezone
 - /etc/X11/xorg.conf.d/99-calibration.conf
 - /etc/pulse/client.conf
+
+<b>* Flash same version again</b>
+
+If you have any reason to flash again same version (possible caused by demaged system) you can place a file
+called `FORCE_FLASH` on same stick like the zip (or .img and the .md5).
+The flash mode will now ignore the version check and flash it.
