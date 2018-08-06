@@ -19,8 +19,8 @@
   * [Porting](https://github.com/opencardev/crankshaft/wiki/Porting-guide-for-new-hardware)
   * [Building](https://github.com/opencardev/crankshaft/wiki/Building-the-binary-blobs)
 * [Et Cetera](https://github.com/opencardev/crankshaft/wiki/Hidden-tips,-tricks,-settings,-etc.)
-## Crankshaft NG (Doc in progress...)
+## Crankshaft NG
 * [Home](https://github.com/opencardev/crankshaft/wiki)
 * [General Changes / Changelog](https://github.com/opencardev/crankshaft/wiki/General-Changes---Changelog)
 * [Installing / Updating The System](https://github.com/opencardev/crankshaft/wiki/Installing---Updating-The-System)
-* [The Crankshaft Management Tool](https://github.com/opencardev/crankshaft/wiki/The-Crankshaft-Management-Tool)
+* [The Crankshaft Management Tool](https://github.com/opencardev/crankshaft/wiki/Crankshaft-Management-Tool)
