@@ -35,12 +35,12 @@ You have 2 ways to do.
 - Now all is done and your system will boot normal with the new software version.
 - The usb stick is not longer needed and can be removed.
 
-Some notes:
+_**Some notes:**_
 
 The system will flash every version different from current installed - there is no lock for up and downgrading.
 But if you switch back to older versions there is no guarantee that all will work fine.
 
-Special info (what will be backed up during flash):
+**Special info (what will be backed up during flash):**
 
 - /boot/config.txt
 - /boot/crankshaft/crankshaft_env.sh
