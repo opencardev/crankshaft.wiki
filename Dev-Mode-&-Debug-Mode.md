@@ -1,4 +1,4 @@
-* Dev Mode
+**Dev Mode**
 
 The dev mode gives you access to all parts of the system. The Filesystem is mounted in read write mode and network is enabled to allow ssh access to your system.
 
@@ -11,7 +11,7 @@ How to enable?
    During boot the file will be detected and the system will boot into dev mode.
    Note: /boot/cankshaft/crankshaft_env.sh will be checked for `DEV_MODE_APP=1` to decide to start openauto or not.
 
-* Debug Mode
+**Debug Mode**
 
 The debug mode is created to allow a normal system start including network like in dev mode and enabling some logging.
 
