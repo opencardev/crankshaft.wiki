@@ -11,6 +11,9 @@ How to enable?
    During boot the file will be detected and the system will boot into dev mode.
    Note: /boot/cankshaft/crankshaft_env.sh will be checked for `DEV_MODE_APP=1` to decide to start openauto or not.
 
+3) You can enable dev mode by setting `DEV_PIN` GPIO to low if `ENABLE_GPIO` is set to 1.
+   By default `DEV_PIN=4`and `ENABLE_GPIO=1`.
+
 <b>* Debug Mode</b>
 
 The debug mode is created to allow a normal system start including network like in dev mode and enabling some logging.
@@ -20,6 +23,6 @@ How to enable?
 1) You can enable the debug mode in /boot/cankshaft/crankshaft_env.sh -> `DEBUG_MODE=1`
 2) You can place a file called `ENABLE_DEBUG` on a usb stick an connect it to the system.
    During boot the file will be detected and the system will boot into debug mode.
-3) You can enable the dev mode inside settings of openauto starting with pre4.
+3) You can enable the debug mode inside settings of openauto starting with pre4.
 
 **_Note: If both modes are enabled debug mode is dominant._**
