@@ -26,3 +26,12 @@ How to enable?
 3) You can enable the debug mode inside settings of openauto starting with pre4.
 
 **_Note: If both modes are enabled debug mode is dominant._**
+
+<b>* Creating Debug Log</b>
+
+How to create?
+
+1) Start in debug mode.
+2) Reproduce the problem - for example open settings - change value and save.
+3) Push the gray button on bottom of main screen. You will get a text note and the button is invisible.
+4) After creation the logs are zipped and placed on /boot/debug.zip
