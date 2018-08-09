@@ -8,7 +8,7 @@ uses `sudo` itself to execute commands.
 
 Feel free to open an issue if you experience any problems or have a feature request for new `csmt` functionality.
 
-`csmt` will be continious updated as needed.
+`csmt` will be continuously updated as needed.
 
 Examples of available commands, as of version 1.0.9, include:
 
