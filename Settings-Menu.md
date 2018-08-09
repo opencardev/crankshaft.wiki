@@ -100,7 +100,7 @@
 
     **Screen Off Timeout**<br>
     Set the timeout the screen goes black if no device is connected. Connecting a device will stop it.
-    Disconnecting your device will restart it.
+    Disconnecting your device will restart it.<br>
     Note: If your screen goes to sleep tap on screen to reactivate and restart the timer. Also other inputs like
     keyboard cann wakeup the screen by hitting the "anykey" :-).<br>
       **Disable**<br>
