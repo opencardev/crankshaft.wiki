@@ -7,7 +7,7 @@
 <b>Tab Video</b>
 - **Frame rate**<br>
     Sets the refresh rate of the screen.
-    WARNING: Some users have reported issues using 60 fps.
+    _WARNING:_ Some users have reported issues using 60 fps.
 
 - **Resolution**<br>
     Change this according to the resolution of your display.
@@ -101,7 +101,7 @@
     **Screen Off Timeout**<br>
     Set the timeout the screen goes black if no device is connected. Connecting a device will stop it.
     Disconnecting your device will restart it.<br>
-    Note: If your screen goes to sleep tap on screen to reactivate and restart the timer. Also other inputs like
+    _NOTE:_ If your screen goes to sleep tap on screen to reactivate and restart the timer. Also other inputs like
     keyboard cann wakeup the screen by hitting the "anykey" :-).<br>
       **Disable**<br>
       Permanently disable the timeout
