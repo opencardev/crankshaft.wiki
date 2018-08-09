@@ -71,15 +71,15 @@
 - **System information**
     Shows system informations like version, cpu speed, cpu temp etc. - No live update.
 
-- **Screen Orientation**
+- **Screen Orientation**<br>
     **Normal**
-    No rotation
+    No rotation<br>
     **180° Rotated**
     Rotate screen 180°
 
-- **Start Mode Openauto**
+- **Start Mode Openauto**<br>
     **EGL**
-    Start openauto in egl mode without x11 server
+    Start openauto in egl mode without x11 server<br>
     **X11**
     Start openauto inside an x11 server
 
