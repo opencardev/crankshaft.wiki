@@ -68,42 +68,42 @@
 
 <b>* CS Base</b>
 
-- System information
+- **System information**
     Shows system informations like version, cpu speed, cpu temp etc. - No live update.
 
-- Screen Orientation
-  | Normal
+- **Screen Orientation**
+    **Normal**
     No rotation
-  | 180° Rotated
+    **180° Rotated**
     Rotate screen 180°
 
-- Start Mode Openauto
-  | EGL
+- **Start Mode Openauto**
+    **EGL**
     Start openauto in egl mode without x11 server
-  | X11
+    **X11**
     Start openauto inside an x11 server
 
-- Auto day/night
+- **Auto day/night**
   This values are only working if your system has a configured rela time clock.
-  | Start Day
+    **Start Day**
     The hour day starts for you
 
-  | Start Hour Night
+    **Start Hour Night**
     The hour night starts for you
 
-- Timer
-  | Shotdown Timeout
+- **Timer**
+    **Shotdown Timeout**
     Set the timeout the system will shutdown if no device is connected. Connecting a device will stop it.
     Disconnecting your device will restart it.
-    | Disable
+    **Disable**
       Permanently disable the timeout
 
-  | Screen Off Timeout
+    **Screen Off Timeout**
     Set the timeout the screen goes black if no device is connected. Connecting a device will stop it.
     Disconnecting your device will restart it.
     Note: If your screen goes to sleep tap on screen to reactivate and restart the timer. Also other inputs like
     keyboard cann wakeup the screen by hitting the "anykey" :-).
-    | Disable
+      **Disable**
       Permanently disable the timeout
 
 <b>* CS Env</b>
