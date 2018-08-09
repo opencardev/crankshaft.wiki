@@ -11,9 +11,9 @@ Feel free to open an issue if you experience any problems or have a feature requ
 
 Examples of available commands, as of version 1.0.9, include:
 
-`crankshaft rtc ds1307` - set up your ds1307 real time clock (RTC) HAT
+`crankshaft rtc ds1307` - set up your DS1307 real time clock (RTC) HAT
 
-`crankshaft hifiberry dacplus` - set up your HiFiberry DAC plus HAT
+`crankshaft hifiberry dacplus` - set up your [HiFiBerry DAC+](https://www.hifiberry.com/products/dacplus/) HAT
 
 `crankshaft gpio status` - list the state of configured GPIO pins
 
