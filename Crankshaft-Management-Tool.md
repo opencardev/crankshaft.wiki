@@ -1,10 +1,7 @@
-The Crankshaft Management Tool (csmt)
 
-On CS-NG you have a new command via shell called `crankshaft`
+CS-NG now includes the Crankshaft Management Tool (csmt) accessible shell through  a new `crankshaft` command.
 
-This is a central management tool to setup your system, configure it and setup hardware.
-
-It is also used if you do some setup via settings in gui to have a central way.
+A central tool for setting up, configuring and managing your system, including hardware, the `csmt` is the basis for the graphical settings tool in order to keep functionality centralised.
 
 Here is an overview of current (1.0.9) available commands. The tool will be continious updated if needed.
 
