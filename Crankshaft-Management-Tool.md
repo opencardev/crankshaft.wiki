@@ -1,24 +1,23 @@
 
-CS-NG now includes the Crankshaft Management Tool (csmt) accessible shell through  a new `crankshaft` command.
+CS-NG now includes the Crankshaft Management Tool (`csmt`).
 
-A central tool for setting up, configuring and managing your system, including hardware, the `csmt` is the basis for the graphical settings tool in order to keep functionality centralised.
+A tool for setting up, configuring and managing your system - including hardware - the `csmt` is available through a terminal, via a new `crankshaft` command, and is also used by the graphical settings tool to keep functionality centralised. 
 
-Here is an overview of current (1.0.9) available commands. The tool will be continious updated if needed.
+The `csmt` can be run as a normal `pi` user. There's no need to use `sudo` because, if needed, the tool
+uses `sudo` itself to execute commands.
 
-If you use it you can do it as normal pi user - no need to use it via sudo cause if needed the tool
-uses it to execute commands.
+Feel free to open an issue if you experience any problems or have a feature request for new `csmt` functionality.
 
-Feel free to open feature issues if any problem is happening or new commands are needed to include.
+`csmt` will be continious updated as needed.
 
+Examples of available commands, as of version 1.0.9, include:
 
-Here are some samples:</p>
+`crankshaft rtc ds1307` - set up your ds1307 real time clock (RTC) HAT
 
-`crankshaft rtc ds1307` - this will setup your ds1307 real time clock
+`crankshaft hifiberry dacplus` - set up your HiFiberry DAC plus HAT
 
-`crankshaft hifiberry dacplus` - this will setup your hifiberry dac plus
+`crankshaft gpio status` - list the state of configured GPIO pins
 
-`crankshaft gpio status` - This will list the state of configured gpio's used by CS-NG
+Hopefully `csmt` will be easy to use.
 
-and so on - i think it will be easy to use.
-
-To get a full list of commands type `crankshaft` in your shell.
+For a full list of functionality and correspnding commands, type `crankshaft` in your terminal and hit `enter`.
