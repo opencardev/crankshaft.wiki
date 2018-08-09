@@ -84,7 +84,7 @@
     Start openauto inside an x11 server
 
 - **Auto day/night**
-  This values are only working if your system has a configured rela time clock.
+  This values are only working if your system has a configured real time clock.
     **Start Day**
     The hour day starts for you
 
