@@ -1,10 +1,10 @@
-<b>* General</b>
+<b>Tab General</b>
 - **Handedness of traffic**<br>
     Change this based on the direction of traffic in your country.
 - **Show clock**<br>
     Enables/Disables the clock display. This needs a reboot cause it's not dynamic used.
 
-<b>* Video</b>
+<b>Tab Video</b>
 - **Frame rate**<br>
     Sets the refresh rate of the screen.
     WARNING: Some users have reported issues using 60 fps.
@@ -25,7 +25,7 @@
     This changes the size of the objects on the screen (android auto not the main gui), soft buttons, cards, etc...
     Larger values will increase the size.
 
-<b>* Audio</b>
+<b>Tab Audio</b>
 - **Audio channels**<br>
     Toggle audio channel output between Raspberry Pi and phone.
     Disable one or both of these if you want to use your car’s built in Bluetooth to handle
@@ -44,7 +44,7 @@
 - **Capture volume**<br>
     Set the volume for audio input device (mic).
 
-<b>* Input</b>
+<b>Tab Input</b>
 
 - **Enable touchscreen**<br>
     Enables/Disables the touch screen input to the Raspberry Pi.
@@ -52,9 +52,9 @@
 - **Buttons**<br>
     Allows mapping of keyboard keys to Android Auto actions.
 
-<b>* Wireless</b>
+<b>Tab Wireless</b>
 
-- **Bluetooth adapter**<br>
+- **Bluetooth adapter**<br><br>
     **Disable Bluetooth**<br>
     Leave this checked if your car has built in Bluetooth and you want to continue using it
     for phone calls.
@@ -66,18 +66,18 @@
     **Use external adapter**<br>
     Use a USB Bluetooth dongle, you must provide the MAC address of the physical adapter.
 
-<b>* CS Base</b>
+<b>Tab CS Base</b>
 
 - **System information**<br>
     Shows system informations like version, cpu speed, cpu temp etc. - No live update.
 
-- **Screen Orientation**<br>
+- **Screen Orientation**<br><br>
     **Normal**<br>
     No rotation<br>
     **180° Rotated**<br>
     Rotate screen 180°
 
-- **Start Mode Openauto**<br>
+- **Start Mode Openauto**<br><br>
     **EGL**<br>
     Start openauto in egl mode without x11 server<br>
     **X11**<br>
@@ -106,7 +106,7 @@
       **Disable**<br>
       Permanently disable the timeout
 
-<b>* CS Env</b>
+<b>Tab CS Env</b>
 
-<b>* CS HW</b>
+<b>Tab CS HW</b>
 
