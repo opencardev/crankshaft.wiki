@@ -6,9 +6,8 @@
 
 <b>Tab Video</b>
 - **Frame rate**<br>
-    Sets the refresh rate of the screen.
-    _WARNING:_<br>
-    Some users have reported issues using 60 fps.
+    Sets the refresh rate of the screen.<br>
+    _WARNING:_ Some users have reported issues using 60 fps.
 
 - **Resolution**<br>
     Change this according to the resolution of your display.
