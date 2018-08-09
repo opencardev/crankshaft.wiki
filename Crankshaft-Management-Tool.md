@@ -19,4 +19,4 @@ Examples of available commands, as of version 1.0.9, include:
 
 Hopefully `csmt` will be easy to use.
 
-For a full list of functionality and corresponding commands, type `crankshaft` in your terminal and hit `enter`.
+For a full list of functionality and corresponding commands, type `crankshaft` in your terminal and hit `Enter`.
