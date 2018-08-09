@@ -12,7 +12,7 @@
 - **Resolution**<br>
     Change this according to the resolution of your display.
 
-- **Display**<br>
+- **Display**<br><br>
     **Layer index**<br>
     Overrides how the video feed from Android Auto is drawn. Typically 1 or 2 on EGL and 0
     on X. This is set automatically by Crankshaft.
@@ -91,7 +91,7 @@
     **Start Hour Night**<br>
     The hour night starts for you
 
-- **Timer**<br>
+- **Timer**<br><br>
     **Shutdown Timeout**<br>
     Set the timeout the system will shutdown if no device is connected. Connecting a device will stop it.
     Disconnecting your device will restart it.<br>
