@@ -94,7 +94,7 @@
 - **Timer**
     **Shotdown Timeout**
     Set the timeout the system will shutdown if no device is connected. Connecting a device will stop it.
-    Disconnecting your device will restart it.
+    Disconnecting your device will restart it.<br>
     **Disable**
       Permanently disable the timeout
 
@@ -102,7 +102,7 @@
     Set the timeout the screen goes black if no device is connected. Connecting a device will stop it.
     Disconnecting your device will restart it.
     Note: If your screen goes to sleep tap on screen to reactivate and restart the timer. Also other inputs like
-    keyboard cann wakeup the screen by hitting the "anykey" :-).
+    keyboard cann wakeup the screen by hitting the "anykey" :-).<br>
       **Disable**
       Permanently disable the timeout
 
