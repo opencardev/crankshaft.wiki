@@ -1,7 +1,7 @@
 <b>* General</b>
-- Handedness of traffic
+- **Handedness of traffic**
     Change this based on the direction of traffic in your country.
-- Show clock
+- **Show clock**
     Enables/Disables the clock display. This needs a reboot cause it's not dynamic used.
 
 <b>* Video</b>
@@ -13,15 +13,15 @@
     Change this according to the resolution of your display.
 
 - Display
-  | Layer index
+    **Layer index**
     Overrides how the video feed from Android Auto is drawn. Typically 1 or 2 on EGL and 0
     on X. This is set automatically by Crankshaft.
 
-  | Margin width / Margin height
+    **Margin width / Margin height**
     Sets the video output overscan. HDMI screens should be left at 0, RCA screens can use
     this to eliminate clipping or black bars.
 
-  | Screen DPI
+    **Screen DPI**
     This changes the size of the objects on the screen (android auto not the main gui), soft buttons, cards, etc...
     Larger values will increase the size.
 
