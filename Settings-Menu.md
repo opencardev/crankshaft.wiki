@@ -91,7 +91,7 @@
     **Start Hour Night**
     The hour night starts for you
 
-- **Timer**
+- **Timer**<br>
     **Shotdown Timeout**
     Set the timeout the system will shutdown if no device is connected. Connecting a device will stop it.
     Disconnecting your device will restart it.<br>
