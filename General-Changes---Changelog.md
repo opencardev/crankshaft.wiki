@@ -69,3 +69,22 @@ Changelog:
 - More agressiv handling and failsaves for CSSTORAGE to prevent from unavailable state after corruption (auto fsck etc.)
 - Added shutdown by ignition - GPIO must be low for Delay time to trigger shutdown
 - Ignition shutdown and timer shutdown will now save last settings/status.
+
+<b>Pre5 | 2018-08-10-crankshaft-ng-56D1948.zip</b>
+
+- Brightness slider not accessible fixed
+- Reorganize settings menu
+- Lock settings menu during system config is in progress
+- Wifi client and hotspot setup added to settings - Bluetooth tab renamed to Wireless to combine bluetooth and wifi
+  (to enter passwords use physical keyboard - no on-screen-keyboard available)
+- Failsave for 0% volume on startup
+- Pulseaudio limit to prevent from volume > 100%
+- Cleanup pulsaudio config
+- Hardware setup is now optional and not auto executed on save - Select checkbox if hardware setup should be done on save
+- Fixes for custom brightnes command
+- Openauto is now using brightness values from crankshaft_env.sh for slider min/max/step - current value is visible on slider
+- Fixes for audioinjector setup and gui match
+- Timezone is now setable without rtc
+- Fixed startup state day/night if rtc is used
+- For kodi-users: gui will now show a black image during kodi is running
+  This prevents from unwanted openauto gui parts behind videos or dimmed kodi gui
