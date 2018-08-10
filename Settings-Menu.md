@@ -114,7 +114,7 @@
 
 <b>Tab CS HW</b>
 - **Hardware Setup**<br><br>
-  Here you can setup your aditional hardware like audio dac's and rtc.
+  Here you can setup your additional hardware like audio dac's and rtc.
 
     **DAC**<br>
     This list contains the dac's where CS-NG knows how to setup. If a known dac is configured the box is preselected.<br>
