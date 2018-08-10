@@ -39,10 +39,14 @@
     changed audio hardware. This is needed to get the volume bars working.
 
 - **Playback volume**<br>
-    Set the volume for audio output device.
+    Set the volume for audio output device.<br>
+    _NOTE:_ To prevent from starting with low volume `STARTUP_VOL_MIN` in crankshaft_env.sh is checked and if current<br>
+    level is set lower than this the volume is set back to a failsafe of 50%.
 
 - **Capture volume**<br>
-    Set the volume for audio input device (mic).
+    Set the volume for audio input device (mic).<br>
+    _NOTE:_ To prevent from starting with low volume `STARTUP_VOL_MIN` in crankshaft_env.sh is checked and if current<br>
+    level is set lower than this the volume is set back to a failsafe of 50%.
 
 <b>Tab Input</b>
 
