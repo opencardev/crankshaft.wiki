@@ -36,7 +36,10 @@
 
 - **Pulseaudio input / output**<br>
     This will select the used devices by pulseaudio. Make sure you will save the settings on new setup or after
-    changed audio hardware. This is needed to get the volume bars working.
+    changed audio hardware. This is needed to get the volume bars working.<br><br>
+    _NOTE:_ If no audio hardware is detected by pulseaudio you get the note in the box.<br>
+            If audio hardware is detected but was not defined to use as default for pulseaudio<br>
+            in /etc/pulse/client.conf 'not selected' is shown.
 
 - **Playback volume**<br>
     Set the volume for audio output device.<br><br>
