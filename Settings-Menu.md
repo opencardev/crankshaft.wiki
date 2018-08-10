@@ -40,12 +40,12 @@
 
 - **Playback volume**<br>
     Set the volume for audio output device.<br><br>
-    _NOTE:_ To prevent from starting with low volume `STARTUP_VOL_MIN` in crankshaft_env.sh is checked and if current<br>
+    _NOTE:_ To prevent from starting with low volume `STARTUP_VOL_MIN` in crankshaft_env.sh is checked and if current
     level is set lower than this the volume is set back to a failsafe of 50%.
 
 - **Capture volume**<br>
     Set the volume for audio input device (mic).<br><br>
-    _NOTE:_ To prevent from starting with low volume `STARTUP_VOL_MIN` in crankshaft_env.sh is checked and if current<br>
+    _NOTE:_ To prevent from starting with low volume `STARTUP_VOL_MIN` in crankshaft_env.sh is checked and if current
     level is set lower than this the volume is set back to a failsafe of 50%.
 
 <b>Tab Input</b>
