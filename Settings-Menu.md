@@ -113,4 +113,17 @@
 <b>Tab CS Env</b>
 
 <b>Tab CS HW</b>
+- **Hardware Setup**<br><br>
+  Here you can setup your aditional hardware like audio dac's and rtc.
 
+    **DAC**<br>
+    This list contains the dac's where CS-NG knows how to setup.<br>
+    To set it up select your dac, check the box `Exec setup on save` and push button save.<br>
+
+    **RTC**<br>
+    This list contains the rtc's where CS-NG knows how to setup.<br>
+    To set it up select your dac, check the box `Exec setup on save` and push button save.<br>
+
+    **Timezone**<br>
+    Select your timezone.<br>
+    To set it up select your dac, check the box `Exec setup on save` and push button save.<br>
