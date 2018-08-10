@@ -118,7 +118,7 @@
 
     **DAC**<br>
     This list contains the dac's where CS-NG knows how to setup. If a known dac is configured the box is preselected.<br>
-    To set it up select your dac, check the box `Exec setup on save` and push button save.<br>
+    To set it up select your dac, check the box `Exec setup on save` and push button save.<br><br>
     _Note:_ If you select `custom` the default input and output device is removed from pulseaudio<br>
             client.conf. In this case the volume control sliders won't work cause CS-NG doesn't know<br>
             which device should be controlled.<br>
@@ -126,7 +126,7 @@
 
     **RTC**<br>
     This list contains the rtc's where CS-NG knows how to setup. If a known rtc is configured the box is preselected.<br>
-    To set it up select your dac, check the box `Exec setup on save` and push button save.<br>
+    To set it up select your dac, check the box `Exec setup on save` and push button save.<br><br>
     _Note:_ If you select `none` the rtc config will be removed.<br>
 
     **Timezone**<br>
