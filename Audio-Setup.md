@@ -14,7 +14,7 @@
   `gui -> settings -> CS HW -> DAC` -> `select your DAC`, check `Exec on save`<br>save settings and reboot.
   This will enter the needed entries in config.txt for dtoverlay etc.
 - As alternate you can use the Crankshaft Management Tool in shell to setup supported DAC's.
-- If your DAC is not known by CS-NG you have to setup config.txt yourselve.
+- If your DAC is not known by CS-NG you have to setup config.txt yourselve.<p>
 
 <b>* General: Tell CS-NG Which Audio Devices To Use</b>
 
