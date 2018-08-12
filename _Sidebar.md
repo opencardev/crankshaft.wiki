@@ -27,3 +27,4 @@
 * [Dev Mode & Debug Mode](https://github.com/opencardev/crankshaft/wiki/Dev-Mode-&-Debug-Mode)
 * [External Storage](https://github.com/opencardev/crankshaft/wiki/External-Storage)
 * [Settings Menu](https://github.com/opencardev/crankshaft/wiki/Settings-Menu)
+* [Audio Setup](https://github.com/opencardev/crankshaft/wiki/Audio-Setup)
