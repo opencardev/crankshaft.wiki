@@ -16,7 +16,7 @@
 - As alternate you can use the Crankshaft management Toll in shell to setup supported DAC's.
 - If your DAC is not known by CS-NG you have to setup config.txt yourselve.
 
-<b>* Tell CS-NG Which Audio Devices To Use</b>
+<b>* General: Tell CS-NG Which Audio Devices To Use</b>
 
 - Make sure you have rebooted your system after setup hardware via gui to be sure needed dtoverlays are loaded
   to activate your hardware.
