@@ -88,3 +88,10 @@ Changelog:
 - Fixed startup state day/night if rtc is used
 - For kodi-users: gui will now show a black image during kodi is running
   This prevents from unwanted openauto gui parts behind videos or dimmed kodi gui
+
+<b>Pre5-1 | 2018-08-11-crankshaft-ng-38F2EEF.zip</b>
+
+- Removed handling of wifi credentials. This caused some breaks - sorry.
+  Only the ssid which is configured is shown now. Setup must be done like
+  before in crankshaft_env.sh.
+- Setup for RPi-Cam module was added.
