@@ -10,8 +10,8 @@
 <b>* GPIO Connected Audio Card Installation</b>
 
 - Install the dac to your rpi before startup.
-- If you dac is supported by CS-NG you can finalize the hardware setup in
-  `gui -> settings -> CS HW -> DAC` -> `select your DAC`, check `Exec on save` -> save settings and reboot.
+- If you dac is supported by CS-NG you can finalize the hardware setup in<br>
+  `gui -> settings -> CS HW -> DAC` -> `select your DAC`, check `Exec on save`<br> -> save settings and reboot.
   This will enter the needed entries in config.txt for dtoverlay etc.
 - As alternate you can use the Crankshaft management Toll in shell to setup supported DAC's.
 - If your DAC is not known by CS-NG you have to setup config.txt yourselve.
