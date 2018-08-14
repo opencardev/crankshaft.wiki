@@ -1,1 +1,1 @@
-[Apps supported by Android Auto](https://play.google.com/store/apps/collection/promotion_3001303_android_auto_all?e=-EnableAppDetailsPageRedesign)
+Google Play: [Apps supported by Android Auto](https://play.google.com/store/apps/collection/promotion_3001303_android_auto_all?e=-EnableAppDetailsPageRedesign)
