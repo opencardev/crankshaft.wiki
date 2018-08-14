@@ -1,24 +1,25 @@
 ## Using default Raspberry Pi audio
 
-1.  Nothing special to do on fresh installations.
+1.  Nothing special to do on fresh installations
 
 ## Using a USB audio card
 
-1. Connect the usb device to your rpi before startup.
-2. Make sure you are using a device which is supported by linux/raspbian.
+
+1. Make sure your device is supported by linux/raspbian
+2. Connect the USB device to your Raspberry Pi before startup
 
 ## Using a GPIO-connected audio device
 
-1. Install the dac to your rpi before startup.
-2. If you dac is supported by CS-NG you can finalize the hardware setup in<br>
+1. Install the DAC to your Raspberry Pi before startup
+2. If you DAC is supported by CS-NG you can finalize the hardware setup in<br>
   `gui -> settings -> CS HW -> DAC` -> `select your DAC`, check `Exec on save`<br>save settings and reboot.
   This will enter the required lines in the `config.txt` file, such as `dtoverlay`, etc.
-3. As alternate you can use the Crankshaft Management Tool in shell to setup supported DACs.
+3. Alternatively you can use the Crankshaft Management Tool via a terminal to set up supported DACs.
 4. If your DAC is not supported by CS-NG you will have to set it up yourself<br><br>
 
 ## Generally: Tell CS-NG which audio devices to use
 
-1. Make sure you have rebooted your system after setup hardware via gui to be sure needed dtoverlays are loaded to activate your hardware.
+1. Make sure you have rebooted your system after setting up your hardware via the GUI to be sure the required dtoverlays for your hardware are loaded
 2. Enter `gui -> settings -> audio -> pulseaudio input/output device`
 3. your output and input device
 4. Set the volume you wish to use for playback and capture
