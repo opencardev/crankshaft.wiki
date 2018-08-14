@@ -20,9 +20,10 @@
 
 - Make sure you have rebooted your system after setup hardware via gui to be sure needed dtoverlays are loaded to activate your hardware.
 - Enter `gui -> settings -> audio -> pulseaudio input/output device`
-- Selct your output and input device to use
-- Select volume to use for playback and capture
+- Select your output and input device
+- Set the volume you wish to use for playback and capture
 - Save
-- Pulseaudio will now use your selected audio device if you connect your phone.
+
+Pulseaudio will now use your selected audio device if you connect your phone.
 
 
