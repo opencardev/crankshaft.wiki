@@ -34,7 +34,7 @@ Say no more. You can use the [Android Auto Head Unit Emulator](https://play.goog
 I want feature X, Y, Z...
 ------------
 
-Crankshaft is in an early stage of development so certain things are prioritized over others. For example, if possible, bugs get prioritized over enhancements. Earlier milestone bugs are prioritized over others when possible. To see in general what the developer(s) are prioritizing, please see the [philosophy](https://github.com/htruong/crankshaft/wiki/Project-philosophy) page. 
+Crankshaft is in an early stage of development so, where possible, bugs get prioritized over enhancements. Earlier milestone bugs are prioritized over others when possible. To see in general what the developer(s) are prioritizing, please see the [philosophy](https://github.com/htruong/crankshaft/wiki/Project-philosophy) page. 
 
 Personally, Huan is currently writing his thesis so he might get extremely busy and none of the things that he promised to do might happen at a reasonable time at all. However, this project is hoping to get to a point that anyone can build the system automatically, so Huan can step down from being the dictator who releases new versions of Crankshaft.
 
