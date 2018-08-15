@@ -29,7 +29,7 @@ Android Auto only supports a few fixed resolutions, of which 600p is not an opti
 
 I want to run this on an Android tablet...
 ------------
-Say no more. Use [this program: Android Auto Head Unit Emulator](https://play.google.com/store/apps/details?id=gb.xxy.hr&hl=en) :).
+Say no more. You can use the [Android Auto Head Unit Emulator](https://play.google.com/store/apps/details?id=gb.xxy.hr&hl=en) :).
 
 I want feature X, Y, Z...
 ------------
