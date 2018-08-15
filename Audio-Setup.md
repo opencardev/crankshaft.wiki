@@ -11,9 +11,8 @@
 ## Using a GPIO-connected audio device
 
 1. Install the DAC to your Raspberry Pi before startup
-2. If you DAC is supported by CS-NG you can finalize the hardware setup in<br>
-  `gui -> settings -> CS HW -> DAC` -> `select your DAC`, check `Exec on save`<br>save settings and reboot.
-  This will enter the required lines in the `config.txt` file, such as `dtoverlay`, etc.
+2. If you DAC is supported by CS-NG you can finalize the hardware setup in Settings (gear icon), `CS HW` tab, `DAC`, `select your DAC`, check `Exec on save`, save settings and reboot.
+The required lines in the `config.txt` file, such as `dtoverlay=example`, will be added for you.
 3. Alternatively you can use the Crankshaft Management Tool via a terminal to set up supported DACs.
 4. If your DAC is not supported by CS-NG you will have to set it up yourself<br><br>
 
