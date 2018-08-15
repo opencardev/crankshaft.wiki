@@ -2,7 +2,7 @@ You can simply make a ON/OFF button for the Pi using GPIO3 and GPIO27 pins.
 
 
 Note:
-You Need a 5 pin relay and the shutdown/reboot script.
+You need a 5 pin relay and the shutdown/reboot script.
 
 
 
@@ -27,10 +27,10 @@ The common contact 30 of the relay you connect to pin 6 (GROUND)
 
 
 Function:
-When you turn on the ignition then the relay gets 12 volt and closes the relay Switch(87/30).
-This will set GPIO3 LOW and the PI boots.
+When you turn on the ignition the relay gets 12 volts and closes the relay Switch(87/30).
+This sets GPIO3 to LOW and your Pi will boot.
 
-When you turn the ignition off  the relay closes the Switch contacts(87a/30) and GPIO27 is set LOW. The Pi shuts down when ignition is off at least for 5 seconds (TIME is setable in the script)
+When you turn the ignition OFF  the relay closes the Switch contacts(87a/30) and GPIO27 is set LOW. The Pi shuts down when ignition is off for at least 5 seconds (TIME is setable in the script)
 
 Relay with wiring harness: https://www.amazon.com/gp/product/B01N66W2XF/
 
