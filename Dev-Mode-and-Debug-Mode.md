@@ -10,6 +10,8 @@ The dev mode gives you access to all parts of the system.
 
 ### How to enable?
 
+There are three methods available for enabling Dev Mode:
+
 1. Via `/boot/crankshaft/crankshaft_env.sh` -> `DEV_MODE=1`
 2. By creating a file named `ENABLE_DEVMODE` on a USB stick, inserting the USB stick and rebooting
 3. Within the Crankshaft settings app, `CS Env` tab, `Enable GPIO`, choose a low setting
