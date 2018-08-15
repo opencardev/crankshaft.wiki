@@ -30,7 +30,9 @@ This sets GPIO3 to LOW and your Pi will boot.
 When you turn the ignition OFF  the relay closes the Switch contacts(87a/30) and GPIO27 is set LOW. The Pi shuts down when ignition is off for at least 5 seconds (TIME is setable in the script)
 
 Relay with wiring harness: 
+
 ![](https://www.amazon.com/gp/product/B01N66W2XF/)
+
 https://www.amazon.com/gp/product/B01N66W2XF/
 
 Above is a link to Amazon but any other 12 volt/5 pin relay will work!
