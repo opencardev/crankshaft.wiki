@@ -6,7 +6,7 @@
 
 Thats it.
 
-## Updating your CS-NG installation
+## Updating your installation
 
 Note: Don't remove the USB stick during the whole flash process until system is up in normal mode again!
 
