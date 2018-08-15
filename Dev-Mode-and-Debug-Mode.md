@@ -16,7 +16,7 @@ There are three methods available for enabling Dev Mode:
 2. By creating a file named `ENABLE_DEVMODE` on a USB stick, inserting the USB stick and rebooting
 3. Within the Crankshaft settings app, `CS Env` tab, `Enable GPIO`, choose a low setting
 
-Note: You can optionally set `DEV_MODE_APP=1` if you want OpenAuto to start, instead of the dev mode default of booting to shell (terminal). `/boot/crankshaft/crankshaft_env.sh` will be checked for `DEV_MODE_APP=1`, to determine whether to start OpenAuto, regardless of which method used to enable Dev Mode.
+**Note**: You can optionally set `DEV_MODE_APP=1` if you want OpenAuto to start, instead of the dev mode default of booting to shell (terminal). `/boot/crankshaft/crankshaft_env.sh` will be checked for `DEV_MODE_APP=1`, to determine whether to start OpenAuto, regardless of which method used to enable Dev Mode.
 
 ## Debug Mode
 
