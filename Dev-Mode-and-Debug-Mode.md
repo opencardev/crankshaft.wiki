@@ -7,7 +7,6 @@ The dev mode gives you access to all parts of the system.
 1. Filesystem is mounted in read write mode
 2. Network is enabled, allowing SSH access
 3. System boots to shell (terminal)
-4. 
 
 ### How to enable?
 
