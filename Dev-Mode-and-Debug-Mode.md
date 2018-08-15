@@ -4,7 +4,7 @@ The dev mode gives you access to all parts of the system. The filesystem is moun
 
 How to enable?
 
-1. You can enable the dev mode in `/boot/cankshaft/crankshaft_env.sh` -> `DEV_MODE=1`
+1. You can enable the dev mode in `/boot/crankshaft/crankshaft_env.sh` -> `DEV_MODE=1`
    By default system boots to shell. You can optionally set `DEV_MODE_APP=1` to trigger start of openauto in dev mode.
 
 1. You can place a file called `ENABLE_DEVMODE` on a usb stick an connect it to the system.
