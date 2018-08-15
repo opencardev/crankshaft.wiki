@@ -20,7 +20,7 @@ The required lines in the `config.txt` file, such as `dtoverlay=example`, will b
 
 1. Make sure you have rebooted your system after setting up your hardware via the GUI to be sure the required dtoverlays for your hardware are loaded
 2. Enter `gui -> settings -> audio -> pulseaudio input/output device`
-3. your output and input device
+3. Select your output and input device
 4. Set the volume you wish to use for playback and capture
 5. Save
 
