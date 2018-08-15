@@ -1,81 +1,78 @@
-Starting with CS-NG a lot of things has changed and enhanced.
+Starting with CS-NG a lot of things have changed or received enhancement.
 
-The system got a full redesign not longer based on a prepacked raspbian lite image
-to skip cleaning up unwanted packages arriving with this.
+Crankshaft is no longer based on Raspbian Lite so there's no need to clean unwanted packages anymore.
 
-It is now build with the pi-gen system using debootstrap.
+Crankshaft is now built with the pi-gen system using debootstrap.
 
-If you are coming from classic crankshaft don't copy config files etc. cause some params has changed - do a clean start.
+If you are coming from Classic Crankshaft, don't copy config files etc. because some params have changed. Best to do a clean install.
 
-As you can imagine the doc for a new system - which is still fast growing up - needs a lot of time
-and can't be really up to date until a stable release has arrived.
+As you can imagine, the documentation for a new, rapidly-growing distribution takes a lot of time
+and can't really be up to date until a stable release has arrived.
 
-<b>Whats generally new?</b>
+## What's generally new?
 
-- A new management tool for a central and userfriendly system handling.
-- The system can now be updated via usb stick - no need to remove the sd card anymore.
-- A external storage is now usable for kodi home folder and dashcam recordings in read write mode.
-- Screen wake up by touching it afer is has gone blanked.
-- Only two timers for auto off screen and auto shutdown.
-- Debug mode starting with Pre4.
+- A new management tool for central, user-friendly settings  management
+- Crankshaft can now be updated via a USB stick, no need to remove the SD card anymore
+- External storage is now usable for the Kodi home folder and dashcam recordings in read write mode
+- The screen will now wake up if you touch it after it has gone blank
+- Only two timers for auto off screen and auto shutdown
+- Debug mode starting with Pre4
 
 Changelog:
 
 <b>Pre1 | 2018-07-01-crankshaft-ng-C223D7B.zip (1st publiched pre release)</b>
 
-- Added day/night switching to OpenAuto GUI. It also triggers android auto to day/night on connect.
-- Dashcam/Rearcam with Rpi cam module.
-- Wifi client / Hotspot in dev mode.
+- Added day/night switching to OpenAuto GUI. It also triggers Android Auto to day/night on connect.
+- Dashcam/Rearcam with Rpi cam module
+- WiFi client / Hotspot in dev mode
 
 <b>Pre2 | 2018-07-08-crankshaft-ng-D28B897.zip</b>
 
 - Rework external storage "RECORD" to "CSSTORAGE" to also address #133
-  Now a permanent storage is available for system
+  Now permanent storage is available for system
 - Serial usage for Backup/Restore on system flash
-- Add "max_usb_current=1" as default to config.txt
-- Fix a bug in Tap2wake service (possible adressing display not responding issues)
-- Added autoapp_helper to set/get system values via gui
-- Custom motd message
-- Including gpio trigger service to show/hide rearcam by external signal
-- Including timer startup service to get timer started on boot
+- Add `max_usb_current=1` as a default setting in `config.txt`
+- Fixed a bug in Tap2wake service (possible adressing display not responding issues)
+- Added autoapp_helper to set/get system values via GUI
+- Custom MOTD message
+- Inclusion of a GPIO trigger service to show/hide rearcam via an external signal
+- Inclusion of a timer startup service to get timer started on boot
 - New settings tab "crankshaft ng" with system information and controls (will be extended from time to time)
-- Including high experimental volume controls for master playback and capture
-- Including additianl redirects to tmpfs
-- Fix audio volume restore by changed handling
+- Inclusion of highly experimental volume controls for master playback and capture
+- Inclusion of additional redirects to tmpfs
+- Fixed audio volume restore by changed handling
 
 <b>Pre3 | 2018-07-13-crankshaft-ng-9B0FBA9.zip </b>
 
 - Fixes / cleanups
-- Extended settings with full config for gpio's | day/night time | egl/x11 | flipped/unflipped | timer adjustment
-- Single gpio's can now be disabled by setting to 0
-- Auto update crankshaft_env.sh with new params if added
+- Extended settings with full config for GPIOs | day/night time | EGL/X11 | flipped/unflipped | timer adjustment
+- Single GPIOs can now be disabled by setting to 0
+- Auto update `crankshaft_env.sh` with new params if added
 - Failsafe rtc
-- Gui rework
-- Performance tuning os
+- GUI rework
+- Performance tuning OS
 
 <b>Pre4 | 2018-08-03-crankshaft-ng-937374A.zip</b>
 
-- Hardware-Setup via gui / Setup for audio DAC's and RTC's can be done via gui
-- IQaudIO DAC's added / some general setup optimizations for dac's
+- Hardware setup via GUI / Setup for audio DAC's and RTC's can be done via GUI
+- IQaudIO DAC's added / some general setup optimizations for DAC's
 - Rework audio hardware handling / Now all is handled by pulseaudio - you MUST select input/output device in settings
-  Default input and output for pulseaudio is released via client.conf
+  Default input and output for pulseaudio is released via `client.conf`
 - Custom brightness command added / brightness value can be redirected to custom command (if enabled it is shown in settings)
-- Disabled watchdog in dev mode to prevent from reboots on long apt installs
-- Screen and shutdown timer can now be permanent disabled via gui
-- Make debug mode available via gui - System can boot into debug mode. In this state system runs in normal state (read only,
-  timers active etc.) but allows network connection and you get a button on mainscreen to create a debug log which collects
-  a lot of system informations and configs. A zip called debug.zip is placed on /boot after creation. Passwords from
-  wifi will be cleaned. If you have problems which can't be identified create it and add the zip to issues.
-- More agressiv handling and failsaves for CSSTORAGE to prevent from unavailable state after corruption (auto fsck etc.)
+- Disabled watchdog in dev mode to prevent reboots on long `apt` installs
+- Screen and shutdown timer can now be permanent disabled via GUI
+- Make debug mode available via GUI - System can boot into debug mode. In this state system runs in normal state (read only,
+  timers active etc.) but allows network connection and you get a button on mainscreen to create a debug log which collects a lot of system information and configuration details. A zip called `debug.zip` is placed in `/boot` after creation. Passwords from WiFi will be cleaned. If you have problems which can't be identified create an Issue with the `zip` attached
+- More aggressive handling and failsaves for CSSTORAGE to prevent from unavailable state after corruption (auto `fsck` etc.)
 - Added shutdown by ignition - GPIO must be low for Delay time to trigger shutdown
-- Ignition shutdown and timer shutdown will now save last settings/status.
+- Ignition shutdown and timer shutdown will now save last settings/status
 
 <b>Pre5 | 2018-08-10-crankshaft-ng-56D1948.zip</b>
 
 - Brightness slider not accessible fixed
 - Reorganize settings menu
 - Lock settings menu during system config is in progress
-- Wifi client and hotspot setup added to settings - Bluetooth tab renamed to Wireless to combine bluetooth and wifi
+- WiFi client and hotspot setup added to settings - Bluetooth tab renamed to Wireless to combine bluetooth and wifi
   (to enter passwords use physical keyboard - no on-screen-keyboard available)
 - Failsave for 0% volume on startup
 - Pulseaudio limit to prevent from volume > 100%
