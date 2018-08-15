@@ -18,7 +18,7 @@ and can't really be up to date until a stable release has arrived.
 - Only two timers for auto off screen and auto shutdown
 - Debug mode starting with Pre4
 
-Changelog:
+## Changelog:
 
 <b>Pre1 | 2018-07-01-crankshaft-ng-C223D7B.zip (1st publiched pre release)</b>
 
@@ -79,16 +79,14 @@ Changelog:
 - Cleanup pulsaudio config
 - Hardware setup is now optional and not auto executed on save - Select checkbox if hardware setup should be done on save
 - Fixes for custom brightnes command
-- Openauto is now using brightness values from crankshaft_env.sh for slider min/max/step - current value is visible on slider
-- Fixes for audioinjector setup and gui match
-- Timezone is now setable without rtc
-- Fixed startup state day/night if rtc is used
-- For kodi-users: gui will now show a black image during kodi is running
-  This prevents from unwanted openauto gui parts behind videos or dimmed kodi gui
+- OpenAuto is now using brightness values from `crankshaft_env.sh` for slider min/max/step - current value is visible on slider
+- Fixes for audioinjector setup and GUI match
+- Timezone is now setable without RTC
+- Fixed startup state day/night if RTC is used
+- For Kodi users: GUI will now show a black image while Kodi is running to prevent unwanted OpenAuto GUI sections displaying behind videos or dimmed Kodi GUI
 
 <b>Pre5-1 | 2018-08-11-crankshaft-ng-38F2EEF.zip</b>
 
-- Removed handling of wifi credentials. This caused some breaks - sorry.
-  Only the ssid which is configured is shown now. Setup must be done like
-  before in crankshaft_env.sh.
-- Setup for RPi-Cam module was added.
+- Removed handling of WiFi credentials. This caused some breaks - sorry.
+  Only the SSID which is configured is shown now. Setup must be done like before in `crankshaft_env.sh`
+- Setup for RPi-Cam module was added
