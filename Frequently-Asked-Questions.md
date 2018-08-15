@@ -12,11 +12,11 @@ If you want a system for developing new features or testing new ideas, try cloni
 I have a Pi3. How can I test Crankshaft compatibility with my phone before I spend the money to buy the official screen?
 -------------
 
-Write the Crankshaft image (later than 2018-03-10) on a microSD card. Connect the Pi to an HDMI monitor. Start the Pi. When you see the Crankshaft wait screen with artwork, plug your phone in. If you see the Android Auto interface displayed on the HDMI monitor, Crankshaft is extremely likely going to work with your phone. You can't control the mouse cursor now, but the official screen will take care of that problem.
+Write the Crankshaft image (later than 2018-03-10) on a microSD card. Connect the Pi to an HDMI monitor. Start the Pi. When you see the Crankshaft wait screen with artwork, plug your phone in. If you see the Android Auto interface displayed on the HDMI monitor, Crankshaft is extremely likely to work with your phone. You can't control the mouse cursor now, but the official screen will take care of that problem.
 
 I see a lightning bolt in the upper right corner. What is it for?
 -------------
-The lighting bolt comes from the Raspberry Pi firmware. It's telling you that it is currently being underpowered. Make sure you have a good power supply and USB cable. 2.5A is recommended for the Raspberry Pi 3.
+The lighting bolt comes from the Raspberry Pi firmware and indicates the Pi is currently being underpowered. Make sure you have a good power supply and/or USB cable. A 5V, 2.5A power supply is recommended for the Raspberry Pi 3.
 
 Why should I purchase an 800x480 resolution screen instead of a higher resolution 1024x600 screen?
 ------------
