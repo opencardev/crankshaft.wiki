@@ -17,23 +17,23 @@ Two methods are available:
 
 ## Upgrade via USB stick
 
-1. Place the downloaded zip on a usb stick (must be fat32/ext3/ext4 formated and min 2GB)
-  As alternate you can place the unpacked .img and the .md5 file on the stick to save time for unpacking on the stick)
+1. Place the downloaded zip on a USB stick (must be `fat32`, `ext3`, or `ext4` formatted and min 2GB)
+  As alternate you can place the unpacked `.img` and the `.md5` file on the stick to save time for unpacking on the stick)
 2. Power off your system
 3. Plug in your stick
 4. Power on
-5. During startup the usb stick which is containing your zip (or .img and the .md5) will be detected.
-6. If flash file is a zip it will be unpacked to the usb stick.
-7. Now the system is preparing the flash mode and backing up default config files.
-  After finish it will reboot into flash mode.
-8. The system starts now to flash the sd card.
-9. After successfull flash the config.txt and crankshaft_env.sh will be restored to preserve display is working
-  again if custom settings are needed for your display.
-10. System is rebooting again in normal mode.
-11. During first boot some intial setups are done including resizing your sdcard.
-12. After initial setup your backup is restored from usb stick.
-13. Now all is done and your system will boot normal with the new software version.
-14. The usb stick is not longer needed and can be removed.
+5. During startup the USB stick which is containing your zip (or `.img` and the `.md5`) will be detected
+6. If flash file is a zip it will be unpacked to the USB stick
+7. Now the system is preparing the flash mode and backing up default config files
+  After finish it will reboot into flash mode
+8. The system starts now to flash the sd card
+9. After successfull flash the `config.txt` and `crankshaft_env.sh` will be restored to preserve display is working
+  again if custom settings are needed for your display
+10. System is rebooting again in normal mode
+11. During first boot some intial setups are done including resizing your sdcard
+12. After initial setup your backup is restored from USB stick
+13. Now all is done and your system will boot normal with the new software version
+14. The USB stick is not longer needed and can be removed
 
 _**Some notes:**_
 
@@ -64,5 +64,6 @@ But if you switch back to older versions there is no guarantee that all will wor
 ## Flash same version again
 
 If you have any reason to flash again same version (possible caused by demaged system) you can place a file
-called `FORCE_FLASH` on same stick like the zip (or .img and the .md5).
+called `FORCE_FLASH` on same stick like the zip (or `.img` and the `.md5`).
+
 The flash mode will now ignore the version check and flash it.
