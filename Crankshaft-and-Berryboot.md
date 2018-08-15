@@ -1,6 +1,6 @@
 ### This will help you get crankshaft working with Berryboot
 
-First off Download [Berryboot](https://www.berryterminal.com/doku.php/berryboot)
+First off [download Berryboot](https://www.berryterminal.com/doku.php/berryboot).
 
 Copy the contents to the root of your SD card.
 
