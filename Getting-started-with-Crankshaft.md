@@ -1,33 +1,41 @@
-This article (15 mins read) will guide you through the basic idea of Crankshaft, the hardware you need to purchase, how to set it up, and some safety tips.
+This article (15 mins read) will guide you through the basic idea of Crankshaft, the hardware needed, set up and some safety tips.
 
 If you'd rather follow a video tutorial: [English](https://www.youtube.com/watch?v=Q9gHsR4foLM), [German](https://www.youtube.com/watch?v=ybhn-rSUr-0). 
-
 
 Android Auto in a nutshell
 --
 
-What is an Android Auto head unit, and what does it do? In a nutshell, an Android Auto head unit is just a glorified projector for your phone. 
+An Android Auto head unit is essentially a hardware device  for displaying a software projection from the Android Auto app running on your phone. 
 
-The head unit does not run apps by itself, it just projects the video/audio and whatever the Android Auto app tells it to. By in large, the head unit has very little control over what the phone wants to do or what apps are running on it. 
+The head unit does not run apps by itself, it just receives an audio / video signal of whatever the Android Auto app on your phone tells it to project. 
 
-There are two things the Android Auto phone app sends to the head unit: 1, Video 2, Audio. There is one thing the head unit sends back: Touches (and maybe potentially sensory data). 
+The head unit has very little  control over what the phone and what apps are running on it. 
 
-In a limited sense, the head unit can refuse to help the phone take over the audio, so the head unit can just be a dumb video projector. [It is especially helpful](https://github.com/htruong/crankshaft/wiki/Using-your-Bluetooth-stereo) in cases when you already have a Bluetooth stereo system working the way you like in your car.
+The primary input passed from the head unit to your phone is touches (and maybe potentially sensory data). 
 
+In a limited sense, the head unit can refuse to help the phone take over the audio, so the head unit can just be a dumb video screen. Which is especially helpful if you want to [use a Bluetooth stereo](https://github.com/htruong/crankshaft/wiki/Using-your-Bluetooth-stereo) system already working in your car.
 
-You need to make absolutely sure your safety does not depend on its reliability.
+You need to make absolutely sure your safety does not depend on an Android Auto head unit!
 --
 
-This is not an official product. Crankshaft and OpenAuto are DIY/development products and are not endorsed or certified by Google. It can break any moment, it can break without warning, and it can stop working with Google's updates should Google decide to do so. Please be advised that although we strive for a quality product that we love to use ourselves, ***this product comes with absolutely no warranty whatsoever**.
+Crankshaft is not an official product. 
 
-Crankshaft is generally a one-man job. OpenAuto is another man's one-man job. I publish this software and guide with the hope that it will be useful and fun to you, with the hope that you do your job of being responsible for your safety.
+Crankshaft and OpenAuto are generally one-men projects published in the hope that it will be useful and fun and under the assumption that you will take do responsibility for your safety if using Crankshaft.
 
-If you understand that, please proceed. You'll be guided through 3 steps:
+Crankshaft and OpenAuto are DIY development projects and are not endorsed, or certified by, Google. 
 
-1. Buy the hardware
-2. Assemble the touchscreen to the Raspberry Pi computer
-3. Write Crankshaft to a SD card
-4. Put the SD card to the Pi, power it up, run.
+Crankshaft could break at any moment, without warning. 
+
+Crankshaft may stop functioning altogether if Google decides to block OpenAuto through 'updates' to any of the Android ecosystem. 
+
+Please be advised that although we strive for a quality product that we love to use ourselves, ***this product comes with absolutely no warranty whatsoever**.
+
+If you understand and accept the above terms, please proceed and you'll be guided through the following basic stages:
+
+1. Obtain the hardware
+2. Assemble the hardware
+3. Download and write the `img` to an SD card
+4. Insert the SD card into your Pi and power it up
 
 Hardware you'll need
 --
