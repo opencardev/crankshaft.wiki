@@ -90,3 +90,16 @@ and can't really be up to date until a stable release has arrived.
 - Removed handling of WiFi credentials. This caused some breaks - sorry.
   Only the SSID which is configured is shown now. Setup must be done like before in `crankshaft_env.sh`
 - Setup for RPi-Cam module was added
+
+<b>Pre6 | 2018-08-17-crankshaft-ng-DF972BC.zip</b>
+
+- Fix start mode. Start mode is now again day without rtc.
+- Initial support for bluetooth - auto pairing, auto reconnect after boot,
+  a2dp streaming through rpi (auto pair on first 120 secs / after this time
+  you have to push the bluetooth symbol on mainscreen to make it pairable again
+  Currently hfp not working - it's work in progress so please be patient...
+  BT adapter must be selected in settings -> CS HW to activate the bluetooth
+  related parts in system
+- Generally builtin bt adapter is now disabled on new installations via dtoverlay.
+- Add /boot/crankshaft/custom_brightness_command to backup/restore
+- Small fixes
