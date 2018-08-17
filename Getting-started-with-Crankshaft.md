@@ -24,9 +24,7 @@ The combination of an Android phone running the Android Auto app, _projecting_ t
 
 ## Crankshaft: a pre-canned OpenAuto operating system for DIY head units
 
-Crankshaft is a Linux distribution intended to run OpenAuto and provide as much of the out-of-the-box additional helpful functionality that is not strictly part of OpenAuto but is being developed to make OpenAuto more user-friendly to set up and use.
-
-A Crankshaft head unit could be considered analagous to a [thin client computer](https://en.wikipedia.org/wiki/Thin_client) with your Android phone being the server. 
+Crankshaft is a Linux distribution being developed to make OpenAuto more user-friendly to set up and run by providing the additional out-of-the-box helpful functionality that is not strictly part of OpenAuto.
 
 ### Limits
 
@@ -35,6 +33,7 @@ A head unit running Crankshaft:
 1. has very little control over the phone and what apps are running on it
 2. inputs primarily touches on the touch screen (and maybe potentially sensory data) back to the Android Auto app on your phone
 3. can refuse to help the phone take over audio though this helpful if you want to [use a Bluetooth stereo](https://github.com/htruong/crankshaft/wiki/Using-your-Bluetooth-stereo) system already working in your car
+4. could be considered analagous to a [thin client computer](https://en.wikipedia.org/wiki/Thin_client), with your Android phone being the server, and all the benefits and limits that entails
 
 You need to make absolutely sure your safety does not depend on an Android Auto head unit!
 --
