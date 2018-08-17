@@ -20,7 +20,7 @@ The Android Auto app doesn't officially support third-party head units in an ine
 
 OpenAuto was originally developed for use on hardware such as the Raspberry Pi with a touch screen. 
 
-The combination of an Android phone, running the Android Auto app, _projecting_ the Android Auto app's output signal to a Raspberry Pi equiped with a touch screen and running OpenAuto, becomes a potentially very low-cost and effective car head unit comparable to the functionality offered by current-day head units.
+The combination of an Android phone running the Android Auto app, _projecting_ the Android Auto app's output to a Raspberry Pi equiped with a touch screen and running OpenAuto, becomes a potentially very low-cost and effective car head unit comparable to the functionality offered by current-day head units.
 
 ## Crankshaft: a pre-canned OpenAuto operating system for DIY head units
 
@@ -30,11 +30,11 @@ A Crankshaft head unit could be considered analagous to a [thin client computer]
 
 ### Limits
 
-A Crankshaft head unit has very little control over the phone and what apps are running on it. 
+A head unit running Crankshaft:
 
-The primary input passed from a Crankshaft head unit to your phone is touches on the touch screen (and maybe potentially sensory data). 
-
-A Crankshaft head unit can refuse to help the phone take over audio. This is especially helpful if you want to [use a Bluetooth stereo](https://github.com/htruong/crankshaft/wiki/Using-your-Bluetooth-stereo) system already working in your car.
+1. has very little control over the phone and what apps are running on it
+2. inputs primarily touches on the touch screen (and maybe potentially sensory data) back to the Android Auto app on your phone
+3. can refuse to help the phone take over audio though this helpful if you want to [use a Bluetooth stereo](https://github.com/htruong/crankshaft/wiki/Using-your-Bluetooth-stereo) system already working in your car
 
 You need to make absolutely sure your safety does not depend on an Android Auto head unit!
 --
@@ -47,7 +47,7 @@ Crankshaft and OpenAuto **are not endorsed**, or certified by, Google.
 
 Crankshaft could break at any moment without warning. 
 
-Crankshaft may stop functioning altogether if Google decides to block OpenAuto through 'updates' to any of the Android ecosystem. 
+Crankshaft may stop functioning altogether if Google decides to block OpenAuto through _updates_ to any of the Android ecosystem. 
 
 Please be advised that although we strive for a quality product that we love to use ourselves, **this product comes with absolutely no warranty whatsoever**.
 
