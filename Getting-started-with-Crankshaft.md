@@ -20,11 +20,11 @@ You need to make absolutely sure your safety does not depend on an Android Auto 
 
 Crankshaft is **not** an official Google product. 
 
-Crankshaft and OpenAuto are generally one-men projects published in the hope that they will be useful and fun and under the assumption you will take responsibility for your safety if using them.
+Crankshaft and OpenAuto are generally one-men DIY projects published in the hope that they will be useful and fun and under the assumption you will take responsibility for your safety, and that of others, if using them.
 
-Crankshaft and OpenAuto are DIY development projects and **are not endorsed**, or certified by, Google. 
+Crankshaft and OpenAuto **are not endorsed**, or certified by, Google. 
 
-Crankshaft could break at any moment, without warning. 
+Crankshaft could break at any moment without warning. 
 
 Crankshaft may stop functioning altogether if Google decides to block OpenAuto through 'updates' to any of the Android ecosystem. 
 
