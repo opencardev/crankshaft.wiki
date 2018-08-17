@@ -9,7 +9,7 @@ An Android Auto head unit is essentially a hardware device  for displaying a sof
 
 The head unit does not run apps by itself, it just receives an audio / video signal of whatever the Android Auto app on your phone tells it to project. 
 
-The head unit has very little  control over what the phone and what apps are running on it. 
+The head unit has very little  control over the phone and what apps are running on it. 
 
 The primary input passed from the head unit to your phone is touches (and maybe potentially sensory data). 
 
