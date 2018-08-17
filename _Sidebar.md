@@ -22,9 +22,9 @@
 ## Crankshaft NG
 * [Home](https://github.com/opencardev/crankshaft/wiki)
 * [General Changes / Changelog](https://github.com/opencardev/crankshaft/wiki/General-Changes---Changelog)
-* [Installing / Updating](https://github.com/opencardev/crankshaft/wiki/Installing---Updating)
+* [Installing / Updating](https://github.com/opencardev/crankshaft/wiki/Installing-and-Updating)
 * [Crankshaft Management Tool](https://github.com/opencardev/crankshaft/wiki/Crankshaft-Management-Tool)
-* [Dev Mode & Debug Mode](https://github.com/opencardev/crankshaft/wiki/Dev-Mode-&-Debug-Mode)
+* [Dev Mode & Debug Mode](https://github.com/opencardev/crankshaft/wiki/Dev-Mode-and-Debug-Mode)
 * [External Storage](https://github.com/opencardev/crankshaft/wiki/External-Storage)
 * [Settings Menu](https://github.com/opencardev/crankshaft/wiki/Settings-Menu)
 * [Audio Setup](https://github.com/opencardev/crankshaft/wiki/Audio-Setup)
