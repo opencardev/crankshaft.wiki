@@ -18,11 +18,11 @@ In a limited sense, the head unit can refuse to help the phone take over the aud
 You need to make absolutely sure your safety does not depend on an Android Auto head unit!
 --
 
-Crankshaft is not an official product. 
+Crankshaft is **not** an official Google product. 
 
-Crankshaft and OpenAuto are generally one-men projects published in the hope that it will be useful and fun and under the assumption that you will take do responsibility for your safety if using Crankshaft.
+Crankshaft and OpenAuto are generally one-men projects published in the hope that they will be useful and fun and under the assumption you will take responsibility for your safety if using them.
 
-Crankshaft and OpenAuto are DIY development projects and are not endorsed, or certified by, Google. 
+Crankshaft and OpenAuto are DIY development projects and **are not endorsed**, or certified by, Google. 
 
 Crankshaft could break at any moment, without warning. 
 
