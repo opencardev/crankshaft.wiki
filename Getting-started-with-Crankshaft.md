@@ -64,12 +64,12 @@ You'll need the following
 
 ![Getting started materials](https://user-images.githubusercontent.com/146489/37870552-e20619ca-2fa6-11e8-8590-584724c83a6c.jpg)
 
-1. A Raspberry Pi 
-- The 3B or 3B+ models are the sensible choice
-- The Pi 2 would be suitable but lacks WiFi and Bluetooth onboard which could come in handy
-- The Pi Zero, A+ and original Pi B may underperform despite OpenAuto's GPU acceleration
+1. A Raspberry Pi: 
+    The 3B or 3B+ models are the sensible choice.
+    The Pi 2 would be suitable but lacks WiFi and Bluetooth onboard which could come in handy.
+    The Pi Zero, A+ and original Pi B may underperform despite OpenAuto's GPU acceleration.
 1. At least a 4GB microSD card
-- Samsung (the EVO line) and Sandisk cards are great
+    Samsung (the EVO line) and Sandisk cards are great
 1. [Raspberry Pi Touchscreen](https://www.amazon.com/Raspberry-Pi-7-Touchscreen-Display/dp/B0153R2A9I/): The original official 7" model works great and can be powered from your Pi via GPIO pins, such as physical pin [pin 2 (5V)](https://pinout.xyz/pinout/pin2_5v_power) and pin 6 (GRND)
 1. A smartphone running  Android 5.0 or higher (Lollipop, Marshmallow, Nougat, Oreo or Pie) and the [Android Auto](https://play.google.com/store/apps/details?id=com.google.android.projection.gearhead) app installed
 1. A USB cable to connect the phone to Pi 
