@@ -7,6 +7,8 @@ Android Auto in a nutshell
 
 An Android Auto head unit is essentially a hardware device  for displaying a software projection from the Android Auto app running on your phone. 
 
+An Android Auto head unit could be considered analagous to a [thin client computer](https://en.wikipedia.org/wiki/Thin_client) with your Android phone being the server.
+
 The head unit does not run apps by itself, it just receives an audio / video signal of whatever the Android Auto app on your phone tells it to project. 
 
 The head unit has very little  control over the phone and what apps are running on it. 
