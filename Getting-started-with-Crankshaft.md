@@ -28,7 +28,7 @@ Crankshaft could break at any moment, without warning.
 
 Crankshaft may stop functioning altogether if Google decides to block OpenAuto through 'updates' to any of the Android ecosystem. 
 
-Please be advised that although we strive for a quality product that we love to use ourselves, ***this product comes with absolutely no warranty whatsoever**.
+Please be advised that although we strive for a quality product that we love to use ourselves, **this product comes with absolutely no warranty whatsoever**.
 
 If you understand and accept the above terms, please proceed and you'll be guided through the following basic stages:
 
