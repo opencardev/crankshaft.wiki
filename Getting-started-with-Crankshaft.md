@@ -5,7 +5,7 @@ If you'd rather follow a video tutorial: [English](https://www.youtube.com/watch
 Android Auto in a nutshell
 --
 
-An Android Auto is essentially a hardware device for displaying a software _projection_ from the Android Auto app running on your phone. 
+An Android Auto head unit is essentially a hardware device for displaying a software _projection_, most simply via a USB cable, from the Android Auto app running on your phone. 
 
 The head unit does not run apps itself. Instead the head unit receives an audio / video signal of whatever the Android Auto app on your phone _projects_. 
 
