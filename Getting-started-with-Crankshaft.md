@@ -2,19 +2,19 @@ This article (15 mins read) will guide you through the basic idea of Crankshaft,
 
 If you'd rather follow a video tutorial: [English](https://www.youtube.com/watch?v=Q9gHsR4foLM), [German](https://www.youtube.com/watch?v=ybhn-rSUr-0). 
 
-** Android Auto in a nutshell
+## Android Auto in a nutshell
 
 Android Auto is more than one concept.
 
-*** Flavours
+### Flavours
 
 Whilst Android Auto may take the form of software pre-installed in your very new car's swanky head unit, in an Crankshaft context, Android Auto is first and foremost an app you run on your Android phone.
 
-*** Form factor
+### Form factor
 
 In a Crankshaft context, Android Auto is not software running on a head unit. Instead, the Android Auto app runs on your phone and sends a software _projection_ - most simply via a USB cable - of itself, and supported apps like Google Maps,  running on your phone.
 
-*** OpenAuto
+### OpenAuto
 
 The Android Auto app doesn't officially support third-party head units in an inexpensive DIY context. However, in the first quarter of 2018, Polish developer Michal Szwaj released the OpenAuto emulator software designed to receive the _projection_ from the Android Auto app running on your phone.
 
@@ -22,13 +22,13 @@ OpenAuto was originally developed for use on hardware such as the Raspberry Pi w
 
 The combination of an Android phone, running the Android Auto app, _projecting_ the Android Auto app's output signal to a Raspberry Pi equiped with a touch screen and running OpenAuto, becomes a potentially very low-cost and effective car head unit comparable to the functionality offered by current-day head units.
 
-** Crankshaft: a pre-canned OpenAuto operating system for DIY head units
+## Crankshaft: a pre-canned OpenAuto operating system for DIY head units
 
 Crankshaft is a Linux distribution intended to run OpenAuto and provide as much of the out-of-the-box additional helpful functionality that is not strictly part of OpenAuto but is being developed to make OpenAuto more user-friendly to set up and use.
 
 A Crankshaft head unit could be considered analagous to a [thin client computer](https://en.wikipedia.org/wiki/Thin_client) with your Android phone being the server. 
 
-*** Limits
+### Limits
 
 A Crankshaft head unit has very little control over the phone and what apps are running on it. 
 
