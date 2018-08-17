@@ -13,7 +13,7 @@ The head unit has very little  control over the phone and what apps are running 
 
 The primary input passed from the head unit to your phone is touches (and maybe potentially sensory data). 
 
-In a limited sense, the head unit can refuse to help the phone take over the audio, so the head unit can just be a dumb video screen. Which is especially helpful if you want to [use a Bluetooth stereo](https://github.com/htruong/crankshaft/wiki/Using-your-Bluetooth-stereo) system already working in your car.
+In a limited sense, the head unit can refuse to help the phone take over the audio which is especially helpful if you want to [use a Bluetooth stereo](https://github.com/htruong/crankshaft/wiki/Using-your-Bluetooth-stereo) system already working in your car.
 
 You need to make absolutely sure your safety does not depend on an Android Auto head unit!
 --
