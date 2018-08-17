@@ -2,20 +2,39 @@ This article (15 mins read) will guide you through the basic idea of Crankshaft,
 
 If you'd rather follow a video tutorial: [English](https://www.youtube.com/watch?v=Q9gHsR4foLM), [German](https://www.youtube.com/watch?v=ybhn-rSUr-0). 
 
-Android Auto in a nutshell
---
+** Android Auto in a nutshell
 
-An Android Auto head unit is essentially a hardware device for displaying a software _projection_, most simply via a USB cable, from the Android Auto app running on your phone. 
+Android Auto is more than one concept.
 
-The head unit does not run apps itself. Instead the head unit receives an audio / video signal of whatever the Android Auto app on your phone _projects_. 
+*** Flavours
 
-The head unit could be considered analagous to a [thin client computer](https://en.wikipedia.org/wiki/Thin_client) with your Android phone being the server.
+Whilst Android Auto may take the form of software pre-installed in your very new car's swanky head unit, in an Crankshaft context, Android Auto is first and foremost an app you run on your Android phone.
 
-The head unit has very little control over the phone and what apps are running on it. 
+*** Form factor
 
-The primary input passed from the head unit to your phone is touches (and maybe potentially sensory data). 
+In a Crankshaft context, Android Auto is not software running on a head unit. Instead, the Android Auto app runs on your phone and sends a software _projection_ - most simply via a USB cable - of itself, and supported apps like Google Maps,  running on your phone.
 
-In a limited sense, the head unit can refuse to help the phone take over the audio which is especially helpful if you want to [use a Bluetooth stereo](https://github.com/htruong/crankshaft/wiki/Using-your-Bluetooth-stereo) system already working in your car.
+*** OpenAuto
+
+The Android Auto app doesn't officially support third-party head units in an inexpensive DIY context. However, in the first quarter of 2018, Polish developer Michal Szwaj released the OpenAuto emulator software designed to receive the _projection_ from the Android Auto app running on your phone.
+
+OpenAuto was originally developed for use on hardware such as the Raspberry Pi with a touch screen. 
+
+The combination of an Android phone, running the Android Auto app, _projecting_ the Android Auto app's output signal to a Raspberry Pi equiped with a touch screen and running OpenAuto, becomes a potentially very low-cost and effective car head unit comparable to the functionality offered by current-day head units.
+
+** Crankshaft: a pre-canned OpenAuto operating system for DIY head units
+
+Crankshaft is a Linux distribution intended to run OpenAuto and provide as much of the out-of-the-box additional helpful functionality that is not strictly part of OpenAuto but is being developed to make OpenAuto more user-friendly to set up and use.
+
+A Crankshaft head unit could be considered analagous to a [thin client computer](https://en.wikipedia.org/wiki/Thin_client) with your Android phone being the server. 
+
+*** Limits
+
+A Crankshaft head unit has very little control over the phone and what apps are running on it. 
+
+The primary input passed from a Crankshaft head unit to your phone is touches on the touch screen (and maybe potentially sensory data). 
+
+A Crankshaft head unit can refuse to help the phone take over audio. This is especially helpful if you want to [use a Bluetooth stereo](https://github.com/htruong/crankshaft/wiki/Using-your-Bluetooth-stereo) system already working in your car.
 
 You need to make absolutely sure your safety does not depend on an Android Auto head unit!
 --
