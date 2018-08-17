@@ -8,7 +8,7 @@ Android Auto is more than one concept.
 
 ### Flavours
 
-Whilst Android Auto may take the form of software pre-installed in your very new car's swanky head unit, in an Crankshaft context, Android Auto is first and foremost an app you run on your Android phone.
+Whilst Android Auto may take the form of software pre-installed in your very new car's swanky head unit, in an Crankshaft context, Android Auto is first and foremost the app you run on your Android phone.
 
 ### Form factor
 
