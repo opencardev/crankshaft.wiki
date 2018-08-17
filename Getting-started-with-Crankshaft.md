@@ -64,17 +64,16 @@ You'll need the following
 
 ![Getting started materials](https://user-images.githubusercontent.com/146489/37870552-e20619ca-2fa6-11e8-8590-584724c83a6c.jpg)
 
-
-1. Raspberry Pi 2B/3B/3B+: 3B/B+ has built-in WLAN and Bluetooth (might be useful in the future). You can use pretty much any Raspberry Pi except for the Pi 0 which doesn't have the DSI connector.
-1. A microSD card that is 4GB or larger. Samsung branded ones (the EVO line) and Sandisk ones are great.
-1. [Raspberry Pi Touchscreen](https://www.amazon.com/Raspberry-Pi-7-Touchscreen-Display/dp/B0153R2A9I/): The original 7" works great and no additional power connection required.
-1. A smartphone running Android 5.0 (Lollipop) or newer version. Install [Android Auto Gearhead](https://play.google.com/store/apps/details?id=com.google.android.projection.gearhead)
-1. USB cable to connect the phone to Pi. 
-1. Cigarette lighter to USB converter. Get a proper one with high amperage (2 Amp or more). Don't buy the cheap ones at the dollar stores.
-1. USB cable to micro USB to power the Pi.
+1. Raspberry Pi 2B/3B/3B+: 3B/3B+ has built-in WLAN and Bluetooth (might be useful in the future). You can use pretty much any Raspberry Pi except for the Pi 0 which doesn't have the DSI connector.
+1. A microSD card 4GB or larger. Samsung (the EVO line) and Sandisk cards are great
+1. [Raspberry Pi Touchscreen](https://www.amazon.com/Raspberry-Pi-7-Touchscreen-Display/dp/B0153R2A9I/): The original official 7" model works great and can be powered from your Pi via GPIO pins, such as physical pin [pin 2 (5V)](https://pinout.xyz/pinout/pin2_5v_power) and pin 6 (GRND)
+1. A smartphone running  Android 5.0 or higher (Lollipop, Marshmallow, Nougat, Oreo or Pie) and the [Android Auto](https://play.google.com/store/apps/details?id=com.google.android.projection.gearhead) app installed
+1. A USB cable to connect the phone to Pi 
+1. A power source such as a 12V accessory socket to USB converter. Get a proper one with high amperage (2 Amp or more). Don't buy the cheap ones at the dollar stores.
+1. A USB cable to micro USB to power the Pi.
 1. Some kind of mount for the PI/Touchscreen and maybe even one for the Phone. Several choices are available: [Here](https://www.amazon.com/Case-Official-Raspberry-Touchscreen-Display/dp/B01HV97F64/) or [here](https://www.amazon.com/GeeekPi-Transparent-Official-Raspberry-Touchscreen/dp/B071RD1G78/) or [here](https://www.amazon.com/Raspberry-Pi-7-Inch-Touch-Screen/dp/B01GQFUWIC/).
-1. Stereo or amplifier to play music on car speakers. A [3.5mm male-to-male audio cable](https://www.amazon.com/AmazonBasics-3-5mm-Stereo-Audio-Cable/dp/B00NO73MUQ). The audio cable is optional [if you could get Bluetooth audio to work](https://github.com/htruong/crankshaft/wiki/Using-your-Bluetooth-stereo).
-1. [If you want OK Google to work](https://github.com/htruong/crankshaft/wiki/Hidden-tips,-tricks,-settings,-etc.#ok-google), you need to buy a USB microphone. [Here is one](https://www.amazon.com/gp/product/B072Q2GH99/).
+1. An audio output solution such as your car stereo. A [3.5mm male-to-male audio cable](https://www.amazon.com/AmazonBasics-3-5mm-Stereo-Audio-Cable/dp/B00NO73MUQ) will allow you to connect the Raspberry Pi to your car's Aux socket, if you have on. Another option is [Bluetooth audio](https://github.com/htruong/crankshaft/wiki/Using-your-Bluetooth-stereo).
+1. A USB microphone [if you want to use the "OK Google" Assistant](https://github.com/htruong/crankshaft/wiki/Hidden-tips,-tricks,-settings,-etc.#ok-google). [Here is one](https://www.amazon.com/gp/product/B072Q2GH99/).
 
 All the links above on Amazon are not affiliated and are linked for reference only. You are encouraged to search for better prices elsewhere and buy at local stores to support their businesses. Usually, MicroCenter has better prices on at least the Pi and the touchscreen.
 
