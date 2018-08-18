@@ -106,12 +106,12 @@ You'll need the following
 
 All the links above on Amazon are not affiliated and are linked for reference only. You are encouraged to search for better prices elsewhere and buy at local stores to support their businesses. Usually, MicroCenter has better prices on at least the Pi and the touchscreen.
 
-If you buy on Amazon, I would encourage you to use http://smile.amazon.com and select a charity of your choice (If you don't have one in mind, please consider Free Software Foundation/FSF and Electronic Frontier Foundation/EFF).
+If you buy on Amazon, I would encourage you to use http://smile.amazon.com and select a charity of your choice or, if you don't have one in mind, please consider the Free Software Foundation (FSF) and Electronic Frontier Foundation (EFF).
 
 Assemble the hardware
 --
 
-If you're confused with the touchscreen, [there is a guide here you can follow - Please read the "Building the Screen" section](https://thepihut.com/blogs/raspberry-pi-tutorials/45295044-raspberry-pi-7-touch-screen-assembly-guide).
+If you're confused with the touchscreen, [please read the "Building the Screen" guide at ThePiHut](https://thepihut.com/blogs/raspberry-pi-tutorials/45295044-raspberry-pi-7-touch-screen-assembly-guide).
 
 ![Assembled screen](https://cdn.shopify.com/s/files/1/0176/3274/files/assembly6_large.jpg?15351417580605066265)
 
