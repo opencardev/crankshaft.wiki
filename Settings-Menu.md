@@ -61,17 +61,21 @@
 
 <b>Tab Wireless</b>
 
-- **Bluetooth adapter**<br><br>
-    **Disable Bluetooth**<br>
-    Leave this checked if your car has built in Bluetooth and you want to continue using it
-    for phone calls.
+- **Bluetooth settings**<br><br>
+    **Set pairable on startup**<br>
+    If checked and a bluetooth adapter was selected in CS HW the ystem is pairable via bt for a time of 120 secs
+    after start. After this time you can make it pairable again with pushing the bt symbol on main scronn top right.
 
-    **Use local adapter**<br>
-    Use the Bluetooth adapter built into the Raspberry Pi. Currently won't work for calls depending by missing HFP
-    support of the bcm chip.
+    **Remove all paired devices**<br>
+    By pushing this button all br pairings will be removed to clean up the system. Pushing save save is not needed.
 
-    **Use external adapter**<br>
-    Use a USB Bluetooth dongle, you must provide the MAC address of the physical adapter.
+    **Used address**<br>
+    Shows the mac address of the used bt adapter.
+
+- **Hotspot settings**<br><br>
+    **Enable hotspot**<br>
+    If checked a hotspot will be activated while in dev mode or debug mode.
+    The hotspot disables wifi client mode.
 
 <b>Tab CS Base</b>
 
@@ -135,3 +139,9 @@
     **Timezone**<br>
     Select your timezone.<br>
     To set it up select your timezone, check the box `Exec setup on save` and push button save.<br>
+
+    **RPi-Cam**<br>
+    Enable/disable RPi-Cam module.<br>
+
+    **Bluetooth**<br>
+    Here you can select using the inernal/external bluetooth adapter or none.<br>
