@@ -103,3 +103,17 @@ and can't really be up to date until a stable release has arrived.
 - Generally builtin bt adapter is now disabled on new installations via dtoverlay.
 - Add /boot/crankshaft/custom_brightness_command to backup/restore
 - Small fixes
+
+<b>Pre7 | 2018-08-24-crankshaft-ng-41EC137.zip</b>
+
+- A lot of bugfixes and optimizations
+- Added python serial library request #205
+- EGL now respects overscan settings
+- Bootup can (not must) be a bit faster now
+  by reworks of usbdetect service
+
+Notes:
+- A full scaling gui rework is in progress to fit on all
+  screen sizes with dynamic layout based on tiles.
+  The new gui will allow up to six customizable buttons.
+  The main time since pre6 goes there currently.
