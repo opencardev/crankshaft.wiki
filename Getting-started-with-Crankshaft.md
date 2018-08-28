@@ -12,7 +12,7 @@ Whilst Android Auto may take the form of software pre-installed in your very new
 
 ### Form factor
 
-In a Crankshaft context, Android Auto is not software running on a head unit. Instead, the Android Auto app runs on your phone and sends a software _projection_ - most simply via a USB cable - of itself, and supported apps like Google Maps,  running on your phone.
+In a Crankshaft context, Android Auto is not software running on a head unit. Instead, the Android Auto app runs on your phone and serves a software _projection_ - most simply via a USB cable - of itself, and supported apps like Google Maps,  running on your phone.
 
 ### OpenAuto
 
