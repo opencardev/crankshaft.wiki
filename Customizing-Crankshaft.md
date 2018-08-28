@@ -13,7 +13,7 @@ The wallpaper should have the dimensions 800px*480px (if you use the official sc
 GPIO triggers for Open Auto actions
 --
 
-You can add GPIO buttons to do really cool things - click here for diagram. You can use physical buttons to adjust the vol control and brightness control and activate OK Google. Note that all the GPIO pins are customizable. You can change it to whatever you want. Vol control by GPIO is enabled by default, but everything else requires you to open the `boot/crankshaft/gpio2kbd.cfg` and uncomment a single line.
+You can add GPIO buttons to do really cool things - click here for diagram. You can use physical buttons to adjust the vol control and brightness control and activate the "OK Google" Assistant. Note that all the GPIO pins are customizable. You can change it to whatever you want. Volume control by GPIO is enabled by default, but everything else requires you to open the `boot/crankshaft/gpio2kbd.cfg` and uncomment a single line.
 
 Here is one example:
 
