@@ -112,8 +112,26 @@ and can't really be up to date until a stable release has arrived.
 - Bootup can (not must) be a bit faster now
   by reworks of usbdetect service
 
-Notes:
-- A full scaling gui rework is in progress to fit on all
-  screen sizes with dynamic layout based on tiles.
-  The new gui will allow up to six customizable buttons.
-  The main time since pre6 goes there currently.
+<b>Pre8 | 2018-08-31-crankshaft-ng-A009157.zip</b>
+
+- Updated pulseaudio params to possible enhance soundquality
+- Add /boot/crankshaft/custom/ to backup restore during flash
+- Complete rework of gui:
+  - full auto scaling to physical screen size
+    (currently mainwindow - settings needs a rework, too)
+  - New default gui as tile layout
+    transparency can be controlled via slider
+    Default transparency can be set in settings
+  - Optionally reworked old gui style
+  - Up to 8 custom buttons in tile gui (label, command and color can be defined)
+    The button config files can be created via csmt.
+  - New wallpaper naming:
+      wallpaper.png and wallpaper-night.png are used for tile gui
+      wallpaper-classic.png and wallpaper-classic-night.png are used for old style gui
+      Debug wallpapers are now obsolete and replaced by gui label
+- Slider for volume and a mute button added on mainscreen
+- Timers are stopped while bt device is connected / restart on disconnected
+- Faster day/night switching via gui
+- Brightness values are no longer saved on every switch via gui - only on exit/reboot
+- csmt can now control day/night state (crankshaft state day|night)
+- openauto will now restart on crash
