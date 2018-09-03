@@ -29,3 +29,5 @@
 * [Settings Menu](https://github.com/opencardev/crankshaft/wiki/Settings-Menu)
 * [Audio Setup](https://github.com/opencardev/crankshaft/wiki/Audio-Setup)
 * [Bluetooth](https://github.com/opencardev/crankshaft/wiki/Bluetooth)
+* [Custom Buttons](https://github.com/opencardev/crankshaft/wiki/Custom-Buttons)
+
