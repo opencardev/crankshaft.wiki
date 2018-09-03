@@ -22,4 +22,5 @@
     - Without color setup:<br>
       `Label#/path/to/my/command##`
 
-
+**The Layout:**<br>
+![Layout](layout.png)
