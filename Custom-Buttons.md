@@ -25,7 +25,7 @@
 **The Layout:**<br>
 ![Layout](layout.png)
 
-Notes:
+**Notes:**
 - Button 1 & 2 are sharing the same cell - like 3 & 4 and 5 & 6.
 - If only one button per cell is defined it will use the whole cell.
 - Button 7 is shared with rpi cam if enbled.
