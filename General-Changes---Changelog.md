@@ -135,3 +135,10 @@ and can't really be up to date until a stable release has arrived.
 - Brightness values are no longer saved on every switch via gui - only on exit/reboot
 - csmt can now control day/night state (crankshaft state day|night)
 - openauto will now restart on crash
+
+<b>Pre8-1 | 2018-09-04-crankshaft-ng-EA64959.zip</b>
+
+Bugfix release:
+- bluetooth pairing fixed
+- slow gui fixed
+- audio problems fixed by removing causing pulseaudio params
