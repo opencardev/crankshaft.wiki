@@ -16,7 +16,7 @@ In a Crankshaft context, Android Auto is not software running on a head unit. In
 
 ### OpenAuto
 
-The Android Auto app doesn't officially support third-party head units in an inexpensive DIY context. However, in the first quarter of 2018, Polish developer Michal Szwaj released the OpenAuto emulator software designed to receive the _projection_ served out by the Android Auto app running on your phone.
+The Android Auto app doesn't officially support third-party inexpensive DIY head units. However, in the first quarter of 2018, Polish developer Michal Szwaj released the OpenAuto emulator software designed to receive the _projection_ served out by the Android Auto app running on your phone.
 
 OpenAuto was originally developed for use on hardware such as the Raspberry Pi with a touch screen. 
 
