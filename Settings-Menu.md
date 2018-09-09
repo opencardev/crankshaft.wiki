@@ -101,11 +101,30 @@ _NOTE:_ To prevent an ineffecive initial volume level, if the current volume is 
 
 ## Input
 
-- **Enable touchscreen**<br>
-    Enables/Disables the touch screen input to the Raspberry Pi.
+- &#9745; Enable touchscreen
 
-- **Buttons**<br>
-    Allows mapping of keyboard keys to Android Auto actions.
+Toggle touch screen input to the Raspberry Pi.
+
+### Buttons
+
+- &#9744; Play
+- &#9744; Pause
+- &#9744; Toggle play
+- &#9744; Next track
+- &#9744; Previous track
+- &#9744; Home
+- &#9744; Phone
+- &#9744; Call end
+- &#9744; Voice command
+- &#9744; Left
+- &#9744; Right 
+- &#9744; Up
+- &#9744; Down
+- &#9744; Scroll wheel
+- &#9744; Back
+- &#9744; Enter
+
+Allows mapping of keyboard keys to Android Auto actions.
 
 ## Wireless
 
