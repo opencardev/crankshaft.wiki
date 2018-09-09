@@ -82,8 +82,7 @@ This setting may help with audio stuttering with wireless Android Auto connectio
 
 This will select the devices used by Pulseaudio. Make sure you save the settings upon initial setup and/or if you change your audio hardware. This is needed to get the volume bars working.
 
-_NOTE:_ If no audio hardware is detected by Pulseaudio you get the note in the box. 
-If audio hardware is detected, but was not defined to use as default for Pulseaudio in `/etc/pulse/client.conf`, `not selected` is shown.
+_NOTE:_ If Pulseaudio did not detect any audio hardware, you get the note in the box. If audio hardware was detected, but not defined as Pulseaudio's default hardware in `/etc/pulse/client.conf`, `not selected` is shown.
 
 ### Playback Volume
 
