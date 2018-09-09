@@ -155,38 +155,50 @@ _NOTE_: Enabling Hotspot mode disables WiFi client mode.
 
 ## CS Base
 
-- **System information**<br>
-    Shows system informations like version, cpu speed, cpu temp etc. - No live update.
+### System Information
 
-- **Screen Orientation**<br><br>
-    **Normal**<br>
-    No rotation<br>
-    **180° Rotated**<br>
-    Rotate screen 180°
+- Version
+- Build Date
+- Free Memory
+- CPU Frequency
+- CPU Temp
 
-- **Start Mode Openauto**<br><br>
-    **EGL**<br>
-    Start openauto in egl mode without x11 server<br>
-    **X11**<br>
-    Start openauto inside an x11 server
+_NOTE:_ This information is not realtime.
 
-- **Auto day/night**<br>
-  This values are only working if your system has a configured real time clock.
-    **Start Day**<br>
-    The hour day starts for you
+### Screen Orientation
 
-    **Start Hour Night**<br>
+- Normal / 180°
+
+### Start Mode Openauto
+
+- `EGL` / X11
+ 
+Which graphics display mode should Openauto start in.
+
+### Auto Day / Night
+
+_NOTE:_ Requires configured real time clock (RTC) hardware.
+
+- Start Day `8`
+
+The hour to start Day mode
+
+- Start Night `19`
     The hour night starts for you
 
-- **Timer**<br><br>
-    **Shutdown Timeout**<br>
-    Set the timeout the system will shutdown if no device is connected. Connecting a device will stop it.
-    Disconnecting your device will restart it.<br>
-    **Disable**<br>
-      Permanently disable the timeout
+### Timer
 
-    **Screen Off Timeout**<br>
-    Set the timeout the screen goes black if no device is connected. Connecting a device will stop it.
+- Shutdown Timeout
+
+Set the timeout the system will shutdown if no device is connected. Connecting a device will stop it. Disconnecting your device will restart it.
+
+### Disable
+
+Permanently disable the timeout
+
+### Screen Off Timeout**<br>
+
+Set the timeout the screen goes black if no device is connected. Connecting a device will stop it.
     Disconnecting your device will restart it.<br>
     _NOTE:_ If your screen goes to sleep tap on screen to reactivate and restart the timer. Also other inputs like
     keyboard cann wakeup the screen by hitting the "anykey" :-).<br>
