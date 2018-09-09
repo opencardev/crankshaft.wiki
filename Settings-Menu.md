@@ -9,7 +9,7 @@ Which side of the road do you drive on in your region?
 
 ### GUI
 
-- `Show clock`
+- &#9745; Show clock
 
 Toggle display of the clock on the Crankshaft home screen (requires reboot before activation).
 
@@ -62,30 +62,42 @@ This changes the size of the objects on the screen (Android Auto, not the main g
 
 ## Audio
 
-- **Audio channels**<br>
-    Toggle audio channel output between Raspberry Pi and phone.
-    Disable one or both of these if you want to use your car’s built in Bluetooth to handle
-    music and/or voice prompts.
+### Audio channels
 
-- **Output backend**<br>
-    This setting may help with audio stuttering with wireless Android Auto connections.
+- &#9745; Music channel
 
-- **Pulseaudio input / output**<br>
-    This will select the used devices by pulseaudio. Make sure you will save the settings on new setup or after
-    changed audio hardware. This is needed to get the volume bars working.<br><br>
-    _NOTE:_ If no audio hardware is detected by pulseaudio you get the note in the box.<br>
-            If audio hardware is detected but was not defined to use as default for pulseaudio<br>
-            in /etc/pulse/client.conf `not selected` is shown.
+- &#9745; Speech channel 
 
-- **Playback volume**<br>
-    Set the volume for audio output device.<br><br>
-    _NOTE:_ To prevent from starting with low volume `STARTUP_VOL_MIN` in crankshaft_env.sh is checked and if current
-    level is set lower than this the volume is set back to a failsafe of 50%.
+Toggle audio channel output between Raspberry Pi and phone.
 
-- **Capture volume**<br>
-    Set the volume for audio input device (mic).<br><br>
-    _NOTE:_ To prevent from starting with low volume `STARTUP_VOL_MIN` in crankshaft_env.sh is checked and if current
-    level is set lower than this the volume is set back to a failsafe of 50%.
+Disable one or both of these if you want to use your car’s built in Bluetooth to handle music and/or voice prompts.
+
+### Output backend
+
+- RT audio / `Qt`
+
+This setting may help with audio stuttering with wireless Android Auto connections.
+
+### Pulseaudio input / Output Device
+
+This will select the devices used by Pulseaudio. Make sure you save the settings upon initial setup and/or if you change your audio hardware. This is needed to get the volume bars working.
+
+_NOTE:_ If no audio hardware is detected by Pulseaudio you get the note in the box. 
+If audio hardware is detected, but was not defined to use as default for Pulseaudio in `/etc/pulse/client.conf`, `not selected` is shown.
+
+### Playback Volume
+
+`100`
+
+Set the audio volume
+
+_NOTE:_ To prevent an ineffecive initial volume level, if the current volume is lower than `STARTUP_VOL_MIN` (in `crankshaft_env.sh`) during startup, volume is reset to 50% as a failsafe.
+
+### Capture Volume
+ 
+Set the volume for your audio input device (mic).
+
+_NOTE:_ To prevent an ineffecive initial volume level, if the current volume is lower than `STARTUP_VOL_MIN` (in `crankshaft_env.sh`) during startup, volume is reset to 50% as a failsafe.
 
 ## Input
 
