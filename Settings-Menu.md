@@ -4,12 +4,12 @@
 
 Which side of the road do you drive on in your region?
 
-- _Left-hand drive_
+- `Left-hand drive`
 - Right-hand drive
 
 ### GUI
 
-- Show clock
+- `Show clock`
 
 Toggle display of the clock on the Crankshaft home screen (requires reboot before activation).
 
@@ -19,27 +19,46 @@ Toggle display of the clock on the Crankshaft home screen (requires reboot befor
 
 ### Transparency Tile GUI on Startup
 
+`0.5`
+
 ## Video
 
-- **Frame rate**<br>
-    Sets the refresh rate of the screen.<br>
-    _WARNING:_ Some users have reported issues using 60 fps.
+### Frame rate
 
-- **Resolution**<br>
-    Change this according to the resolution of your display.
+- 30 FPS
+- `60 FPS`
 
-- **Display**<br><br>
-    **Layer index**<br>
-    Overrides how the video feed from Android Auto is drawn. Typically 1 or 2 on EGL and 0
-    on X. This is set automatically by Crankshaft.
+Sets the refresh rate of the screen in Frames Per Second 
 
-    **Margin width / Margin height**<br>
-    Sets the video output overscan. HDMI screens should be left at 0, RCA screens can use
-    this to eliminate clipping or black bars.
+_WARNING:_ Some users have reported issues using 60 FPS.
 
-    **Screen DPI**<br>
-    This changes the size of the objects on the screen (android auto not the main gui), soft buttons, cards, etc...
-    Larger values will increase the size.
+### Resolution
+
+- `480p`
+- 720p ^
+- 1080p ^
+
+Change this according to the resolution of your display. 
+
+^ 720p and 1080p modes require activation within Android Auto's _Developer mode_ (hidden by default) on your phone.
+
+### Display
+
+- Layer index: `1` 
+
+Overrides how the video feed from Android Auto is drawn. Typically 1 or 2 on EGL and 0 on X. This is set automatically by Crankshaft.
+
+- Margin width: `0`
+
+- Margin height: `0`
+
+Sets the video output overscan. HDMI screens should be left at `0`, VGA screens can use this to eliminate clipping or black bars.
+
+### Android Auto Screen DPI
+    
+This changes the size of the objects on the screen (Android Auto, not the main gui), soft buttons, cards, etc ... Larger values will increase the size.
+
+`140`
 
 ## Audio
 
