@@ -1,10 +1,12 @@
-<b>Tab General</b>
+## General
+
 - **Handedness of traffic**<br>
     Change this based on the direction of traffic in your country.
 - **Show clock**<br>
     Enables/Disables the clock display. This needs a reboot cause it's not dynamic used.
 
-<b>Tab Video</b>
+## Video
+
 - **Frame rate**<br>
     Sets the refresh rate of the screen.<br>
     _WARNING:_ Some users have reported issues using 60 fps.
@@ -25,7 +27,8 @@
     This changes the size of the objects on the screen (android auto not the main gui), soft buttons, cards, etc...
     Larger values will increase the size.
 
-<b>Tab Audio</b>
+## Audio
+
 - **Audio channels**<br>
     Toggle audio channel output between Raspberry Pi and phone.
     Disable one or both of these if you want to use your car’s built in Bluetooth to handle
@@ -51,7 +54,7 @@
     _NOTE:_ To prevent from starting with low volume `STARTUP_VOL_MIN` in crankshaft_env.sh is checked and if current
     level is set lower than this the volume is set back to a failsafe of 50%.
 
-<b>Tab Input</b>
+## Input
 
 - **Enable touchscreen**<br>
     Enables/Disables the touch screen input to the Raspberry Pi.
@@ -59,7 +62,7 @@
 - **Buttons**<br>
     Allows mapping of keyboard keys to Android Auto actions.
 
-<b>Tab Wireless</b>
+## Wireless
 
 - **Bluetooth settings**<br><br>
     **Set pairable on startup**<br>
@@ -77,7 +80,7 @@
     If checked a hotspot will be activated while in dev mode or debug mode.
     The hotspot disables wifi client mode.
 
-<b>Tab CS Base</b>
+## CS Base
 
 - **System information**<br>
     Shows system informations like version, cpu speed, cpu temp etc. - No live update.
@@ -117,9 +120,10 @@
       **Disable**<br>
       Permanently disable the timeout
 
-<b>Tab CS Env</b>
+## CS Env
 
-<b>Tab CS HW</b>
+## CS HW
+
 - **Hardware Setup**<br><br>
   Here you can setup your additional hardware like audio dac's and rtc.
 
