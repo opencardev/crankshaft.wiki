@@ -128,21 +128,31 @@ Allows mapping of keyboard keys to Android Auto actions.
 
 ## Wireless
 
-- **Bluetooth settings**<br><br>
-    **Set pairable on startup**<br>
-    If checked and a bluetooth adapter was selected in CS HW the ystem is pairable via bt for a time of 120 secs
-    after start. After this time you can make it pairable again with pushing the bt symbol on main scronn top right.
+### Bluetooth settings
 
-    **Remove all paired devices**<br>
-    By pushing this button all br pairings will be removed to clean up the system. Pushing save save is not needed.
+- &#9745; Set pairable on startup (120 secs) 
 
-    **Used address**<br>
-    Shows the mac address of the used bt adapter.
+If checked and a Bluetooth adapter was selected under the CS HW tab, the system is pairable via Bluetooth for a time of 2 minutes after startup. Beyond the initial two minute period, pairing mode can be enabled through by tapping `BT-Pairing` on top right of the Crankshaft home screen.
 
-- **Hotspot settings**<br><br>
-    **Enable hotspot**<br>
-    If checked a hotspot will be activated while in dev mode or debug mode.
-    The hotspot disables wifi client mode.
+- Used Address
+
+Shows the MAC address of the Bluetooth adapter currently in use.
+
+- `Remove all paired devices`
+
+Removes all Bluetooth pairs to clean up the system. Pushing save is not needed.
+
+### Wifi client settings
+
+- Used SSID
+
+### Hotspot settings
+
+- &#9744; Enable Hotspot
+
+If checked a hotspot will be activated while in dev mode or debug mode. 
+
+_NOTE_: Enabling Hotspot mode disables WiFi client mode.
 
 ## CS Base
 
