@@ -1,9 +1,23 @@
 ## General
 
-- **Handedness of traffic**<br>
-    Change this based on the direction of traffic in your country.
-- **Show clock**<br>
-    Enables/Disables the clock display. This needs a reboot cause it's not dynamic used.
+### Handedness of traffic
+
+Which side of the road do you drive on in your region?
+
+- _Left-hand drive_
+- Right-hand drive
+
+### GUI
+
+- Show clock
+
+Toggle display of the clock on the Crankshaft home screen (requires reboot before activation).
+
+- Use classic gui on startup
+
+- Use big clock in classic gui (only if show clock enable
+
+### Transparency Tile GUI on Startup
 
 ## Video
 
