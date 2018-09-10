@@ -196,41 +196,48 @@ Set the timeout the system will shutdown if no device is connected. Connecting a
 
 Permanently disable the timeout
 
-### Screen Off Timeout**<br>
+### Screen Off Timeout
 
-Set the timeout the screen goes black if no device is connected. Connecting a device will stop it.
-    Disconnecting your device will restart it.<br>
-    _NOTE:_ If your screen goes to sleep tap on screen to reactivate and restart the timer. Also other inputs like
-    keyboard cann wakeup the screen by hitting the "anykey" :-).<br>
-      **Disable**<br>
-      Permanently disable the timeout
+Set the timeout the screen goes black if no device is connected. Connecting a device will stop it. Disconnecting your device will restart it.
+
+_Note:_ If your screen goes to sleep tap on screen to reactivate and restart the timer. Also other inputs like keyboard can wakeup the screen by hitting the "anykey" :-)
+
+      **Disable**
+
+Permanently disable the timeout
 
 ## CS Env
 
 ## CS HW
 
-- **Hardware Setup**<br><br>
-  Here you can setup your additional hardware like audio dac's and rtc.
+### Hardware Setup
 
-    **DAC**<br>
-    This list contains the dac's where CS-NG knows how to setup. If a known dac is configured the box is preselected.<br>
-    To set it up select your dac, check the box `Exec setup on save` and push button save.<br><br>
-    _Note:_ If you select `custom` the default input and output device is removed from pulseaudio<br>
-            client.conf. In this case the volume control sliders won't work cause CS-NG doesn't know<br>
-            which device should be controlled.<br>
-            The config for dac's known by CS-NG will be removed from /boot/config.txt
+Set up additional hardware attached on top (HAT) devices you may have installed, including selected digital to analogue convertors (DAC) and realtime clocks (RTC).
 
-    **RTC**<br>
-    This list contains the rtc's where CS-NG knows how to setup. If a known rtc is configured the box is preselected.<br>
-    To set it up select your dac, check the box `Exec setup on save` and push button save.<br><br>
-    _Note:_ If you select `none` the rtc config will be removed.<br>
+### DAC
 
-    **Timezone**<br>
-    Select your timezone.<br>
-    To set it up select your timezone, check the box `Exec setup on save` and push button save.<br>
+This list contains the DAC devices Crankshaft can set up. If a supported DAC is detected, it will be pre-selected from this list.
 
-    **RPi-Cam**<br>
-    Enable/disable RPi-Cam module.<br>
+To set it up your DAC, check the box `Exec setup on save` and save.
 
-    **Bluetooth**<br>
-    Here you can select using the inernal/external bluetooth adapter or none.<br>
+_Note:_ If you select `custom` the default input and output devices are removed from Pulseaudio `/etc/pulseaudio/client.conf` and volume control sliders will not work because Crankshaft doesn't know which device should be controlled. The config for Crankshaft-supported DACs will be removed from `/boot/config.txt`.
+
+### RTC
+
+This list contains the RTC devices Crankshaft can set up. If a supported RTC is detected, it will be pre-selected from the list. To set it up select your RTC, check the box `Exec setup on save` and save.
+
+_Note:_ If you select `none` the RTC config will be removed.
+
+### Timezone
+
+Select your timezone.
+
+To set it up select your timezone, check the box `Exec setup on save` and save.
+
+### RPi-Cam
+
+Toggle RPi-Cam module.
+
+### Bluetooth
+
+Here you can select the internal Raspberry Pi Bluetooth adaptor, an external Bluetooth adapter, or none.
