@@ -11,7 +11,7 @@ Which side of the road do you drive on in your region?
 
 - &#9745; Show clock
 
-Toggle display of the clock on the Crankshaft home screen (requires reboot before activation).
+Toggle display of the clock on the Crankshaft home screen (requires reboot).
 
 - Use classic gui on startup
 
@@ -30,7 +30,7 @@ Toggle display of the clock on the Crankshaft home screen (requires reboot befor
 
 Sets the refresh rate of the screen in Frames Per Second 
 
-_WARNING:_ Some users have reported issues using 60 FPS.
+_Note:_ Some users have reported issues using 60 FPS.
 
 ### Resolution
 
@@ -82,7 +82,7 @@ This setting may help with audio stuttering with wireless Android Auto connectio
 
 This will select the devices used by Pulseaudio. Make sure you save the settings upon initial setup and/or if you change your audio hardware. This is needed to get the volume bars working.
 
-_NOTE:_ If Pulseaudio did not detect any audio hardware, you get the note in the box. If audio hardware was detected, but not defined as Pulseaudio's default hardware in `/etc/pulse/client.conf`, `not selected` is shown.
+_Note:_ If Pulseaudio did not detect any audio hardware, you get the note in the box. If audio hardware was detected, but not defined as Pulseaudio's default hardware in `/etc/pulse/client.conf`, `not selected` is shown.
 
 ### Playback Volume
 
@@ -96,7 +96,7 @@ _NOTE:_ To prevent an ineffecive initial volume level, if the current volume is 
  
 Set the volume for your audio input device (mic).
 
-_NOTE:_ To prevent an ineffecive initial volume level, if the current volume is lower than `STARTUP_VOL_MIN` (in `crankshaft_env.sh`) during startup, volume is reset to 50% as a failsafe.
+_Note:_ To prevent an ineffecive initial volume level, if the current volume is lower than `STARTUP_VOL_MIN` (in `crankshaft_env.sh`) during startup, volume is reset to 50% as a failsafe.
 
 ## Input
 
@@ -151,7 +151,7 @@ Removes all Bluetooth pairs to clean up the system. Pushing save is not needed.
 
 If checked a hotspot will be activated while in dev mode or debug mode. 
 
-_NOTE_: Enabling Hotspot mode disables WiFi client mode.
+_Note_: Enabling Hotspot mode disables WiFi client mode.
 
 ## CS Base
 
@@ -177,7 +177,7 @@ Which graphics display mode should Openauto start in.
 
 ### Auto Day / Night
 
-_NOTE:_ Requires configured real time clock (RTC) hardware.
+_Note:_ Requires configured real time clock (RTC) hardware.
 
 - Start Day `8`
 
@@ -206,7 +206,7 @@ Set the timeout the screen goes black if no device is connected. Connecting a de
 
 _Note:_ If your screen goes to sleep tap the screen to reactivate and restart the timer. Also other inputs like keyboard can wakeup the screen by hitting the "anykey" :-)
 
-&#9744; Disable
+- &#9744; Disable
 
 Permanently disable the timeout
 
