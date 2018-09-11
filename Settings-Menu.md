@@ -188,21 +188,25 @@ The hour to start Day mode
 
 ### Timer
 
-- Shutdown Timeout
+### Shutdown Timeout
+
+`60` Minutes
 
 Set the timeout the system will shutdown if no device is connected. Connecting a device will stop it. Disconnecting your device will restart it.
 
-### Disable
+- &#9744; Disable
 
 Permanently disable the timeout
 
 ### Screen Off Timeout
 
+`120` Seconds
+
 Set the timeout the screen goes black if no device is connected. Connecting a device will stop it. Disconnecting your device will restart it.
 
-_Note:_ If your screen goes to sleep tap on screen to reactivate and restart the timer. Also other inputs like keyboard can wakeup the screen by hitting the "anykey" :-)
+_Note:_ If your screen goes to sleep tap the screen to reactivate and restart the timer. Also other inputs like keyboard can wakeup the screen by hitting the "anykey" :-)
 
-      **Disable**
+&#9744; Disable
 
 Permanently disable the timeout
 
