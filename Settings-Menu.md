@@ -210,7 +210,7 @@ Permanently disable the timeout
 
 ### GPIO Settings (only working if enabled)
 
-- &#9744; Enable GPIO
+- &#9745; Enable GPIO
 
 - Dev Mode `1`
 
