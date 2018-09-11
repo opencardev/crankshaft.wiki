@@ -167,7 +167,7 @@ _NOTE:_ This information is not realtime.
 
 ### Screen Orientation
 
-- Normal / 180°
+- Normal / `180°`
 
 ### Start Mode Openauto
 
