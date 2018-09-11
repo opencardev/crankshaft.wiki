@@ -208,6 +208,35 @@ Permanently disable the timeout
 
 ## CS Env
 
+### GPIO Settings (only working if enabled)
+
+- &#9744; Enable GPIO
+
+- Dev Mode `1`
+
+- Invert Pin `15`
+
+- X11 Pin `13`
+
+### Standalone GPIO Settings (working if set)
+
+- Android Pin `---`
+
+- Ignition Pin `---`
+
+- Delay `60`
+
+- Rearcam Pin `---`
+
+### Debugmode
+
+- Disabled
+- `Enabled`
+
+### Custom Brightness Command
+
+Disabled
+
 ## CS HW
 
 ### Hardware Setup
