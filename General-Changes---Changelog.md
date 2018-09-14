@@ -142,3 +142,31 @@ Bugfix release:
 - bluetooth pairing fixed
 - slow gui fixed
 - audio problems fixed by removing causing pulseaudio params
+
+<b>Pre9 | 2018-09-14-crankshaft-ng-F6184EB.zip</b>
+- restyled scaling settings menu
+- no ignition shutdown while phone connected via cable or bluetooth (#219)
+- Fix ignition shutdown - predefined state was not set correctly (#225)
+- reduce logspam
+- more stable restore service (not breaking on command errors)
+- usb unmount service to prevent from fs errors while shutting down or rebooting
+- Reworked restart behaviour for openauto - restart on fail in egl and x11 mode
+- Limit restart count for some services to prevent from restart loops
+- full rework to run pulseaudio as system wide service for better control
+- auto soundcard setup for pulseaudio during startup
+  soundcard (if only one available) will be set as default device
+  params like sample rate and sample fromat is detected from hardware
+  and set for pulseaudio to perfect match - no longer need for select and save
+  default devices inside settings if only one card available
+- cpu govenor changed to conservative which is a good match on the load situation
+- rtc fixes
+- Added option to set current time via gui
+- Hotspot now generally available to allow android auto wifi mode (your device
+  has to support parallel connection to wifi and mobile data)
+- Manual start/stop of hotspot possible inside settings menu
+- Connected devices list (ip's) can be updated in connect dialog
+- Lot's of smaller fixes i forgot :-)
+
+Note:
+If you like our work support us on patreon!
+https://www.patreon.com/crankshaft
