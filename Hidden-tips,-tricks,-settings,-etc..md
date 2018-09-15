@@ -1,6 +1,6 @@
 When you park the car
 --
-Just unplug the phone, the screen will go to sleep after 30 seconds. Just plug the phone back in to wake it up, if you just go for a grocery shopping.
+Just unplug the phone, the screen will go to sleep after 30 seconds. Just plug the phone back in to wake it up.
 
 
 Development mode
