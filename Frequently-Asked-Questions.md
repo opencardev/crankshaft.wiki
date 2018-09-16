@@ -38,3 +38,6 @@ Crankshaft is in an early stage of development so, where possible, bugs get prio
 
 Personally, Huan is currently writing his thesis so he might get extremely busy and none of the things that he promised to do might happen at a reasonable time at all. However, this project is hoping to get to a point that anyone can build the system automatically, so Huan can step down from being the dictator who releases new versions of Crankshaft.
 
+## Can I access On Board Diagnostics (OBD) whilst using Crankshaft?
+
+https://labs.xda-developers.com/store/app/uk.co.boconi.emil.obd2aa
