@@ -40,4 +40,6 @@ Personally, Huan is currently writing his thesis so he might get extremely busy 
 
 ## Can I access On Board Diagnostics (OBD) whilst using Crankshaft?
 
-https://labs.xda-developers.com/store/app/uk.co.boconi.emil.obd2aa
+Emil Borconi Szedressy, an XDA Forums "Recognized Developer", has created [OBD2 for AA](https://labs.xda-developers.com/store/app/uk.co.boconi.emil.obd2aa): a plugin for the Pro version of the Torque, a popular OBD interfacing app for Android. 
+
+At least one user in the Crankshaft SubReddit has reported using OBD2 for AA successfully within a Crankshaft setup, although this is limited to six gauges.
