@@ -7,7 +7,7 @@ The start/stop buttons will only work if hotspot is enabled but primarily they a
 ## How to configure Android Auto over WiFi?
 
 - Enable hotspot and restart Crankshaft or re enter settings and push start hotspot
-- Conect your phone to the `CRANKSHAFT-NG` (Crankshaft's WiFi SSID name) network
+- Conect your phone to the `CRANKSHAFT-NG` (Crankshaft's hotspot SSID) network
 - Make sure your phone allows mobile data to be active while WiFi is on
 - Launch Android Auto on your phone
 - Delete all known cars in Android Auto settings on your phone (one time needed).
