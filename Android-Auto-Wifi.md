@@ -1,11 +1,10 @@
-**Android Auto Wifi**
+Starting with the Pre9 version, a Crankshaft head unit can receive the Android Auto 'projection' from your phone over WiFi, instead of a USB cable, by acting as a WiFi hotspot.
 
-Starting with Pre9 the system opens the hotspot usage to support android auto wifi.
+The hotspot mode is now generally available and can be enabled in settings (if enabled it will start on boot).
 
-The hotspot mode is now general available and can be enabled in settings (if enabled it will start on boot).
-The start/stop button's will only work if hotspot is enabled but primary they was for testing stuff.
+The start/stop buttons will only work if hotspot is enabled but primarily they are for testing.
 
-How to use android auto wifi?
+## How to configure Android Auto over WiFi?
 
 - Enable hotspot and restart crankshaft or re enter settings and push start hotspot.
 - Conect your phone to crankshaft's wifi (CRANKSHAFT-NG)
