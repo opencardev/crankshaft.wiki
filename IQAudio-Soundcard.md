@@ -1,3 +1,5 @@
+# You don't need all of these steps if you're using Crankshaft-NG, just select your soundcard and reboot if you're on NG
+
 To get the IQAudio pHAT GPIO Soundcard to work, you will need to tweak a few settings in the OS, please follow the following steps
 1. Remove the SD Card from the Pi, use a card reader to edit config.txt
 1. Please add `dtoverlay=iqaudio-dacplus` to config.txt
