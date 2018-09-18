@@ -11,7 +11,8 @@ The start/stop buttons will only work if hotspot is enabled but primarily they a
 1. Make sure your phone allows mobile data to be active while WiFi is on
 1. Launch Android Auto on your phone
 1. Delete all known cars in Android Auto settings on your phone (once-off requirement)
-1. In Android Auto, open settings -> info -> top right three buttons -> Start server for headunit
+1. In Android Auto, open settings -> info -> top right three buttons -> Start head unit server
+![](https://4.bp.blogspot.com/-lEauwzpYdwo/Vd4EYrlUhaI/AAAAAAAAB-w/2hVw-IQcJIY/s1600/image01.png)
 1. In Crankshaft, push the WiFi button - you will get the dialog to connect
 1. Push update to get a list of connected clients
 1. Select a client and connect - that's it
