@@ -10,6 +10,7 @@ The start/stop buttons will only work if hotspot is enabled but primarily they a
 1. Connect your phone to the `CRANKSHAFT-NG` (Crankshaft's hotspot SSID) network
 1. Make sure your phone allows mobile data to be active while WiFi is on
 1. Launch Android Auto on your phone
+1. [Enable Android Auto developer mode](/opencardev/crankshaft/wiki/Enabling-Android-Auto-developer-mode)
 1. Delete all known cars in Android Auto settings on your phone (once-off requirement)
 1. In Android Auto, open settings -> info -> top right three buttons -> Start head unit server
 ![](https://4.bp.blogspot.com/-lEauwzpYdwo/Vd4EYrlUhaI/AAAAAAAAB-w/2hVw-IQcJIY/s1600/image01.png)
