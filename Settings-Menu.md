@@ -129,7 +129,7 @@ Allows mapping of keyboard keys to Android Auto actions.
 
 ### Bluetooth settings
 
-- &#9745; Set pairable on startup (120 secs) 
+- &#9745; Set pairable for 120 seconds after startup 
 
 If checked and a Bluetooth adapter was selected under the CS HW tab, the system is pairable via Bluetooth for a time of 2 minutes after startup. Beyond the initial two minute period, pairing mode can be enabled through by tapping `BT-Pairing` on top right of the Crankshaft home screen.
 
@@ -147,11 +147,13 @@ Removes all Bluetooth pairs to clean up the system. Pushing save is not needed.
 
 ### Hotspot settings
 
-- &#9744; Enable Hotspot
+- &#9744; Enabled
 
 If checked a hotspot will be activated while in dev mode or debug mode. 
 
 _Note_: Enabling Hotspot mode disables WiFi client mode.
+
+### Used SSID `CRANKSHAFT-NG`
 
 ## CS Base
 
