@@ -125,7 +125,7 @@ Toggle touch screen input to the Raspberry Pi.
 
 Allows mapping of keyboard keys to Android Auto actions.
 
-## Wireless
+## BT / WiFi
 
 ### Bluetooth settings
 
