@@ -13,4 +13,6 @@ Building OpenAuto
 
 Please follow aasdk and OpenAuto's instructions to build aasdk and OpenAuto.
 
-I have a "patched" version of OpenAuto https://github.com/htruong/openauto that has some crankshaft's tweak baked into it so you should check that out instead if you want OpenAuto just as it appears on Crankshaft. My philosophy is to put what I enhanced back to the upstream as much as possible. However, as f1xpl and I may not have the same needs, our copy of OpenAuto might have some minor divergences.
+I have a "patched" version of OpenAuto https://github.com/htruong/openauto that has some crankshaft's tweaks baked into it so you should check that out instead if you want OpenAuto as it appears within Crankshaft. 
+
+My philosophy is to put what I enhanced back to the upstream as much as possible. However, as f1xpl and I may not have the same needs, our copy of OpenAuto might have some minor divergences.
