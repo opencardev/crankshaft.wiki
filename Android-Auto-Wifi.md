@@ -19,3 +19,9 @@ The start/stop buttons will only work if hotspot is enabled but primarily they a
 1. Select a client and connect - that's it
 
 If it works, be happy. If not, there's nothing we can do, currently.
+
+## How to configure activate Wifi and Data same time?
+### Samsung (S8): 
+Enable "Developer Options" > "Networking" > "Keep Mobile data turned on" > ON
+
+![Samsung Photo](https://i.imgur.com/tQtqFiC.png)
