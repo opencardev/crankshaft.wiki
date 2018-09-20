@@ -14,7 +14,7 @@ You can create the config files yourself or through the Crankshaft Management To
 
 ## Syntax
 
-Each button file must include a three values:
+Each button file must include three values:
 
 1. Label (the text to appear on your button)
 1. Command (the command should to be executer when your button is pressed e.g. `/boot/crankshaft/custom/mycommand`)
