@@ -4,7 +4,7 @@ Unlike Crankshaft Classic, Crankshaft NG supports custom buttons within it's til
 
 Buttons are made by creating a config file in the `/boot/crankshaft/` folder, one at a time, for each custom button. 
 
-The files must follow `button_1`, `button_2` naming convention With a maximum of eight buttons available.
+The files must follow a `button_1`, `button_2` naming convention with a maximum of eight buttons available.
 
 You can create the config files yourself or through the Crankshaft Management Tool, within a terminal:
 
@@ -20,14 +20,17 @@ Each button file must include three values:
 1. Command (the command should to be executer when your button is pressed e.g. `/boot/crankshaft/custom/mycommand`)
 1. Color code (the color for your button, as an RGB value - by default gray is assigned if not defined)
 
-    As delimiter `#` is used.<br><br>
-    A config should look like this:<br>
-    - Including color setup:<br>
-      `Label#/path/to/my/command#255,255,255#`
-    - Without color setup:<br>
-      `Label#/path/to/my/command##`
+The `#` character is used as a delimeter to separate values.
 
-## The Layout
+Example content of a custom button file, including a button colour:
+
+    Label#/path/to/my/command#255,255,255#
+
+Example content of a custom button file, _without_ defining a button colour:
+
+    Label#/path/to/my/command##
+
+## Layout
 
 ![Layout](layout.png)
 
