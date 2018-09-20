@@ -1,14 +1,22 @@
-## External Storage / CSSTORAGE
+## CSSTORAGE
 
-By default the system is running in read only to prevent from demages caused by hard power off.
-Depending on this no write access is allowed to the sdcard in normal mode.
+By default Crankshaft runs in read-only mode to prevent damage to the file system from sudden power interruptions. However this precaution prevents using any extra storage available on the SD card running your Crankshaft head unit. 
 
-To release an option to write data permamently the CSSTORAGE was released.
+To provide permament storage, Crankshaft is configured to recognise and auto mount any USB stick where the first partition is labelled `CSSTORAGE`. 
 
-How to use?
-- You have to add a USB stick (format must be `fat32`, `ext3` or `ext4`) where first partition is labeled `CSSTORAGE`
-- The stick will be mounted automatically during boot to `/media/CSSTORAGE` in rw mode
-- Possible filesystem damage will be detected and repaired if possible
+## Preparation
 
-Usage:
-- Currently the CSSTORAGE is used for dashcam recordings and Kodi home folder (linked to `/home/pi/.kodi`)
+1. Format your USB stick with using the `FAT32`, `EXT3` or `EXT4` file systems
+1. Ensure the formatted partition is labeled `CSSTORAGE`
+
+## Using
+
+1. Ensure your freshly-formatted USB stick is inserted into your Crankshaft head unit
+1. Reboot your Crankshaft head unit
+1. The stick will be automatically mounted to `/media/CSSTORAGE`, in read-write mode
+
+Note: a check for possible filesystem issues will be also be run with any damage automatically repaired (if possible)
+
+## Purpose
+
+In addition to any storage needs you may have, CSSTORAGE is also currently used for storing dashcam recordings.
