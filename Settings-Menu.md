@@ -9,13 +9,13 @@ Which side of the road do you drive on in your region?
 
 ### GUI
 
-- &#9745; Show clock
+&#9745; Show clock
 
 Toggle display of the clock on the Crankshaft home screen (requires reboot).
 
-- &#9744; Use classic gui on startup
+&#9744; Use classic gui on startup
 
-- &#9744; Use big clock in classic gui (only if show clock enable
+&#9744; Use big clock in classic gui (only if show clock enable
 
 ### Transparency Tile GUI on Startup
 
@@ -44,13 +44,13 @@ Change this according to the resolution of your display.
 
 ### Display
 
-- Layer index: `1` 
+Layer index: `1` 
 
 Overrides how the video feed from Android Auto is drawn. Typically 1 or 2 on EGL and 0 on X. This is set automatically by Crankshaft.
 
-- Margin width: `0`
+Margin width: `0`
 
-- Margin height: `0`
+Margin height: `0`
 
 Sets the video output overscan. HDMI screens should be left at `0`, VGA screens can use this to eliminate clipping or black bars.
 
@@ -64,9 +64,9 @@ This changes the size of the objects on the screen (Android Auto, not the main g
 
 ### Audio channels
 
-- &#9745; Music channel
+&#9745; Music channel
 
-- &#9745; Speech channel 
+&#9745; Speech channel 
 
 Toggle audio channel output between Raspberry Pi and phone.
 
@@ -74,7 +74,7 @@ Disable one or both of these if you want to use your car’s built in Bluetooth 
 
 ### Output backend
 
-- RT audio / `Qt`
+RT audio / `Qt`
 
 This setting may help with audio stuttering with wireless Android Auto connections.
 
