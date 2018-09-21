@@ -60,7 +60,7 @@ The system will flash every version different from the current installed - there
 
 ## Flash same version again
 
-If you have any reason to flash again same version (possible caused by demaged system) you can place a file
+If you have any reason to flash the same version again (perhaps a damaged system) you can place a file
 called `FORCE_FLASH` on same stick like the zip (or `.img` and the `.md5`).
 
 The flash mode will now ignore the version check and flash it.
