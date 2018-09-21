@@ -3,7 +3,7 @@
 1. [Download the zip](https://github.com/opencardev/crankshaft/releases/download/csng-pre9/2018-09-14-crankshaft-ng-F6184EB.zip) of the latest version available at the top of [the Releases section](https://github.com/opencardev/crankshaft/releases), under [the Code tab](https://github.com/opencardev/crankshaft)
 1. Unpack the zip to a temporary location
 1. Write the `.img` file to your SD card, for example with Win32DiskImager (on Windows) 
-1. Insert the SC card into your Pi
+1. Insert the SD card into your Pi
 
 Thats it.
 
