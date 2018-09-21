@@ -13,9 +13,9 @@ Which side of the road do you drive on in your region?
 
 Toggle display of the clock on the Crankshaft home screen (requires reboot).
 
-- Use classic gui on startup
+- &#9744; Use classic gui on startup
 
-- Use big clock in classic gui (only if show clock enable
+- &#9744; Use big clock in classic gui (only if show clock enable
 
 ### Transparency Tile GUI on Startup
 
