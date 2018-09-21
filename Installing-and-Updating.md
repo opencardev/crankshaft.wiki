@@ -19,48 +19,43 @@ Two methods are available:
 ## Upgrade via USB stick
 
 1. Place the downloaded zip on a USB stick (must be `FAT32`, `EXT3`, or `EXT4` formatted and mininum 2GB)
-  As alternate you can place the unpacked `.img` and the `.md5` file on the stick to save time for unpacking on the stick)
-2. Power off your system
-3. Plug in your stick
-4. Power on
-5. During startup the USB stick which is containing your zip (or `.img` and the `.md5`) will be detected
-6. If flash file is a zip it will be unpacked to the USB stick
-7. Now the system is preparing the flash mode and backing up default config files
-  After finish it will reboot into flash mode
+1. Power off your system
+1. Plug in your stick
+1. Power on
+1. During startup the USB stick which is containing your zip (or `.img` and the `.md5`) will be detected
+1. If flash file is a zip it will be unpacked to the USB stick
+1. Now the system is preparing the flash mode and backing up default config files. When finished, it will reboot into flash mode
 8. The system starts now to flash the sd card
-9. After successfull flash the `config.txt` and `crankshaft_env.sh` will be restored to preserve display is working
-  again if custom settings are needed for your display
+9. After successfull flash the `config.txt` and `crankshaft_env.sh` will be restored to preserve display is working again if custom settings are needed for your display
 10. System is rebooting again in normal mode
-11. During first boot some intial setups are done including resizing your sdcard
+11. During first boot some intial setup processes are run, including resizing your SD card
 12. After initial setup your backup is restored from USB stick
-13. Now all is done and your system will boot normal with the new software version
-14. The USB stick is not longer needed and can be removed
+13. Now all is done and your system will boot normally with the new software version
+14. The USB stick is no longer needed and can be removed
 
-_**Some notes:**_
+**Please note:**
 
-The system will flash every version different from current installed - there is no lock for up and downgrading.
-But if you switch back to older versions there is no guarantee that all will work fine.
+The system will flash every version different from the current installed - there is no lock for up or downgrading. But if you switch back to older versions there is no guarantee that all will work fine.
 
-**Special info (what will be backed up during flash):**
-
-- /boot/config.txt
-- /boot/crankshaft/crankshaft_env.sh
-- /boot/crankshaft/gpio2kbd.cfg
-- /boot/crankshaft/startup.py
-- /boot/crankshaft/startup.sh
-- /boot/crankshaft/triggerhappy.conf
-- /boot/crankshaft/brightness
-- /boot/crankshaft/brightness-night
-- /boot/crankshaft/volume
-- /boot/crankshaft/capvolume
-- /boot/crankshaft/openauto.ini
-- /boot/crankshaft/wallpaper.png
-- /boot/crankshaft/wallpaper-night.png
-- /boot/crankshaft/wallpaper-devmode.png
-- /boot/crankshaft/wallpaper-devmode-night.png
-- /etc/timezone
-- /etc/X11/xorg.conf.d/99-calibration.conf
-- /etc/pulse/client.conf
+**Files backed up during flash:**
+ /boot/config.txt
+ /boot/crankshaft/crankshaft_env.sh
+ /boot/crankshaft/gpio2kbd.cfg
+ /boot/crankshaft/startup.py
+ /boot/crankshaft/startup.sh
+ /boot/crankshaft/triggerhappy.conf
+ /boot/crankshaft/brightness
+ /boot/crankshaft/brightness-night
+ /boot/crankshaft/volume
+ /boot/crankshaft/capvolume
+ /boot/crankshaft/openauto.ini
+ /boot/crankshaft/wallpaper.png
+ /boot/crankshaft/wallpaper-night.png
+ /boot/crankshaft/wallpaper-devmode.png
+ /boot/crankshaft/wallpaper-devmode-night.png
+ /etc/timezone
+ /etc/X11/xorg.conf.d/99-calibration.conf
+ /etc/pulse/client.conf
 
 ## Flash same version again
 
