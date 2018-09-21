@@ -38,24 +38,25 @@ Two methods are available:
 The system will flash every version different from the current installed - there is no lock for up or downgrading. But if you switch back to older versions there is no guarantee that all will work fine.
 
 **Files backed up during flash:**
- /boot/config.txt
- /boot/crankshaft/crankshaft_env.sh
- /boot/crankshaft/gpio2kbd.cfg
- /boot/crankshaft/startup.py
- /boot/crankshaft/startup.sh
- /boot/crankshaft/triggerhappy.conf
- /boot/crankshaft/brightness
- /boot/crankshaft/brightness-night
- /boot/crankshaft/volume
- /boot/crankshaft/capvolume
- /boot/crankshaft/openauto.ini
- /boot/crankshaft/wallpaper.png
- /boot/crankshaft/wallpaper-night.png
- /boot/crankshaft/wallpaper-devmode.png
- /boot/crankshaft/wallpaper-devmode-night.png
- /etc/timezone
- /etc/X11/xorg.conf.d/99-calibration.conf
- /etc/pulse/client.conf
+
+    /boot/config.txt
+    /boot/crankshaft/crankshaft_env.sh
+    /boot/crankshaft/gpio2kbd.cfg
+    /boot/crankshaft/startup.py
+    /boot/crankshaft/startup.sh
+    /boot/crankshaft/triggerhappy.conf
+    /boot/crankshaft/brightness
+    /boot/crankshaft/brightness-night
+    /boot/crankshaft/volume
+    /boot/crankshaft/capvolume
+    /boot/crankshaft/openauto.ini
+    /boot/crankshaft/wallpaper.png
+    /boot/crankshaft/wallpaper-night.png
+    /boot/crankshaft/wallpaper-devmode.png
+    /boot/crankshaft/wallpaper-devmode-night.png
+    /etc/timezone
+    /etc/X11/xorg.conf.d/99-calibration.conf
+    /etc/pulse/client.conf
 
 ## Flash same version again
 
