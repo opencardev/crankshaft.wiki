@@ -153,7 +153,9 @@ If checked a hotspot will be activated while in dev mode or debug mode.
 
 _Note_: Enabling Hotspot mode disables WiFi client mode.
 
-### Used SSID `CRANKSHAFT-NG`
+### Used SSID 
+
+`CRANKSHAFT-NG`
 
 ## CS Base
 
@@ -204,7 +206,7 @@ Permanently disable the timeout
 
 `120` Seconds
 
-Set the timeout the screen goes black if no device is connected. Connecting a device will stop it. Disconnecting your device will restart it.
+Set how long to wait before the screen goes black if no device is connected. Connecting a device will terminate this timeout. Disconnecting your device will restart the timeout period.
 
 _Note:_ If your screen goes to sleep tap the screen to reactivate and restart the timer. Also other inputs like keyboard can wakeup the screen by hitting the "anykey" :-)
 
