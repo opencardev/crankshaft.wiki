@@ -7,6 +7,8 @@ Open the file `crankshaft/crankshaft_env.sh` on the `boot` partition (that's wha
 Custom touchscreen
 --
 
-If you use a custom screen or touch layer, it probably will have a better chance to work if you use X11 instead of the EGL layer. Normally Crankshaft starts OpenAuto in EGL, which draws directly on the Pi screen. X11 is another way to draw stuff and receive inputs on the screen. X11 might be a tiny bit less performant, but is very mature and 99% of all GUI apps  on Linux use X11. Many touch layers and screens optimize their usage on X11, but not EGL.
+Crankshafts defaults to rendering OpenAuto in EGL mode which draws directly to the Pi screen. 
 
-If you want to start OpenAuto under X11, open `crankshaft/crankshaft_env.sh` on the `boot` partition (that's what you see when you open the SD card in Windows) with Sublime Text, then edit so it says `START_X11=1` instead of `START_X11=0`.
+If you're using a custom screen or touch layer, X11 mode is more likely to work. Whilst X11 might be a tiny bit less performant, it is very mature with 99% of all GUI apps on Linux using X11. Many touch layers and screens are optimised for X11, but not EGL.
+
+To start OpenAuto in X11 mode, open `crankshaft/crankshaft_env.sh` on the `boot` partition (that's what you see when you open the SD card in Windows) and edit the `START_X11=0` line to be `START_X11=1`.
