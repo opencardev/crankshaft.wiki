@@ -167,6 +167,32 @@ Bugfix release:
 - Connected devices list (ip's) can be updated in connect dialog
 - Lot's of smaller fixes i forgot :-)
 
+<b>Pre10 | 2018-09-21-crankshaft-ng-CA77914.zip</b>
+- final fix rtc / fake-hwclock fully removed
+- cleanups and remove duplicated calls inside scripts
+- More failsave hotspot psk handling
+- internet (eth0) in debug mode available
+- replace obsolete cmdline.txt param
+- some dnsmasq optimize (pixel users: please report if aa wifi is still working fine - thx!)
+- added gstreamer1.0 packages
+- added jpeg package
+
+Build Highlights:
+- Offline mp3 player
+
+MP3 Features:
+- Default mp3 location is CSSTORAGE/Music (Path can be set in settings)
+- Subfolders are scanned and placed as albums in dropdown list
+- MP3's in default folder are used in Album 1
+- You can define a preselected album (folder) for system start
+- During playback you can jump to next/prev track and also to next/prev album
+- The player has it's own volume level (buttom volume slider
+  is replaced while player is shown
+  For example: Master volume of system is 90% - Player is set to 100%
+  Output volume is still 90% cause players max depends on master volume.
+- Currently mp3 folders are scanned on startup of openauto.
+  An extended use for hotplugging usb sticks will be included in next build(s).
+
 Note:
 If you like our work support us on patreon!
 https://www.patreon.com/crankshaft
