@@ -26,7 +26,7 @@ Two methods are available:
 1. If flash file is a zip it will be unpacked to the USB stick
 1. Now the system is preparing the flash mode and backing up default config files. When finished, it will reboot into flash mode
 8. The system starts now to flash the sd card
-9. After successfull flash the `config.txt` and `crankshaft_env.sh` will be restored to preserve display is working again if custom settings are needed for your display
+9. After successfull flash the `config.txt` and `crankshaft_env.sh` will be ensure your display is working again if custom settings are needed for your display
 10. System is rebooting again in normal mode
 11. During first boot some intial setup processes are run, including resizing your SD card
 12. After initial setup your backup is restored from USB stick
