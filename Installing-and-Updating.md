@@ -18,7 +18,7 @@ Two methods are available:
 
 ## Upgrade via USB stick
 
-1. Place the downloaded zip on a USB stick (must be `fat32`, `ext3`, or `ext4` formatted and min 2GB)
+1. Place the downloaded zip on a USB stick (must be `FAT32`, `EXT3`, or `EXT4` formatted and mininum 2GB)
   As alternate you can place the unpacked `.img` and the `.md5` file on the stick to save time for unpacking on the stick)
 2. Power off your system
 3. Plug in your stick
