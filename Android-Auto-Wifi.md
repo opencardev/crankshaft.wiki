@@ -20,8 +20,15 @@ The start/stop buttons will only work if hotspot is enabled but primarily they a
 
 If it works, be happy. If not, there's nothing we can do, currently.
 
-## How to configure activate Wifi and Data same time?
+## How to activate WiFi and Mobile Data at the same time?
+
 ### Samsung (S8): 
+
 Enable "Developer Options" > "Networking" > "Keep Mobile data turned on" > ON
 
 ![Samsung Photo](https://i.imgur.com/tQtqFiC.png)
+
+### ASUS Zenfone 2
+
+- Toggle `WiFI`
+- Toggle `Mobile data`
