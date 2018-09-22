@@ -1,6 +1,6 @@
 ## Using default Raspberry Pi audio
 
-Nothing special to do on fresh installations
+If you're using the built-in Raspberry Pi audio, with a fresh Crankshaft installation, setup is not required.
 
 ## Using a USB audio card
 
