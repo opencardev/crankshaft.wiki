@@ -1,7 +1,7 @@
 With Crankshaft Pre9, you can pair your phone to your Crankshaft head unit using Bluetooth via a simple button on the home screen.
 
 1. Boot your Crankshaft head unit
-1. Towards the top right of the home screen, tap the `BT-Pairing` button. A notification Bluetooth pairing has been enable for `120` seconds will appear
+1. Towards the top right of the home screen, tap the `BT-Pairing` button to prompt a notification that Bluetooth pairing has been enabled for `120` seconds
 1. On your phone, access your Bluetooth pairing functionality, within Settings 
 1. Refresh the list of available devices until `CRANKSHAFT-NG` appears
 1. Tap `CRANKSHAFT-NG` and when pairing is successful, your phone's Bluetooth identity will appear in blue text on the Crankshaft home screen to the left of the `BT-Pairing` button
