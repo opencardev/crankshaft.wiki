@@ -1,4 +1,4 @@
-## Using default Raspberry Pi audio
+## Using built-in Raspberry Pi audio
 
 If you're using the built-in Raspberry Pi audio, with a fresh Crankshaft installation, setup is not required.
 
