@@ -2,9 +2,9 @@ With Crankshaft Pre9, you can pair your phone to your Crankshaft head unit using
 
 1. Boot your Crankshaft head unit
 1. Towards the top right of the home screen, tap the `BT-Pairing` button to prompt a notification that Bluetooth pairing has been enabled for `120` seconds
-1. On your phone, access your Bluetooth pairing functionality, within Settings 
+1. On your phone, access your Bluetooth pairing functionality within the Settings app
 1. Refresh the list of available devices until `CRANKSHAFT-NG` appears
-1. Tap `CRANKSHAFT-NG` and when pairing is successful, your phone's Bluetooth identity will appear in blue text on the Crankshaft home screen to the left of the `BT-Pairing` button
+1. Tap `CRANKSHAFT-NG` and when pairing is successful, your phone's Bluetooth identity will appear in blue text on the Crankshaft home screen, to the left of the `BT-Pairing` button, indicating success
 
 Pairing your phone to your Crankshaft head unit allows you to use the Raspbery Pi as an audio gateway. This allows you to stream music from your phone through your Crankshaft head unit. 
 
