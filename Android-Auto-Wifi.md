@@ -30,5 +30,7 @@ Enable "Developer Options" > "Networking" > "Keep Mobile data turned on" > ON
 
 ### ASUS Zenfone 2
 
-- Toggle `WiFI`
+(AFAIK, no special setting required)
+
+- Toggle `WiFi`
 - Toggle `Mobile data`
