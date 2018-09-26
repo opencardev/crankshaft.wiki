@@ -167,7 +167,7 @@ Bugfix release:
 - Connected devices list (IPs) can be updated in connect dialog
 - Lot's of smaller fixes i forgot :-)
 
-### Pre10 | (2018-09-21-crankshaft-ng-CA77914.zip)[https://github.com/opencardev/crankshaft/releases/download/csng-pre10/2018-09-21-crankshaft-ng-CA77914.zip]
+### Pre10 | 2018-09-21-crankshaft-ng-CA77914.zip
 
 - final fix RTC / `fake-hwclock` fully removed
 - cleanups and remove duplicated calls inside scripts
