@@ -1,7 +1,4 @@
-Hardware support summary
---
-
-The following is just a summary. For more information, or to add your own hardware, [please visit this issue](https://github.com/htruong/crankshaft/issues/2).
+The following is an old, very limited summary. For more information, or to add your own hardware, [please visit this issue](https://github.com/htruong/crankshaft/issues/2).
 
 | Phone | Android | RPi | CS | Touchscreen | Notes |
 |----------|---------------|-----------|-----------------|------|----------|
