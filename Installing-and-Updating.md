@@ -41,6 +41,7 @@ The system will flash every version different from the current installed - there
 
     /boot/config.txt
     /boot/crankshaft/crankshaft_env.sh
+    /boot/crankshaft/custom/
     /boot/crankshaft/gpio2kbd.cfg
     /boot/crankshaft/startup.py
     /boot/crankshaft/startup.sh
