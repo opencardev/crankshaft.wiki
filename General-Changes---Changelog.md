@@ -20,10 +20,10 @@ and can't really be up to date until a stable release has arrived.
 
 ## Changelog:
 
-### Pre1 | 2018-07-01-crankshaft-ng-C223D7B.zip (1st publiched pre release)
+### Pre1 | 2018-07-01-crankshaft-ng-C223D7B.zip (1st published pre release)
 
 - Added day/night switching to OpenAuto GUI. It also triggers Android Auto to day/night on connect.
-- Dashcam/Rearcam with Rpi cam module
+- Dashcam/Rearcam with RPi cam module
 - WiFi client / Hotspot in dev mode
 
 ### Pre2 | 2018-07-08-crankshaft-ng-D28B897.zip
@@ -72,15 +72,15 @@ and can't really be up to date until a stable release has arrived.
 - Brightness slider not accessible fixed
 - Reorganize settings menu
 - Lock settings menu during system config is in progress
-- WiFi client and hotspot setup added to settings - Bluetooth tab renamed to Wireless to combine bluetooth and wifi
+- WiFi client and hotspot setup added to settings - Bluetooth tab renamed to Wireless to combine Bluetooth and WiFi
   (to enter passwords use physical keyboard - no on-screen-keyboard available)
 - Failsave for 0% volume on startup
-- Pulseaudio limit to prevent from volume > 100%
-- Cleanup pulsaudio config
-- Hardware setup is now optional and not auto executed on save - Select checkbox if hardware setup should be done on save
-- Fixes for custom brightnes command
-- OpenAuto is now using brightness values from `crankshaft_env.sh` for slider min/max/step - current value is visible on slider
-- Fixes for audioinjector setup and GUI match
+- Pulseaudio limit to prevent > 100% volume
+- Cleanup Pulseaudio config
+- Hardware setup is now optional and not auto executed on save - Select checkbox if hardware setup should be run on save
+- Fixes for custom brightness command
+- OpenAuto is now using brightness values from `/boot/crankshaft/crankshaft_env.sh` for slider min/max/step - current value is visible on slider
+- Fixes for AudioInjector setup and GUI match
 - Timezone is now setable without RTC
 - Fixed startup state day/night if RTC is used
 - For Kodi users: GUI will now show a black image while Kodi is running to prevent unwanted OpenAuto GUI sections displaying behind videos or dimmed Kodi GUI
@@ -88,20 +88,16 @@ and can't really be up to date until a stable release has arrived.
 ### Pre5-1 | 2018-08-11-crankshaft-ng-38F2EEF.zip
 
 - Removed handling of WiFi credentials. This caused some breaks - sorry.
-  Only the SSID which is configured is shown now. Setup must be done like before in `crankshaft_env.sh`
+  Only the SSID which is configured is shown now. Setup must be done like before in `/boot/crankshaft/crankshaft_env.sh`
 - Setup for RPi-Cam module was added
 
 ### Pre6 | 2018-08-17-crankshaft-ng-DF972BC.zip
 
-- Fix start mode. Start mode is now again day without rtc.
-- Initial support for bluetooth - auto pairing, auto reconnect after boot,
-  a2dp streaming through rpi (auto pair on first 120 secs / after this time
-  you have to push the bluetooth symbol on mainscreen to make it pairable again
-  Currently hfp not working - it's work in progress so please be patient...
-  BT adapter must be selected in settings -> CS HW to activate the bluetooth
-  related parts in system
-- Generally builtin bt adapter is now disabled on new installations via dtoverlay.
-- Add /boot/crankshaft/custom_brightness_command to backup/restore
+- Fix start mode. Start mode is now again day without rtc
+- Initial support for Bluetooth - auto pairing, auto reconnect after boot, A2DP streaming through RPi (auto pair on first 120 secs / after this time you have to push the bluetooth symbol on mainscreen to make it pairable again Currently hfp not working - it's work in progress so please be patient...
+  BT adapter must be selected in settings -> `CS HW` to activate Bluetooth related parts in system
+- Generally builtin BT adapter is now disabled on new installations via `dtoverlay`
+- Add `/boot/crankshaft/custom_brightness_command` to backup/restore path list
 - Small fixes
 
 ### Pre7 | 2018-08-24-crankshaft-ng-41EC137.zip
@@ -109,39 +105,37 @@ and can't really be up to date until a stable release has arrived.
 - A lot of bugfixes and optimizations
 - Added python serial library request #205
 - EGL now respects overscan settings
-- Bootup can (not must) be a bit faster now
-  by reworks of usbdetect service
+- Bootup can (not must) be a bit faster now by reworks of usbdetect service
 
 ### Pre8 | 2018-08-31-crankshaft-ng-A009157.zip
 
-- Updated pulseaudio params to possible enhance soundquality
+- Updated Pulseaudio params to hopefully enhance sound quality
 - Add `/boot/crankshaft/custom/` to backup restore during flash
 - Complete rework of GUI:
-  - full auto scaling to physical screen size
-    (currently mainwindow - settings needs a rework, too)
-  - New default GUI as tile layout
-    transparency can be controlled via slider
+  - full auto scaling to physical screen size (currently mainwindow - settings needs a rework, too)
+  - New default GUI as tile layout transparency can be controlled via slider
     Default transparency can be set in settings
   - Optionally reworked old GUI style
   - Up to 8 custom buttons in tile GUI (label, command and color can be defined)
-    The button config files can be created via csmt.
+    The button config files can be created via `csmt`
   - New wallpaper naming:
-      `wallpaper.png` and `wallpaper-night.png` are used for tile GUI
-      `wallpaper-classic.png` and `wallpaper-classic-night.png` are used for old style GUI
-      Debug wallpapers are now obsolete and replaced by GUI label
+     - `wallpaper.png` and `wallpaper-night.png` are used for tile GUI
+     - `wallpaper-classic.png` and `wallpaper-classic-night.png` are used for old style GUI
+     - Note: debug wallpapers are now obsolete and replaced by GUI labels
 - Slider for volume and a mute button added on mainscreen
 - Timers are stopped while Bluetooth device is connected / restart on disconnected
 - Faster day/night switching via GUI
 - Brightness values are no longer saved on every switch via GUI - only on exit/reboot
 - CSMT can now control day/night state (`crankshaft state day|night`)
-- openauto will now restart on crash
+- OpenAuto will now restart after a crash
 
 ### Pre8-1 | 2018-09-04-crankshaft-ng-EA64959.zip
 
 Bugfix release:
-- bluetooth pairing fixed
+
+- Bluetooth pairing fixed
 - slow GUI fixed
-- audio problems fixed by removing causing Pulseaudio params
+- audio problems fixed by removing problematic Pulseaudio params
 
 ### Pre9 | 2018-09-14-crankshaft-ng-F6184EB.zip
 
@@ -161,8 +155,7 @@ Bugfix release:
 - CPU govenor changed to conservative which is a good match on the load situation
 - RTC fixes
 - Added option to set current time via GUI
-- Hotspot now generally available to allow Android Auto over WiFi mode (your device
-  has to support parallel connection to WiFi and mobile data)
+- Hotspot now generally available to allow Android Auto over WiFi mode (your device has to support parallel connection to WiFi and mobile data)
 - Manual start/stop of hotspot possible inside settings menu
 - Connected devices list (IPs) can be updated in connect dialog
 - Lot's of smaller fixes i forgot :-)
@@ -173,24 +166,26 @@ Bugfix release:
 - cleanups and remove duplicated calls inside scripts
 - More failsafe hotspot PSK handling
 - internet (`eth0`) in debug mode is now available
-- replace an obsolete `cmdline.txt` param
-- some `dnsmasq` optimize (Google Pixel users: please report if AA over WiFi is still working fine - thx!)
+- replaced an obsolete `cmdline.txt` param
+- some `dnsmasq` optimizations (Google Pixel users: please report if AA over WiFi is still working fine - thx!)
 - added `gstreamer1.0` packages
 - added `jpeg` package
 
 Build Highlights:
+
 - Offline mp3 player
 
 MP3 Features:
-- Default mp3 location is `CSSTORAGE/Music/` (Path can be set in settings)
+
+- Default mp3 location is `CSSTORAGE/Music/` (Path can be changed in Settings)
 - Subfolders are scanned and placed as albums in dropdown list
 - MP3's in default folder are used in Album 1
 - You can define a preselected album (folder) for system start
 - During playback you can jump to next/prev track and also to next/prev album
 - The player has it's own volume level (bottom volume slider is replaced while player is shown)
   For example: Master volume of system is 90% - Player volume is set to 100% - Output volume is still 90% cause Player's max volume depends on Master volume.
-- Currently mp3 folders are scanned on startup of openauto.
-  An extended use for hotplugging USB sticks will be included in next build(s).
+- Currently MP3 folders are scanned on startup of OpenAuto
+  An extended use for hotplugging USB sticks will be included in next build(s)
 
 Note:
 If you like our work support us on patreon!
