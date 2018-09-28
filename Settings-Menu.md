@@ -13,9 +13,19 @@ Which side of the road do you drive on in your region?
 
 Toggle display of the clock on the Crankshaft home screen (requires reboot).
 
-&#9744; Use classic gui on startup
+&#9744; Start with classic gui
 
-&#9744; Use big clock in classic gui (only if show clock enable
+&#9744; Use big clock in classic gui (only if Show Clock enabled)
+
+&#9744; Hide menu toggle button
+
+&#9744; Hide transparency controls on the tile menu
+
+### MP3 Player defaults
+
+- Master music path: `/media/CSSTORAGE/Music`
+
+- Subfolder (Album): `/`
 
 ### Transparency Tile GUI on Startup
 
