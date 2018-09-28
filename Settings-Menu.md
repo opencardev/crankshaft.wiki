@@ -259,6 +259,12 @@ Disabled
 
 ## CS HW
 
+### System time
+
+Hour 
+
+Minute
+
 ### Hardware Setup
 
 Set up additional hardware attached on top (HAT) devices you may have installed, including selected digital to analogue convertors (DAC) and realtime clocks (RTC).
