@@ -187,6 +187,29 @@ MP3 Features:
 - Currently MP3 folders are scanned on startup of OpenAuto
   An extended use for hotplugging USB sticks will be included in next build(s)
 
+### Pre11 | 2018-09-28-crankshaft-ng-D3279BA.zip
+
+- add back a pulseaudio module which caused trouble on some
+  soundcards #220
+- Fix pulseaudio multiple cards warning during boot
+- Add id3 scanning for media files
+- Resize media player controls
+- Rework usb handling / usb sticks can now be mounted via
+  a dialog inside player / media is linked to a central folder
+  which is accessed by th media player - this allows using media
+  from different sources like CSSTORAGE and a usb stick same
+  time caused by this way the settings dialog to select source
+  was removed. Only default startup album folder can be still
+  selected and must be located on CSSTORAGE to be available on
+  system startup. USB sticks must be mounted manually.
+  You're media content must be located in the folder "Music"
+  which must be located on source of usb stick / CSSTORAGE.
+- Current supported media types: mp3/mp4/mp4a/aac/ogg/flac/wma
+- Current supported filesystems for mountable usb sticks:
+  fat/vfat/exfat/ntfs/hfs plus/ext2/ext3/ext4
+- CPU governor changed back to performance for better latency
+- Allow higher ignition delay time
+
 Note:
 If you like our work support us on patreon!
 https://www.patreon.com/crankshaft
