@@ -96,9 +96,11 @@ _Note:_ If Pulseaudio did not detect any audio hardware, you get the note in the
 
 ### Playback Volume
 
-`100`
+`0`
 
 Set the audio volume
+
+`0`
 
 _NOTE:_ To prevent an ineffecive initial volume level, if the current volume is lower than `STARTUP_VOL_MIN` (in `crankshaft_env.sh`) during startup, volume is reset to 50% as a failsafe.
 
