@@ -199,7 +199,7 @@ _Note:_ Requires configured real time clock (RTC) hardware.
 
 The hour to start Day mode
 
-- Start Night `19`
+- Start Night `18`
     The hour night starts for you
 
 ### Timer
