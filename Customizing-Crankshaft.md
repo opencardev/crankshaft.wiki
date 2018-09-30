@@ -38,8 +38,28 @@ Disregard the `163`, it's irrelevant for us. Now, remove the `KEY_` prefix. `NEX
 
 `NEXTSONG 23`
 
-`GPIO23` should now map to the `NEXTSONG` button. All you have to do now is to boot Crankshaft, tap the Settings button towards to the top right; tap the Input tab; within the Buttons section, check `Next track`; tap Save.
+`GPIO23` should now map to the `NEXTSONG` button. 
 
-Currently, OpenAuto has built-in support for these keys:
+All you have to do now is boot Crankshaft; towards to the top right of screen, tap the Settings button; tap the Input tab; within the Buttons section, check `Next track`; tap Save.
 
-https://github.com/htruong/openauto/blob/4fa68d1d7c977cccc2c4586b39f893cf9994113a/src/autoapp/UI/SettingsWindow.cpp#L237
+Currently, Crankshaft exposes the following bindings supported by OpenAuto:
+
+    Enter -> [Enter]
+    Left -> [Left]
+    Right -> [Right]
+    Up -> [Up]
+    Down -> [Down]
+    Back -> [Esc]
+    Home -> [H]
+    Phone -> [P]
+    Call end -> [O]
+    Play -> [X]
+    Pause -> [C]
+    Previous track -> [V]/[Media Previous]
+    Next track -> [N]/[Media Next]
+    Toggle play -> [B]/[Media Play]
+    Voice command -> [M]
+    Wheel left -> [1]
+    Wheel right -> [2]
+
+Source: https://github.com/htruong/openauto/blob/4fa68d1d7c977cccc2c4586b39f893cf9994113a/src/autoapp/UI/SettingsWindow.cpp#L237
