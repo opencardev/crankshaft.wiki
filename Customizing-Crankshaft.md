@@ -22,7 +22,7 @@ Here is one example:
 Example: Map GPIO23 to Next Song
 ---
 
-You can try looking at the GPIO2kbd config file on boot/crankshaft (just open the SD card with Windows). Rememer to use Sublime text or Notepad++ to open the file. Say you want GPIO23 for NEXT track.
+You can try looking at the `/boot/crankshaft/gpio2kbd` config file (just open the SD card with Windows). Say you want `GPIO23` for NEXT track.
 
 You have to look up what are mappable by looking at this list:
 
@@ -34,7 +34,7 @@ https://github.com/torvalds/linux/blob/master/include/uapi/linux/input-event-cod
 
 `#define KEY_NEXTSONG 163`
 
-Disregard the 163, it's irrelevant for us. Now, remove the KEY_ in front. NEXTSONG is what we're interested in. Add a line that says:
+Disregard the `163`, it's irrelevant for us. Now, remove the `KEY_` prefix. `NEXTSONG` is what we're interested in. Add a line that says:
 
 `NEXTSONG 23`
 
