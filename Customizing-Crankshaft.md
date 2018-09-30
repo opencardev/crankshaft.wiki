@@ -38,8 +38,8 @@ Disregard the `163`, it's irrelevant for us. Now, remove the `KEY_` prefix. `NEX
 
 `NEXTSONG 23`
 
-`GPIO23` should now map to the `NEXTSONG` button. All you have to do now is to boot up Crankshaft, go to OpenAuto settings, go to input and enable the shortcut key for `NEXTSONG`. Save, then you'll be golden.
+`GPIO23` should now map to the `NEXTSONG` button. All you have to do now is to boot Crankshaft, tap the Settings button towards to the top right; tap the Input tab; within the Buttons section, check `Next track`; tap Save.
 
-Currently, OpenAuto has built-in support for those keys:
+Currently, OpenAuto has built-in support for these keys:
 
 https://github.com/htruong/openauto/blob/4fa68d1d7c977cccc2c4586b39f893cf9994113a/src/autoapp/UI/SettingsWindow.cpp#L237
