@@ -189,25 +189,33 @@ MP3 Features:
 
 ### Pre11 | 2018-09-28-crankshaft-ng-D3279BA.zip
 
-- add back a pulseaudio module which caused trouble on some
-  soundcards #220
-- Fix pulseaudio multiple cards warning during boot
-- Add id3 scanning for media files
+- add back a Pulseaudio module which caused trouble on some soundcards [#220](https://github.com/opencardev/crankshaft/issues/220)
+- Fixed Pulseaudio multiple cards warning during boot
+- Added scanning of media files for ID3 metadata
 - Resize media player controls
-- Rework usb handling / usb sticks can now be mounted via
-  a dialog inside player / media is linked to a central folder
-  which is accessed by th media player - this allows using media
-  from different sources like CSSTORAGE and a usb stick same
-  time caused by this way the settings dialog to select source
-  was removed. Only default startup album folder can be still
-  selected and must be located on CSSTORAGE to be available on
-  system startup. USB sticks must be mounted manually.
-  You're media content must be located in the folder "Music"
-  which must be located on source of usb stick / CSSTORAGE.
-- Current supported media types: mp3/mp4/mp4a/aac/ogg/flac/wma
-- Current supported filesystems for mountable usb sticks:
-  fat/vfat/exfat/ntfs/hfs plus/ext2/ext3/ext4
-- CPU governor changed back to performance for better latency
+- Rework USB handling:
+  - USB sticks can now be mounted via a dialog inside the media player 
+  - media is linked to a central folder which is accessed by the media player - this allows using media from different sources like CSSTORAGE and a usb stick same time caused by this way the settings dialog to select source was removed. Only default startup album folder can be still selected and must be located on CSSTORAGE to be available on system startup
+  - USB sticks must be mounted manually
+  - You're media content must be located in a folder named `Music` which must be located in the root of the USB stick (`CSSTORAGE`) filesystem
+- Current supported media types: 
+  - `MP3`
+  - `MP4`
+  - `MP4A`
+  - `AAC`
+  - `OGG`
+  - `FLAC`
+  - `WMA`
+- Current supported filesystems for mountable USB sticks:
+  - `FAT`
+  - `VFAT`
+  - `exFAT`
+  - `NTFS`
+  - `HFS plus`
+  - `EXT2`
+  - `EXT3`
+  - `EXT4`
+- CPU governor setting changed back to _performance_, for better latency
 - Allow higher ignition delay time
 
 Note:
