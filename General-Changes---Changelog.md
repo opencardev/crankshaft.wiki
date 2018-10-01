@@ -195,7 +195,7 @@ MP3 Features:
 - Resize media player controls
 - Rework USB handling:
   - USB sticks can now be mounted via a dialog inside the media player 
-  - media is linked to a central folder which is accessed by the media player - this allows using media from different sources like CSSTORAGE and a usb stick same time caused by this way the settings dialog to select source was removed. Only default startup album folder can be still selected and must be located on CSSTORAGE to be available on system startup
+  - media is linked to a central folder which is accessed by the media player - this allows using media from different sources like `CSSTORAGE` and a usb stick same time caused by this way the settings dialog to select source was removed. Only default startup album folder can be still selected and must be located on `CSSTORAGE` to be available on system startup
   - USB sticks must be mounted manually
   - You're media content must be located in a folder named `Music` which must be located in the root of the USB stick (`CSSTORAGE`) filesystem
 - Current supported media types: 
