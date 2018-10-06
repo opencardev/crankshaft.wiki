@@ -17,16 +17,16 @@ You can create the config files yourself or through the Crankshaft Management To
 Each button file must include three values:
 
 1. Label (the text to appear on your button)
-1. Command (the command should to be executer when your button is pressed e.g. `/boot/crankshaft/custom/mycommand`)
-1. Color code (the color for your button, as an RGB value - by default gray is assigned if not defined)
+1. Command (the command to execute when your button is pressed e.g. `/boot/crankshaft/custom/mycommand`)
+1. Color code (the color for your button, as an RGB value,  default is gray)
 
 The `#` character is used as a delimeter to separate values.
 
-Example content of a custom button file, including a button colour:
+Example of a custom button file, including a colour:
 
     Label#/path/to/my/command#255,255,255#
 
-Example content of a custom button file, _without_ defining a button colour:
+Example of a custom button file, _without_ a colour:
 
     Label#/path/to/my/command##
 
