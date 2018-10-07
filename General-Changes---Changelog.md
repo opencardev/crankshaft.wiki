@@ -218,6 +218,20 @@ MP3 Features:
 - CPU governor setting changed back to _performance_, for better latency
 - Allow higher ignition delay time
 
+### Pre12 | 2018-10-05-crankshaft-ng-839AAA9.zip
+
+- Keep screen on while aa wifi is connected (please report back fails)
+- Clear gui to prevent from unwanted touch input while screen
+  is going off until tap2wake #239
+- Include a black screen option for custom commands:
+  if the file /tmp/blackscreen is present gui switches to clear black
+  background without any controls - removing the file brings all back
+  to normal state
+  Caused by the now existing way for clear black screen the
+  kodimonitor is removed. All kodi related stuff is now gone
+  excluding home dir redirect to CSSTORAGE which will stay available
+- Audiotest via csmt and gui - Record 5 secs via mic and playback
+
 Note:
 If you like our work support us on patreon!
 https://www.patreon.com/crankshaft
