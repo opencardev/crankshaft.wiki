@@ -6,16 +6,16 @@ To provide permament storage, Crankshaft is configured to recognise and auto mou
 
 ## Preparation
 
-1. Format your USB stick with using the `FAT32`, `EXT3` or `EXT4` file systems
+1. Format your USB stick using the `FAT32`, `EXT3` or `EXT4` file systems
 1. Ensure the formatted partition is labeled `CSSTORAGE`
 
 ## Using
 
 1. Ensure your freshly-formatted USB stick is inserted into your Crankshaft head unit
 1. Reboot your Crankshaft head unit
-1. The stick will be automatically mounted to `/media/CSSTORAGE`, in read-write mode
+1. Your USB stick will be automatically mounted to `/media/CSSTORAGE`, in read-write mode
 
-Note: a check for possible filesystem issues will be also be run with any damage automatically repaired (if possible)
+Note: a check for possible filesystem issues will also be run with any damage automatically repaired where possible.
 
 ## Purpose
 
