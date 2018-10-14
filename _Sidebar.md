@@ -1,3 +1,15 @@
+## Crankshaft NG
+* [Home](https://github.com/opencardev/crankshaft/wiki)
+* [General Changes / Changelog](https://github.com/opencardev/crankshaft/wiki/General-Changes---Changelog)
+* [Installing / Updating](https://github.com/opencardev/crankshaft/wiki/Installing-and-Updating)
+* [Crankshaft Management Tool](https://github.com/opencardev/crankshaft/wiki/Crankshaft-Management-Tool)
+* [Dev Mode & Debug Mode](https://github.com/opencardev/crankshaft/wiki/Dev-Mode-and-Debug-Mode)
+* [External Storage](https://github.com/opencardev/crankshaft/wiki/External-Storage)
+* [Settings Menu](https://github.com/opencardev/crankshaft/wiki/Settings-Menu)
+* [Audio Setup](https://github.com/opencardev/crankshaft/wiki/Audio-Setup)
+* [Bluetooth](https://github.com/opencardev/crankshaft/wiki/Bluetooth)
+* [Custom Buttons](https://github.com/opencardev/crankshaft/wiki/Custom-Buttons)
+* [Wireless Mode](https://github.com/opencardev/crankshaft/wiki/Android-Auto-Wifi)
 ## Crankshaft Classic
 * [Home](https://github.com/opencardev/crankshaft/wiki)
   * [Philosophy](https://github.com/opencardev/crankshaft/wiki/Project-philosophy)
@@ -19,16 +31,3 @@
   * [Porting](https://github.com/opencardev/crankshaft/wiki/Porting-guide-for-new-hardware)
   * [Building](https://github.com/opencardev/crankshaft/wiki/Building-the-binary-blobs)
 * [Et Cetera](https://github.com/opencardev/crankshaft/wiki/Hidden-tips,-tricks,-settings,-etc.)
-## Crankshaft NG
-* [Home](https://github.com/opencardev/crankshaft/wiki)
-* [General Changes / Changelog](https://github.com/opencardev/crankshaft/wiki/General-Changes---Changelog)
-* [Installing / Updating](https://github.com/opencardev/crankshaft/wiki/Installing-and-Updating)
-* [Crankshaft Management Tool](https://github.com/opencardev/crankshaft/wiki/Crankshaft-Management-Tool)
-* [Dev Mode & Debug Mode](https://github.com/opencardev/crankshaft/wiki/Dev-Mode-and-Debug-Mode)
-* [External Storage](https://github.com/opencardev/crankshaft/wiki/External-Storage)
-* [Settings Menu](https://github.com/opencardev/crankshaft/wiki/Settings-Menu)
-* [Audio Setup](https://github.com/opencardev/crankshaft/wiki/Audio-Setup)
-* [Bluetooth](https://github.com/opencardev/crankshaft/wiki/Bluetooth)
-* [Custom Buttons](https://github.com/opencardev/crankshaft/wiki/Custom-Buttons)
-* [Wireless Mode](https://github.com/opencardev/crankshaft/wiki/Android-Auto-Wifi)
-
