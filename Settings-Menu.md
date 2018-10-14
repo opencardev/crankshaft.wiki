@@ -50,7 +50,7 @@ _Note:_ Some users have reported issues using 60 FPS.
 
 Change this according to the resolution of your display. 
 
-^ 720p and 1080p modes require activation within Android Auto's _Developer mode_ (hidden by default) on your phone.
+^ 720p and 1080p modes require activation within [Android Auto's _developer mode_](https://github.com/opencardev/crankshaft/wiki/Enabling-Android-Auto-developer-mode) (hidden by default) on your phone.
 
 ### Display
 
