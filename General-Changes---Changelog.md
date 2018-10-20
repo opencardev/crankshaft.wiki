@@ -232,6 +232,24 @@ MP3 Features:
   excluding home dir redirect to CSSTORAGE which will stay available
 - Audiotest via csmt and gui - Record 5 secs via mic and playback
 
+
+### Pre13 | 2018-10-20-crankshaft-ng-A7DD682.zip
+
+- Ignore macos created files on usb updates #247
+- Add optional skip usb detect to enhance a bit boot speed
+- GUI cosmetics / remove version id on main screen
+- Some internal reworks inside openauto
+- Netwworking now general available in all modes
+- Some service reorganisation and consilidation
+- New boot animation
+- Optional sd cardreader overclock via settings menu
+  (Use at your own risk - low quality and older cards will fail!
+  Only use if sdcard is class 10 or uhs - uhs should always work fine)
+- Switched to qt 5.11.2
+- tweak fstab with ignore atime and diratime
+- Added preload package
+- Keep screen awake while offline media is playing
+
 Note:
 If you like our work support us on patreon!
 https://www.patreon.com/crankshaft
