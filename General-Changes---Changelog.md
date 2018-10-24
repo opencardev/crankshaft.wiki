@@ -250,6 +250,11 @@ MP3 Features:
 - Added preload package
 - Keep screen awake while offline media is playing
 
+### Pre13-1 | 2018-10-24-crankshaft-ng-02865AB.zip
+
+- Bugfix release
+- Failed start of openauto fixed.
+
 Note:
 If you like our work support us on patreon!
 https://www.patreon.com/crankshaft
