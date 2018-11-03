@@ -242,7 +242,7 @@ MP3 Features:
 - Networking is now available in all modes (Dev, Debug, normal)
 - Some service reorganisation and consolidation
 - New boot animation
-- Added ah option to overclock the SD card reader to the Settings app (use at your own risk as low-quality and older cards will fail! Only overclock if your SD card is rated Class 10 or UHS)
+- Added an SD card reader overclock option in the Settings app (use at your own risk as low-quality and older cards will fail! Only overclock if your SD card is rated Class 10 or UHS)
 - Switched to Qt version 5.11.2
 - Tweaked `fstab` to ignore `atime` and `diratime`
 - Added preload package
