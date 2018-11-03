@@ -235,20 +235,19 @@ MP3 Features:
 
 ### Pre13 | 2018-10-20-crankshaft-ng-A7DD682.zip
 
-- Ignore macos created files on usb updates #247
-- Add optional skip usb detect to enhance a bit boot speed
+- Ignore MacOS-specific files during USB updates #247
+- Added option to skip USB device detection during boot to provide a small boot time speed improvement
 - GUI cosmetics / remove version id on main screen
 - Some internal reworks inside openauto
-- Netwworking now general available in all modes
+- Networking is now available in all modes (Dev, Debug, normal)
 - Some service reorganisation and consilidation
 - New boot animation
-- Optional sd cardreader overclock via settings menu
-  (Use at your own risk - low quality and older cards will fail!
-  Only use if sdcard is class 10 or uhs - uhs should always work fine)
-- Switched to qt 5.11.2
-- tweak fstab with ignore atime and diratime
+- Added ah option to overclock the SD card reader to the Settings app (use at your own risk as low-quality and older cards will fail!
+Only overclock if your SD card is rated Class 10 or UHS)
+- Switched to Qt version 5.11.2
+- Tweaked `fstab` to ignore `atime` and `diratime`
 - Added preload package
-- Keep screen awake while offline media is playing
+- Screen now remains awake while offline media is playing
 
 ### Pre13-1 | 2018-10-24-crankshaft-ng-02865AB.zip
 
