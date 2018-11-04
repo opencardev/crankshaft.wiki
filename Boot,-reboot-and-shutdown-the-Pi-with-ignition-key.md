@@ -1,19 +1,18 @@
-You can simply make a ON/OFF button for the Pi using GPIO3 and GPIO27 pins.
+You can make a ON/OFF button for your Crankshaft head unit using `GPIO3` and `GPIO27` pins.
 
-Note:
-You need a 5 pin relay and the shutdown/reboot script.
+Note: You need a 5 pin relay and the shutdown/reboot script.
 
-Instructions:
+## Instructions
 
-Boot:
-GPIO3 wakes up the Pi from halt state by default (short pin 5 to ground)
+### Boot
 
-Reboot/shutdown:
-download the "reboot/shutdown script from github:https://github.com/scruss/shutdown_button
+`GPIO3` wakes up the Pi from halt state by default (short pin 5 to ground)
 
+### Reboot/shutdown
 
-Use in car:
-If you buy a simple 12 volt relay you can trigger boot/shutdown with your car's ignition.
+This [reboot/shutdown script](github.com/scruss/shutdown_button) could be helpful.
+
+If you buy a simple 12 volt relay you can trigger boot / shutdown with your car's ignition.
 
 Same like any car stereo works.
 
@@ -22,14 +21,14 @@ The switch contact 87 of the relay (normally OPEN) you connect to pin 5 (GPIO3).
 The switch contact 87a of the relay (normally CLOSE) you connect to pin 13 (GPIO27).
 The common contact 30 of the relay you connect to pin 6 (GROUND)
 
+### Function
 
-Function:
 When you turn on the ignition the relay gets 12 volts and closes the relay Switch(87/30).
 This sets GPIO3 to LOW and your Pi will boot.
 
 When you turn the ignition OFF  the relay closes the Switch contacts(87a/30) and GPIO27 is set LOW. The Pi shuts down when ignition is off for at least 5 seconds (TIME is setable in the script)
 
-Relay with wiring harness: 
+## Relay with wiring harness
 
 ![](https://www.amazon.com/gp/product/B01N66W2XF/)
 
@@ -37,7 +36,7 @@ https://www.amazon.com/gp/product/B01N66W2XF/
 
 Above is a link to Amazon but any other 12 volt/5 pin relay will work!
 
-Relay connectors:
+## Relay connectors
 
 ```
 pin 86=   SWITCHED power(ignition)
