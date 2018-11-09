@@ -3,5 +3,5 @@ Steering Wheel Controls are the buttons and / or dials located on, or close to, 
 Broadly speaking there's at least two common approaches to SWC interaction with your head unit:
 
 - Resistance
-- Controller Area Network (CAN)
+- [Controller Area Network](https://en.m.wikipedia.org/wiki/CAN_bus) (CAN)
 
