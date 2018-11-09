@@ -8,3 +8,7 @@ Broadly speaking there's at least two common approaches to SWC interaction with 
 ## Resistance
 
 In the early years of SWC, it was common to use a single wire running from the steering wheel to the head unit. Each button would trigger a different level of resistance in the voltage sent down the wire to the head unit, allowing the head unit to act accordingly.
+
+## CAN
+
+Current and recent generation vehicles use the Controller Area Network protocol to manage interaction between components.
