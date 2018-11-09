@@ -5,3 +5,6 @@ Broadly speaking there's at least two common approaches to SWC interaction with 
 - Resistance
 - [Controller Area Network](https://en.m.wikipedia.org/wiki/CAN_bus) (CAN)
 
+## Resistance
+
+In the early years of SWC, it was common to use a single wire running from the steering wheel to the head unit. Each button would trigger a different level of resistance in the voltage sent down the wire to the head unit, allowing the head unit to act accordingly.
