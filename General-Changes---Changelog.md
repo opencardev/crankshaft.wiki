@@ -253,6 +253,34 @@ MP3 Features:
 - Bugfix release
 - Failed start of openauto fixed.
 
+### Pre14 | 2018-11-24-crankshaft-ng-363CAE5.zip
+
+- Full rework of usb handling
+  - Devices are now fully handled by udev which
+    allows hotplug
+  - USB mount dialog removed from openauto
+  - Media files are now auto scanned and added
+  - Flash files can now be located on any usb partition/fs
+    excluding CSSTORAGE
+  - Improved boot speed
+  - USB detect skip fully removed
+- Reworked network settings gui
+- Code improvements
+- Cleartext password for wifi will be removed from
+  crankshaft_env.sh after hashed wpa_supplicant.conf
+  is created on /boot/crankshaft
+- Equilizer background for media player
+- Bugfix: no start of android auto after settings change
+- Auto brightness control via tsl2561 sensor (i2c-device)
+  Values can be adjusted in crankshaft_env.sh
+- Fading brightness change for rpi display
+  (not for custom brightness command)
+- Include /etc/modules to backup / restore
+- Auto playback on startup of last played media file
+  if available and enabled / startup folder removed
+- Instant use of changed gui settings like clock visible etc.
+- More dynamic main gui (tiles) / reduced custom buttons to 6
+
 Note:
 If you like our work support us on patreon!
 https://www.patreon.com/crankshaft
