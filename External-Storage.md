@@ -2,11 +2,11 @@
 
 By default Crankshaft runs in read-only mode to prevent damage to the file system from sudden power interruptions. However this precaution prevents using any extra storage available on the SD card running your Crankshaft head unit. 
 
-To provide permament storage, Crankshaft is configured to recognise and auto mount any USB stick where the first partition is labelled `CSSTORAGE`. 
+To provide permament storage, Crankshaft is configured to recognise and auto mount any USB stick where a  partition labelled `CSSTORAGE` is detected.
 
 ## Preparation
 
-1. Format your USB stick using the `FAT32`, `EXT3` or `EXT4` file systems
+1. Format your USB stick using the FAT32, EXT(2|3|4), NTFS, or EXFAT file systems
 1. Ensure the formatted partition is labeled `CSSTORAGE`
 
 ## Using
@@ -15,10 +15,8 @@ To provide permament storage, Crankshaft is configured to recognise and auto mou
 1. Reboot your Crankshaft head unit
 1. Your USB stick will be automatically mounted to `/media/CSSTORAGE`, in read-write mode
 
-Note: a check for possible filesystem issues will also be run with any damage automatically repaired where possible.
-
 ## Purpose
 
 In addition to any storage needs you may have, `/media/CSSTORAGE` is also currently used for storing dashcam recordings.
 
-Since the Pre10 release, `/media/CSSTORAGE` is one location Crankshaft will scan for music to use with the new mp3 player.
+Since the Pre10 release, `/media/CSSTORAGE` is one location Crankshaft will scan for music to use with the new mp3 player on subfolder /Music.
