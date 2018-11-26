@@ -18,7 +18,7 @@ Two methods are available:
 
 ## Upgrade via USB stick
 
-1. Place the downloaded zip on a USB stick (must be `FAT32`, `EXT(2|3|4)`, `NTFS`, or `HFS+` formatted and mininum 2GB)
+1. Place the downloaded zip on a USB stick (must be `FAT32`, `EXT(2|3|4)`, `NTFS`, or `EXFAT` formatted and mininum 2GB)
 1. Power off your system
 1. Plug in your stick
 1. Power on
