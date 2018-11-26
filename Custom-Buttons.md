@@ -36,6 +36,6 @@ Example of a custom button file, _without_ a colour:
 
 - Button pairs 1 & 2, 3 & 4 and 5 & 6 each share cells
 - If only one button is defined within a cell, that button will expand to fill the whole cell
-- Button 7 is shared with RPi cam (if enabled)
-- Button 8 is shared with debug (if enabled)
 - Empty cells are filled with a dummy button to complete the layout
+
+Note: Button 7/8 ar removed with pre14!
