@@ -38,4 +38,4 @@ Example of a custom button file, _without_ a colour:
 - If only one button is defined within a cell, that button will expand to fill the whole cell
 - Empty cells are filled with a dummy button to complete the layout
 
-Note: Button 7/8 ar removed with pre14!
+**_Note:_ Button 7/8 ar removed with pre14!**
