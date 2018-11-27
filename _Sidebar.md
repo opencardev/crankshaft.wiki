@@ -1,5 +1,6 @@
 ## Crankshaft NG
 * [Home](https://github.com/opencardev/crankshaft/wiki)
+* [Supported RPI's](https://github.com/opencardev/crankshaft/wiki/Supported-RPi's)
 * [General Changes / Changelog](https://github.com/opencardev/crankshaft/wiki/General-Changes---Changelog)
 * [Installing / Updating](https://github.com/opencardev/crankshaft/wiki/Installing-and-Updating)
 * [Crankshaft Management Tool](https://github.com/opencardev/crankshaft/wiki/Crankshaft-Management-Tool)
