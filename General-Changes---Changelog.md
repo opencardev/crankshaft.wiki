@@ -267,15 +267,15 @@ MP3 Features:
 - Reworked network settings gui
 - Code improvements
 - Cleartext password for wifi will be removed from
-  crankshaft_env.sh after hashed wpa_supplicant.conf
-  is created on /boot/crankshaft
+  `/boot/crankshaft/crankshaft_env.sh` after hashed `/boot/crankshaft/wpa_supplicant.conf` is created
+  is created in 
 - Equilizer background for media player
 - Bugfix: no start of android auto after settings change
-- Auto brightness control via tsl2561 sensor (i2c-device)
-  Values can be adjusted in crankshaft_env.sh
+- Auto brightness control via [TSL2561](https://ams.com/tsl2561) sensor (i2c-device)
+  Values can be adjusted in `/boot/crankshaft/crankshaft_env.sh`
 - Fading brightness change for rpi display
   (not for custom brightness command)
-- Include /etc/modules to backup / restore
+- Include `/etc/modules` to backup / restore
 - Auto playback on startup of last played media file
   if available and enabled / startup folder removed
 - Instant use of changed gui settings like clock visible etc.
