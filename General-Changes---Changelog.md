@@ -260,26 +260,23 @@ MP3 Features:
     allows hotplug
   - USB mount dialog removed from openauto
   - Media files are now auto scanned and added
-  - Flash files can now be located on any usb partition/fs
-    excluding CSSTORAGE
+  - Flash files can now be located on any USB partition or filesystem, excluding `CSSTORAGE`
   - Improved boot speed
   - USB detect skip fully removed
-- Reworked network settings gui
+- Reworked network settings GUI
 - Code improvements
-- Cleartext password for wifi will be removed from
+- Cleartext password for WiFi will be removed from
   `/boot/crankshaft/crankshaft_env.sh` after hashed `/boot/crankshaft/wpa_supplicant.conf` is created
   is created in 
 - Equilizer background for media player
-- Bugfix: no start of android auto after settings change
-- Auto brightness control via [TSL2561](https://ams.com/tsl2561) sensor (i2c-device)
-  Values can be adjusted in `/boot/crankshaft/crankshaft_env.sh`
-- Fading brightness change for rpi display
+- Bugfix: no start of Android Auto after settings change
+- Auto brightness control via [TSL2561 Ambient Light Sensor](https://ams.com/tsl2561) sensor (i2c-device); values can be adjusted in `/boot/crankshaft/crankshaft_env.sh`
+- Fading brightness change for RPi display
   (not for custom brightness command)
-- Include `/etc/modules` to backup / restore
-- Auto playback on startup of last played media file
-  if available and enabled / startup folder removed
-- Instant use of changed gui settings like clock visible etc.
-- More dynamic main gui (tiles) / reduced custom buttons to 6
+- Include `/etc/modules/` to backup / restore
+- Auto playback on startup of last played media file, if available, enabled and the last startup folder has been removed
+- Instant use of changed GUI settings like clock visible etc.
+- More dynamic main GUI (tiles) / reduced custom buttons to 6
 
 Note:
 If you like our work support us on patreon!
