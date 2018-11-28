@@ -15,3 +15,5 @@ Required: TSL2561 i2c sensor (cheap and everywhere available)
 - Adjust your values for lux (switch level) and display brightness which is set by switch level in
   crankshaft_env.sh if needed. A more comfortable way to adjust the values will be integrated
   in later builds - currently it is a bringup.
+
+_Note:_ If you are using a lightsensor manual swiching between day/night is disabled.
