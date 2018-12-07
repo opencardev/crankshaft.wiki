@@ -281,3 +281,34 @@ MP3 Features:
 Note:
 If you like our work support us on patreon!
 https://www.patreon.com/crankshaft
+
+### Pre15 | 2018-12-07-crankshaft-ng-E9028A9
+
+- Alias 'csmt' for command 'crankshaft'
+- Shorter fs commands for crankshaft like
+  'crankshaft filesystem system unlock' -> 'csmt system unlock'
+- Updated udev rules (more device manufacturers)
+- Reset also shutdown timer with tap2wake
+  (changes in settings now working without restart)
+- Rebrand from OpenAuto to Crankshaft-NG for android auto
+  (CSNG is detected as new car one time after updating)
+- Hotspot has now fixed password
+  (changeable only in `/etc/hostapd/hostapd.conf`)
+  This should prevent from most bugs
+- Safety warning added on startup
+- Removed obsolete alpha control code from mainwindow
+- Add brightness slider for day/night value setup to settings
+- More decent system notify messages on top left
+- Reorganize gui
+
+Build Highlights:
+
+- Day/night via GPIO
+- Go back from android auto (exit to Crankshaft-NG)
+  and reconnect without detach device (USB and WiFi)
+- Day/night switching while Android Auto is running
+  (big thx to manvirrr)
+- Full config for tsl2561 via settings
+
+Note: Android auto wifi is still buggy and
+      sometimes won't work as expected.
