@@ -16,4 +16,6 @@ Required: TSL2561 i2c sensor (cheap and everywhere available)
   crankshaft_env.sh if needed. A more comfortable way to adjust the values will be integrated
   in later builds - currently it is a bringup.
 
+**Update:** Starting with Pre15 you will get a config page in settings after lightsensor is enabled in CS-HW. Do a reboot after setup. Now changed settings are used instant for the tsl2561.
+
 _Note:_ If you are using a lightsensor manual swiching between day/night is disabled.
