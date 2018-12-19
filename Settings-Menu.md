@@ -43,10 +43,10 @@ Which side of the road do you drive on in your region?
 
 ### Frame rate
 
-- 30 FPS
-- `60 FPS`
+- `30 FPS`
+- 60 FPS
 
-Sets the refresh rate of the screen in Frames Per Second 
+> Sets the refresh rate of the screen in Frames Per Second 
 
 _Note:_ Some users have reported issues using 60 FPS.
 
@@ -56,7 +56,7 @@ _Note:_ Some users have reported issues using 60 FPS.
 - 720p ^
 - 1080p ^
 
-Change this according to the resolution of your display. 
+> Change this according to the resolution of your display. 
 
 ^ 720p and 1080p modes require activation within [Android Auto's _developer mode_](https://github.com/opencardev/crankshaft/wiki/Enabling-Android-Auto-developer-mode) (hidden by default) on your phone.
 
@@ -64,19 +64,19 @@ Change this according to the resolution of your display.
 
 Layer index: `1` 
 
-Overrides how the video feed from Android Auto is drawn. Typically 1 or 2 on EGL and 0 on X. This is set automatically by Crankshaft.
+> Overrides how the video feed from Android Auto is drawn. Typically 1 or 2 on EGL and 0 on X. This is set automatically by Crankshaft.
 
 Margin width: `0`
 
 Margin height: `0`
 
-Sets the video output overscan. HDMI screens should be left at `0`, VGA screens can use this to eliminate clipping or black bars.
+> Sets the video output overscan. HDMI screens should be left at `0`, VGA screens can use this to eliminate clipping or black bars.
 
 ### Android Auto Screen DPI
-    
-This changes the size of the objects on the screen (Android Auto, not the main gui), soft buttons, cards, etc ... Larger values will increase the size.
 
-`140`
+`100`
+    
+> This changes the size of the objects on the screen (Android Auto, not the main gui), soft buttons, cards, etc ... Larger values will increase the size.
 
 ## Audio
 
