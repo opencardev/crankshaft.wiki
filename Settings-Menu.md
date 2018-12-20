@@ -64,7 +64,7 @@ _Note:_ Some users have reported issues using 60 FPS.
 
 Layer index: `1` 
 
-> Overrides how the video feed from Android Auto is drawn. Typically 1 or 2 on EGL and 0 on X. This is set automatically by Crankshaft.
+> Overrides how the Android Auto video feed is drawn. Typically `1` or `2` in EGL mode or `0` in X11 mode. This is set automatically by Crankshaft.
 
 Margin width: `0`
 
@@ -86,43 +86,43 @@ Margin height: `0`
 
 &#9745; Speech channel 
 
-Toggle audio channel output between Raspberry Pi and phone.
-
-Disable one or both of these if you want to use your car’s built in Bluetooth to handle music and/or voice prompts.
+> Toggle audio channel output between Raspberry Pi and phone.
+>
+> Disable one or both of these ti use your car’s built-in Bluetooth for music and/or voice prompts.
 
 ### Output backend
 
 RT audio / `Qt`
 
-This setting may help with audio stuttering with wireless Android Auto connections.
+> This setting may help with audio stuttering when using Android Auto over WiFI.
 
 ### Pulseaudio input / Output Device
 
-This will select the devices used by Pulseaudio. Make sure you save the settings upon initial setup and/or if you change your audio hardware. This is needed to get the volume bars working.
-
-_Note:_ If Pulseaudio did not detect any audio hardware, you get the note in the box. If audio hardware was detected, but not defined as Pulseaudio's default hardware in `/etc/pulse/client.conf`, `not selected` is shown.
+> This will select the devices used by PulseAudio. Make sure you save the settings upon initial setup and/or if you change your audio hardware. This is needed to get the volume bars working.
+>
+>_Note:_ If PulseAudio did not detect any audio hardware, you get the note in the box. If audio hardware was detected, but not defined as PulseAudio's default hardware in `/etc/pulse/client.conf`, `not selected` is shown.
 
 ### Playback Volume
 
 `0`
 
-Set the audio volume
+> Sets the audio volume
 
 `0`
 
-_NOTE:_ To prevent an ineffecive initial volume level, if the current volume is lower than `STARTUP_VOL_MIN` (in `crankshaft_env.sh`) during startup, volume is reset to 50% as a failsafe.
+> _NOTE:_ To prevent an ineffective initial volume level, if the current volume is lower than `STARTUP_VOL_MIN` (in `/boot/crankshaft/crankshaft_env.sh`) during startup, volume is reset to 50% as a failsafe.
 
 ### Capture Volume
  
-Set the volume for your audio input device (mic).
+> Set the volume for your audio input device (mic).
 
-_Note:_ To prevent an ineffecive initial volume level, if the current volume is lower than `STARTUP_VOL_MIN` (in `crankshaft_env.sh`) during startup, volume is reset to 50% as a failsafe.
+> _Note:_ To prevent an ineffective initial volume level, if the current volume is lower than `STARTUP_VOL_MIN` (in `/boot/crankshaft/crankshaft_env.sh`) during startup, volume is reset to 50% as a failsafe.
 
 ## Input
 
 - &#9745; Enable touchscreen
 
-Toggle touch screen input to the Raspberry Pi.
+> Toggle touch screen input for the Raspberry Pi.
 
 ### Buttons
 
@@ -143,7 +143,7 @@ Toggle touch screen input to the Raspberry Pi.
 - &#9744; Back
 - &#9744; Enter
 
-Allows mapping of keyboard keys to Android Auto actions.
+> Allows mapping of keyboard keys to Android Auto actions.
 
 ## BT / WiFi
 
@@ -151,15 +151,15 @@ Allows mapping of keyboard keys to Android Auto actions.
 
 - &#9745; Set pairable for 120 seconds after startup 
 
-If checked and a Bluetooth adapter was selected under the CS HW tab, the system is pairable via Bluetooth for a time of 2 minutes after startup. Beyond the initial two minute period, pairing mode can be enabled through by tapping `BT-Pairing` on top right of the Crankshaft home screen.
+> If checked and a Bluetooth adapter was selected under the CS HW tab, Crankshaft broadcasts that it is open for Bluetooth pairing requests for 2 minutes after startup. Beyond the initial 2 minute period, pairing mode can be enabled by tapping the `BT-Pairing` button located at the top, right of the Crankshaft home screen.
 
 - Used Address
 
-Shows the MAC address of the Bluetooth adapter currently in use.
+> Shows the MAC address of the Bluetooth adapter currently in use.
 
 - `Remove all paired devices`
 
-Removes all Bluetooth pairs to clean up the system. Pushing save is not needed.
+> Removes all Bluetooth pairs to clean up the system. Pushing save is not needed.
 
 ### Wifi client settings
 
@@ -169,9 +169,9 @@ Removes all Bluetooth pairs to clean up the system. Pushing save is not needed.
 
 - &#9744; Enabled
 
-If checked a hotspot will be activated while in dev mode or debug mode. 
+> If checked a hotspot will be activated while in dev mode or debug mode. 
 
-_Note_: Enabling Hotspot mode disables WiFi client mode.
+_Note_: Enabling hotspot mode disables client mode and vice versa.
 
 ### Used SSID 
 
@@ -197,18 +197,19 @@ _NOTE:_ This information is not realtime.
 
 - `EGL` / X11
  
-Which graphics display mode should Openauto start in.
+> Sets the graphics display mode OpenAuto should use.
 
 ### Auto Day / Night
 
-_Note:_ Requires configured real time clock (RTC) hardware.
+_Note:_ Requires configured realtime clock (RTC) hardware.
 
 - Start Day `8`
 
-The hour to start Day mode
+> The hour when Day mode starts
 
 - Start Night `18`
-    The hour night starts for you
+
+> The hour when night mode starts
 
 ### Timer
 
@@ -216,23 +217,23 @@ The hour to start Day mode
 
 `60` Minutes
 
-Set the timeout the system will shutdown if no device is connected. Connecting a device will stop it. Disconnecting your device will restart it.
+> If a device does not connect to Crankshaft, the number of minutes before Crankshaft will automatically shut down. Connecting a device will prevent this timeout from activating. Disconnecting your device will restart it.
 
 - &#9744; Disable
 
-Permanently disable the timeout
+> Disable the shutdown timeout
 
 ### Screen Off Timeout
 
 `120` Seconds
 
-Set how long to wait before the screen goes black if no device is connected. Connecting a device will terminate this timeout. Disconnecting your device will restart the timeout period.
+> Minutes of inactivity before the screen goes black if no device is connected. Connecting a device will prevent this timeout from activating. Disconnecting your device will restart it.
 
-_Note:_ If your screen goes to sleep tap the screen to reactivate and restart the timer. Also other inputs like keyboard can wakeup the screen by hitting the "anykey" :-)
+_Note:_ If your screen goes to sleep tap the screen to reactivate and restart the timer. Also other inputs like keyboard can wake up the screen by hitting the "anykey" :-)
 
 - &#9744; Disable
 
-Permanently disable the timeout
+> Permanently disable the timeout
 
 ## CS Env
 
@@ -275,19 +276,19 @@ Minute
 
 ### Hardware Setup
 
-Set up additional hardware attached on top (HAT) devices you may have installed, including selected digital to analogue convertors (DAC) and realtime clocks (RTC).
+> Set up additional hardware attached on top (HAT) devices you may have installed, including selected digital to analogue converters (DAC) and realtime clocks (RTC).
 
 ### DAC
 
-This list contains the DAC devices Crankshaft can set up. If a supported DAC is detected, it will be pre-selected from this list.
+> This list contains the DAC devices Crankshaft can set up. If a supported DAC is detected, it will be pre-selected from this list.
 
-To set it up your DAC, check the box `Exec setup on save` and save.
+> To set it up your DAC, check the box `Exec setup on save` and save.
 
 _Note:_ If you select `custom` the default input and output devices are removed from Pulseaudio `/etc/pulseaudio/client.conf` and volume control sliders will not work because Crankshaft doesn't know which device should be controlled. The config for Crankshaft-supported DACs will be removed from `/boot/config.txt`.
 
 ### RTC
 
-This list contains the RTC devices Crankshaft can set up. If a supported RTC is detected, it will be pre-selected from the list. To set it up select your RTC, check the box `Exec setup on save` and save.
+> This list contains the RTC devices Crankshaft can set up. If a supported RTC is detected, it will be pre-selected from the list. To set it up select your RTC, check the box `Exec setup on save` and save.
 
 _Note:_ If you select `none` the RTC config will be removed.
 
@@ -295,12 +296,12 @@ _Note:_ If you select `none` the RTC config will be removed.
 
 Select your timezone.
 
-To set it up select your timezone, check the box `Exec setup on save` and save.
+> To set your timezone after selecting it, check the box `Exec setup on save` and save.
 
 ### RPi-Cam
 
-Toggle RPi-Cam module.
+> Toggle RPi-Cam module
 
 ### Bluetooth
 
-Here you can select the internal Raspberry Pi Bluetooth adaptor, an external Bluetooth adapter, or none.
+> Here you can select the internal Raspberry Pi Bluetooth adaptor, an external Bluetooth adapter, or none.
