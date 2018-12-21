@@ -304,7 +304,7 @@ _Note:_ If you select `none` the RTC config will be removed.
 
 ### Timezone
 
-Select your timezone.
+`Africa/Abidjan`
 
 > To set your timezone after selecting it, check the box `Exec setup on save` and save.
 
