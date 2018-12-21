@@ -199,6 +199,12 @@ _NOTE:_ This information is not realtime.
  
 > Sets the graphics display mode OpenAuto should use.
 
+### Boot Screen
+
+- `Animation`
+- Classic
+- Custom
+
 ### Auto Day / Night
 
 _Note:_ Requires configured realtime clock (RTC) hardware.
