@@ -149,33 +149,23 @@ RT audio / `Qt`
 
 ### Bluetooth settings
 
-- &#9745; Set pairable for 120 seconds after startup 
+- &#9744; Set pairable for 120 seconds after startup 
 
-> If checked and a Bluetooth adapter was selected under the CS HW tab, Crankshaft broadcasts that it is open for Bluetooth pairing requests for 2 minutes after startup. Beyond the initial 2 minute period, pairing mode can be enabled by tapping the `BT-Pairing` button located at the top, right of the Crankshaft home screen.
+> If checked and a Bluetooth adapter was selected under the CS HW tab, Crankshaft broadcasts that it is open for Bluetooth pairing requests for 2 minutes after startup. Beyond the initial 2 minute period, pairing mode can be enabled by tapping the `BT-Pairing` button located at the top, right of the Crankshaft home screen
 
-- Used Address
-
-> Shows the MAC address of the Bluetooth adapter currently in use.
-
-- `Remove all paired devices`
+[Remove all paired devices]
 
 > Removes all Bluetooth pairs to clean up the system. Pushing save is not needed.
 
-### Wifi client settings
+### Networking
 
-- Used SSID
+- Country Code 
 
-### Hotspot settings
+> Select the code that reflects the WiFi radio regulations in your area
 
-- &#9744; Enabled
+- &#9744; Enable
 
-> If checked a hotspot will be activated while in dev mode or debug mode. 
-
-_Note_: Enabling hotspot mode disables client mode and vice versa.
-
-### Used SSID 
-
-`CRANKSHAFT-NG`
+Start system in Hotspot Mode
 
 ## CS Base
 
