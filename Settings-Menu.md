@@ -315,3 +315,17 @@ _Note:_ If you select `none` the RTC config will be removed.
 ### Bluetooth
 
 > Here you can select the internal Raspberry Pi Bluetooth adaptor, an external Bluetooth adapter, or none.
+
+### SDCard OC
+
+- `disabled`
+- enabled (This can cause damaged sdcard - use at your own risk!)
+
+> Provides the option to overclock (OC) your MicroSD card to potentially improve system performance.
+
+### Lightsensor
+
+- `none`
+- enabled (tsl2561)
+
+> Enable a device using the [AMS TSL2561 Ambient Light Sensor](https://ams.com/tsl2561), if such a device is connected to your system
