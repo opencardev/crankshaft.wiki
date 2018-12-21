@@ -237,7 +237,7 @@ _Note:_ If your screen goes to sleep tap the screen to reactivate and restart th
 
 - &#9745; Enable GPIO
 
-- Dev Mode `1`
+- Dev Mode `4`
 
 - Invert Pin `15`
 
