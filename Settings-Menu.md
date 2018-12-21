@@ -205,17 +205,7 @@ _NOTE:_ This information is not realtime.
 - Classic
 - Custom
 
-### Auto Day / Night
 
-_Note:_ Requires configured realtime clock (RTC) hardware.
-
-- Start Day `8`
-
-> The hour when Day mode starts
-
-- Start Night `18`
-
-> The hour when night mode starts
 
 ### Timer
 
@@ -271,6 +261,20 @@ _Note:_ If your screen goes to sleep tap the screen to reactivate and restart th
 ### Custom Brightness Command
 
 Disabled
+
+### Auto Day / Night
+
+_Note:_ Requires configured realtime clock (RTC) hardware.
+
+- Start Day `8`
+
+> The hour when Day mode starts
+
+- Start Night `18`
+
+> The hour when night mode starts
+
+&#9745; Disable
 
 ## CS HW
 
