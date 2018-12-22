@@ -1,5 +1,8 @@
 2018-12-xx-crankshaft-ng-xxxxxxx.zip
 
+- Move eq background to external (allow custom background)
+- Day/Night by RTC can now be disabled (only show time)
+
 ## Boot
 
 - Warning dialog now disappears after 5 seconds
@@ -36,6 +39,3 @@
 - Overheating shutdown limit of 75°C applied via the `watchdog` service
 - I2C bus is now enabled by default, if needed
 - Keep system in `rw` mode during some reconfiguration / restoration processes
-
-- Move eq background to external (allow custom background)
-- Day/Night by RTC can now be disabled (only show time)
