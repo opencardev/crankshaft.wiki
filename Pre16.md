@@ -1,4 +1,6 @@
-2018-12-xx-crankshaft-ng-xxxxxxx.zip
+[Crankshaft OpenCarOS NG Pre16 2018-12-21](https://github.com/opencardev/crankshaft/releases/tag/csng-pre16)
+
+[2018-12-21-crankshaft-ng-9E72D3D.zip](https://github.com/opencardev/crankshaft/releases/download/csng-pre16/2018-12-21-crankshaft-ng-9E72D3D.zip)
 
 - Move eq background to external (allow custom background)
 - Day/Night by RTC can now be disabled (only show time)
