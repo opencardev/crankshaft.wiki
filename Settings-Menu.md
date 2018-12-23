@@ -120,6 +120,8 @@ RT audio / `Qt`
 
 ## Input
 
+![](https://i.imgur.com/htoRkU9.png)
+
 &#9745; Enable touchscreen
 
 > Toggle touch screen input for the Raspberry Pi.
