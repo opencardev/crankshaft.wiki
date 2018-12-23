@@ -147,7 +147,7 @@ RT audio / `Qt`
 
 ## BT / WiFi
 
-![](https://i.imgur.com/gXsN36M.png)
+![](https://i.imgur.com/yEa7VdV.png)
 
 ### Bluetooth settings
 
