@@ -13,9 +13,9 @@ Required: TSL2561 i2c sensor (cheap and everywhere available)
 - Enable the sensor in settings -> CS-HW
 - Reboot
 - Adjust your values for lux (switch level) and display brightness which is set by switch level in
-  crankshaft_env.sh if needed. A more comfortable way to adjust the values will be integrated
+  `/boot/crankshaft/crankshaft_env.sh` if needed. A more comfortable way to adjust the values will be integrated
   in later builds - currently it is a bringup.
 
-**Update:** Starting with Pre15 you will get a config page in settings after lightsensor is enabled in CS-HW. Do a reboot after setup. Now changed settings are used instant for the tsl2561.
+**Update:** Starting with Pre15 you will get a config page in settings after light sensor is enabled in CS-HW. Do a reboot after setup. Now changed settings are used instantly for the TSL2561 sensor.
 
-_Note:_ If you are using a lightsensor manual swiching between day/night is disabled.
+_Note:_ If you are using a light sensor manual switching between day/night is disabled.
