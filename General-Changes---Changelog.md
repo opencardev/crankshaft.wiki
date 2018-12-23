@@ -306,30 +306,28 @@ Build Highlights:
   (big thx to manvirrr)
 - Full config for tsl2561 via settings
 
-Note: Android auto wifi is still buggy and
-      sometimes won't work as expected.
+Note: Android Auto wifi is still buggy and won't work as expected.
 
 ### Pre16 | 2018-12-21-crankshaft-ng-9E72D3D.zip
 
-- Day/Night by rtc can now be disabled (only show time)
+- Day/Night by RTC can now be disabled (only show time)
 - Optimized, extended logging
-- Fixed a bug where splash screen was exiting early
+- Fixed a bug where the splash screen was exiting early
 - Optimised Bluetooth scripts
 - Move eq background to external (allow custom background)
 - Updated QT to version 5.11.3
 - Reverted PulseAudio echo stuff causing partially broken audio
 - Optimized some OpenAuto code
-- Add selectable splash screen option to settings including
-  custom splash screen option
-- Keep system in rw mode during some reconfiguration / restoration processes
+- Ability to choose between `Animated`, `Classic` or `Custom` splash screens
+- Keep system in `rw` mode during some reconfiguration / restoration processes
 - Safety warning dialog now disappears after 5 seconds
 - Fix out of calibration (please report back if still a prob)
-- Overheating shutdown limit of 75°C applied via the watchdog service
+- Overheating shutdown limit of 75°C applied via the `watchdog` service
 - Fixed an app failure (crash) issue with Android Auto over WiFi
-- Permanently disabled WiFi power management (wlan0 interface)
+- Permanently disabled WiFi power management (`wlan0` interface)
 - WiFi country setup now available in Settings
 - Improved the media player's current track label
-- Option to enable a cursor is now available (on the Input tab)
+- Option to enable a cursor is now available (on the Settings, General tab)
 - Optional hide brightness control from main window
 - Info box for CSSTORAGE added (on the CS Base tab)
 - Add option to show/hide player while auto play is triggered
