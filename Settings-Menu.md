@@ -169,6 +169,8 @@ Start system in Hotspot Mode
 
 ## CS Base
 
+![](https://i.imgur.com/i5Rg7wL.png)
+
 ### System Information
 
 - Version
