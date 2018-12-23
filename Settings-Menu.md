@@ -268,7 +268,7 @@ _Note:_ Requires configured realtime clock (RTC) hardware.
 
 ## CS HW
 
-![](https://i.imgur.com/hk4aTj3.png)
+![](https://i.imgur.com/ZDsh0FY.png)
 
 ### System time
 
