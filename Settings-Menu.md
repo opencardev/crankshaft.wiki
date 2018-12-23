@@ -169,7 +169,7 @@ Start system in Hotspot Mode
 
 ## CS Base
 
-![](https://i.imgur.com/i5Rg7wL.png)
+![](https://i.imgur.com/SMD1BAQ.png)
 
 ### System Information
 
