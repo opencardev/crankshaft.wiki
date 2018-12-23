@@ -120,7 +120,7 @@ RT audio / `Qt`
 
 ## Input
 
-- &#9745; Enable touchscreen
+&#9745; Enable touchscreen
 
 > Toggle touch screen input for the Raspberry Pi.
 
@@ -149,7 +149,7 @@ RT audio / `Qt`
 
 ### Bluetooth settings
 
-- &#9744; Set pairable for 120 seconds after startup 
+&#9744; Set pairable for 120 seconds after startup 
 
 > If checked and a Bluetooth adapter was selected under the CS HW tab, Crankshaft broadcasts that it is open for Bluetooth pairing requests for 2 minutes after startup. Beyond the initial 2 minute period, pairing mode can be enabled by tapping the `BT-Pairing` button located at the top, right of the Crankshaft home screen
 
@@ -163,7 +163,7 @@ RT audio / `Qt`
 
 > Select the code that reflects the WiFi radio regulations in your area
 
-- &#9744; Enable
+&#9744; Enable
 
 Start system in Hotspot Mode
 
@@ -195,8 +195,6 @@ _NOTE:_ This information is not realtime.
 - Classic
 - Custom
 
-
-
 ### Timer
 
 ### Shutdown Timeout
@@ -205,7 +203,7 @@ _NOTE:_ This information is not realtime.
 
 > If a device does not connect to Crankshaft, the number of minutes before Crankshaft will automatically shut down. Connecting a device will prevent this timeout from activating. Disconnecting your device will restart it.
 
-- &#9744; Disable
+&#9744; Disable
 
 > Disable the shutdown timeout
 
@@ -217,7 +215,7 @@ _NOTE:_ This information is not realtime.
 
 _Note:_ If your screen goes to sleep tap the screen to reactivate and restart the timer. Also other inputs like keyboard can wake up the screen by hitting the "anykey" :-)
 
-- &#9744; Disable
+&#9744; Disable
 
 > Permanently disable the timeout
 
@@ -225,7 +223,7 @@ _Note:_ If your screen goes to sleep tap the screen to reactivate and restart th
 
 ### GPIO Settings (only working if enabled)
 
-- &#9745; Enable GPIO
+&#9745; Enable GPIO
 
 - Dev Mode `4`
 
