@@ -82,6 +82,8 @@ Margin height: `0`
 
 ### Audio channels
 
+![](https://i.imgur.com/TnLwsrM.png)
+
 &#9745; Music channel
 
 &#9745; Speech channel 
