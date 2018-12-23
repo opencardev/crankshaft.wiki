@@ -147,6 +147,8 @@ RT audio / `Qt`
 
 ## BT / WiFi
 
+![](https://i.imgur.com/4rrk4Qz.png)
+
 ### Bluetooth settings
 
 &#9744; Set pairable for 120 seconds after startup 
