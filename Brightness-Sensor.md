@@ -1,6 +1,6 @@
 Starting with Pre14 you can use a brightness sensor to control the display.
 
-Required: TSL2561 i2c sensor (cheap and everywhere available)
+Required: TSL2561 i2c sensor (cheap and available everywhere)
 
 - Connect the sensor to th RPi's i2c bus
   * Sensor  -> RPi3-Pin
