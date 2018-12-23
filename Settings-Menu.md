@@ -223,6 +223,8 @@ _Note:_ If your screen goes to sleep tap the screen to reactivate and restart th
 
 ## CS Env
 
+![](https://i.imgur.com/9NK2tKh.png)
+
 ### GPIO Settings (only working if enabled)
 
 &#9745; Enable GPIO
