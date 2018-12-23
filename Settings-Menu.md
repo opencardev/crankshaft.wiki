@@ -41,6 +41,8 @@ Which side of the road do you drive on in your region?
 
 ## Video
 
+![](https://i.imgur.com/eZoGyqO.png)
+
 ### Frame rate
 
 - `30 FPS`
