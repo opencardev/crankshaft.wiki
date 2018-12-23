@@ -1,4 +1,8 @@
+>_Note:_ Screenshots may look slightly different as they were taken whilst using X11 as opposed to EGL rendering. However they are accurate as at the pre16 release.
+
 ## General
+
+![](https://i.imgur.com/wQOHjKu.png)
 
 ### Handedness of traffic
 
