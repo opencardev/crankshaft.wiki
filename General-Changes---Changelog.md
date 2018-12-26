@@ -1,3 +1,5 @@
+_Latest_: [Pre16-(20181221)-9E72D3D](https://github.com/opencardev/crankshaft/wiki/)
+
 Starting with CS-NG a lot of things have changed or received enhancement.
 
 Crankshaft is no longer based on Raspbian Lite so there's no need to clean unwanted packages anymore.
