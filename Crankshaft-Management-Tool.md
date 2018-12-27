@@ -1,7 +1,7 @@
 
 CS-NG now includes the Crankshaft Management Tool (`csmt`).
 
-A tool for setting up, configuring and managing your system - including hardware - the `csmt` is available through a terminal, via the `crankshaft` command (or `csmt` alias) and is also used by the graphical settings tool to keep functionality centralized. 
+A tool for setting up, configuring and managing your system - including hardware - the `csmt` is available through a terminal, via the `crankshaft` command (or `csmt` shortcut) and is also used by the graphical settings tool to keep functionality centralized. 
 
 The `csmt` can be run as the normal `pi` user. There's no need to use `sudo` because, if needed, `csmt` itself uses `sudo` to execute commands.
 
