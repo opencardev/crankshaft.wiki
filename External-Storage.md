@@ -19,4 +19,4 @@ To provide permament storage, Crankshaft is configured to recognise and auto mou
 
 In addition to any storage needs you may have, `/media/CSSTORAGE` is also currently used for storing dashcam recordings.
 
-Since the Pre10 release, `/media/CSSTORAGE` is one location Crankshaft will scan for music to use with the new mp3 player on subfolder /Music.
+Since the Pre10 release, `/media/CSSTORAGE/Music/` is one location Crankshaft will scan for music to play with the new mp3 player.
