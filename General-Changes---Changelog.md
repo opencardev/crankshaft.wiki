@@ -1,4 +1,4 @@
-_Latest_: [Pre16-(20181221)-9E72D3D](https://github.com/opencardev/crankshaft/wiki/)
+_Latest_: [Pre16-(20181221)-9E72D3D](https://github.com/opencardev/crankshaft/wiki/Pre16-(20181221)-9E72D3D)
 
 Starting with CS-NG a lot of things have changed or received enhancement.
 
