@@ -21,7 +21,7 @@
   * [Hardware Support List](https://github.com/opencardev/crankshaft/wiki/Hardware-support)
     * [3.5mm audio jack quality](https://github.com/opencardev/crankshaft/wiki/3.5mm-Audio-Jack)
     * [IQAudio Soundcard](https://github.com/opencardev/crankshaft/wiki/IQAudio-Soundcard)
-  * [Ignition Switch Integration](https://github.com/opencardev/crankshaft/wiki/Boot--Reboot-and-Shutdown-the-Pi-with-ignition-key)
+  * [Ignition Switch Integration](https://github.com/opencardev/crankshaft/wiki/Boot,-reboot-and-shutdown-the-Pi-with-ignition-key)
   * [Use Bluetooth Stereo](https://github.com/opencardev/crankshaft/wiki/Using-your-Bluetooth-stereo)
   * [Customised Display](https://github.com/opencardev/crankshaft/wiki/Custom-touchscreens)
 * Software and Settings
