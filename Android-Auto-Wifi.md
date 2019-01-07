@@ -6,7 +6,6 @@ The start/stop buttons will only work if hotspot is enabled but primarily they a
 
 ## How to configure Android Auto over WiFi?
 
-1. Uncomment the `#hotspot_psk=` line in `/boot/crankshaft/crankshaft_env.sh` and append your chosen password 
 1. In Crankshaft, Settings, `BT / WiFI`, tick `Enabled` within the `Hotspot` section
 1. Tap Save
 1. Reboot Crankshaft
