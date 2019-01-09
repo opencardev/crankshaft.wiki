@@ -1,4 +1,4 @@
-**_Latest Public_**: [Alpha-1| 2019-01-06-crankshaft-ng-A8FAA7E.zip](https://github.com/opencardev/crankshaft/releases/download/csng-alpha1/2019-01-06-crankshaft-ng-A8FAA7E.zip)
+**_Latest Public_**: [Alpha-1 | 2019-01-06-crankshaft-ng-A8FAA7E.zip](https://github.com/opencardev/crankshaft/releases/download/csng-alpha1/2019-01-06-crankshaft-ng-A8FAA7E.zip)
 
 Starting with CS-NG a lot of things have changed or received enhancement.
 
