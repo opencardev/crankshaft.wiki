@@ -207,7 +207,7 @@ Password (default) `1234567890`
 
 ## CS Base
 
-![](https://i.imgur.com/SMD1BAQ.png)
+![](https://i.imgur.com/r05kgJI.png)
 
 ### System Information
 
@@ -217,7 +217,11 @@ Password (default) `1234567890`
 - CPU Frequency
 - CPU Temp
 
-_NOTE:_ This information is not realtime.
+_NOTE:_ This information is *not* realtime.
+
+### CSSTORAGE Information
+
+> Displays details of your USB storage device labeled `CSSTORAGE` (if present during boot)
 
 ### Screen Orientation
 
@@ -235,17 +239,11 @@ _NOTE:_ This information is not realtime.
 - Classic
 - Custom
 
+### System Updates
+
+[Check Now] Notify on main screen if available
+
 ### Timer
-
-### Shutdown Timeout
-
-`60` Minutes
-
-> If a device does not connect to Crankshaft, the number of minutes before Crankshaft will automatically shut down. Connecting a device will prevent this timeout from activating. Disconnecting your device will restart it.
-
-&#9744; Disable
-
-> Disable the shutdown timeout
 
 ### Screen Off Timeout
 
@@ -258,6 +256,22 @@ _Note:_ If your screen goes to sleep tap the screen to reactivate and restart th
 &#9744; Disable
 
 > Permanently disable the timeout
+
+&#9744; use screensaver
+
+> Allows the use of a screensaver instead of just turning off the screen
+
+### Shutdown Timeout
+
+`60` Minutes
+
+> If a device does not connect to Crankshaft, the number of minutes before Crankshaft will automatically shut down. Connecting a device will prevent this timeout from activating. Disconnecting your device will restart it.
+
+&#9744; Disable
+
+> Disable the shutdown timeout
+
+> _Changes in this tab needs reboot to take effect!_
 
 ## CS Env
 
