@@ -2,7 +2,7 @@
 
 ## General
 
-![](https://i.imgur.com/wQOHjKu.png)
+![](https://i.imgur.com/PVCmahh.png)
 
 ### Handedness of traffic
 
@@ -42,6 +42,8 @@ Which side of the road do you drive on in your region?
 &#9744; auto play
 
 > Auto playback last played song on startup if available
+
+&#9744; Show player window on auto play
 
 ## Video
 
