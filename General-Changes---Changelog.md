@@ -24,10 +24,10 @@ and can't really be up to date until a stable release has arrived.
 
 ### Alpha1 | 2019-01-06-crankshaft-ng-A8FAA7E.zip
 
-- A lot of fixes and optimizes in all parts
-- Allow flash images located on CSSTORAGE
-- Including online update feature
-- Opening for reverse wifi (CS as client on phones hotspot)
+- A lot of fixes and optimisations across the whole system
+- Allow updating from USB sticks labelled CSSTORAGE, no need for a separate stick for updating and media
+- New: online dynamic update feature!
+- initial support for 'reverse WiFi' (CS as client connecting to your phone's hotspot) to address phones that cannot enable concurrent WiFi and s mobile data
 - reworked wifi config to allow two networks
   wifi passwords will stay again in plaintext
   (please re enter your credentials and set WIFI_UPDATE_CONFIG=1)
@@ -36,12 +36,12 @@ and can't really be up to date until a stable release has arrived.
   The display power off timer can now be used to show clean
   background image with xxl clock instead of power off display
 - If brightness control is disabled audio button will also
-  be removed cause no switch between sliders is needed
+  be removed because no switch between sliders is needed
 - Optional network info on main screen
 - Apply alpha control to old style menu, too
 
 Build highlights:
-- use hotspot from mobile phone (reverse wifi)
+- use hotspot from mobile phone (reverse WiFi)
 - online update (openauto, csmt, udev rules, full system image)
 
 ### Pre16 | 2018-12-21-crankshaft-ng-9E72D3D.zip
