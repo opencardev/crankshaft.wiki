@@ -275,7 +275,7 @@ _Note:_ If your screen goes to sleep tap the screen to reactivate and restart th
 
 ## CS Env
 
-![](https://i.imgur.com/9NK2tKh.png)
+![](https://i.imgur.com/W6iUOr5.png)
 
 ### GPIO Settings (only working if enabled)
 
@@ -297,14 +297,22 @@ _Note:_ If your screen goes to sleep tap the screen to reactivate and restart th
 
 - Rearcam Pin `---`
 
+- DayNight-Pin `---`
+
+- Unused `---`
+
 ### Debugmode
 
 - Disabled
 - `Enabled`
 
+[Create Log]
+
+> Create a debug.zip file for submission with any issues you need to create
+
 ### Custom Brightness Command
 
-Disabled
+`Disabled`
 
 ### Auto Day / Night
 
