@@ -4,6 +4,8 @@ Quick tips for when things go wrong.
 
 If your phone is not connecting to your Crankshaft head unit via USB (as opposed to WiFi or Bluetooth) a common cause can be the USB cable. Not all USB cables are created equal. Some cables only provide charging capability and do not include the data wires. 
 
+Cables with a high American Wire Gauge (AWG) or mm2 (Europe) rating are more likely to provide reliable connection. Some Crankshaft users have had good results with cables from Volutz and Anker. However, if your cable can connect your phone to a computer and transfer files, the cable should be suitable for Crankshaft use.
+
 # Display flickering
 
 Some users have reported display brightness flickering with their Official Raspberry Pi touchscreens.
