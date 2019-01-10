@@ -27,17 +27,16 @@ and can't really be up to date until a stable release has arrived.
 - A lot of fixes and optimisations across the whole system
 - Allow updating from USB sticks labelled CSSTORAGE, no need for a separate stick for updating and media
 - New: online dynamic update feature!
-- initial support for 'reverse WiFi' (CS as client connecting to your phone's hotspot) to address phones that cannot enable concurrent WiFi and s mobile data
-- reworked wifi config to allow two networks
-  wifi passwords will stay again in plaintext
+- New: initial support for 'reverse WiFi' (CS as client connecting to your phone's hotspot) for phones that cannot enable concurrent WiFi and mobile data
+- reworked WiFi config to allow two networks
+  WiFi passwords will stay again in plaintext
   (please re enter your credentials and set WIFI_UPDATE_CONFIG=1)
 - Check for configured i2c device (rtc, lightsensor) during boot
 - Added screensaver mode
   The display power off timer can now be used to show clean
   background image with xxl clock instead of power off display
-- If brightness control is disabled audio button will also
-  be removed because no switch between sliders is needed
-- Optional network info on main screen
+- If brightness control is disabled, the audio button will also be removed because it's not needed for switching between sliders
+- Optional network info on home screen
 - Apply alpha control to old style menu, too
 
 Build highlights:
