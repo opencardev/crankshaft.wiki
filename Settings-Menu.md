@@ -159,7 +159,7 @@ _Note:_ To prevent an ineffective initial volume level, if the current volume is
 
 ## BT / WiFi
 
-![](https://i.imgur.com/yEa7VdV.png)
+![](https://i.imgur.com/jIkKCUE.png)
 
 ### Bluetooth settings
 
@@ -171,15 +171,39 @@ _Note:_ To prevent an ineffective initial volume level, if the current volume is
 
 > Removes all Bluetooth pairs to clean up the system. Pushing save is not needed.
 
-### Networking
+### Wifi Setup
 
 - Country Code 
 
 > Select the code that reflects the WiFi radio regulations in your area
 
-&#9744; Enable
+&#9745; Enable
 
 Start system in Hotspot Mode
+
+&#9744; Enable
+
+Show network info on mainscreen
+
+### Wifi Mode
+
+&#9744; Client Mode
+
+&#9745; Run Hotspot
+
+Force Client Network To Use
+
+`not available`
+
+### Network Information
+
+IP-Address (eth0) `X.X.X.X`
+
+IP-Address (wlan0) `X.X.X.X`
+
+SSID: `CRANKSHAFT-NG|<Your Phone/Router>`
+
+Password (default) `1234567890`
 
 ## CS Base
 
