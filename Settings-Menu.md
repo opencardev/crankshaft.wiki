@@ -96,9 +96,7 @@ Margin height: `0`
 
 &#9745; Speech channel 
 
-> Toggle audio channel output between Raspberry Pi and phone.
->
-> Disable one or both of these ti use your car’s built-in Bluetooth for music and/or voice prompts.
+> Disable audio channel if you need custom audio routing e.g. via A2DP or AUX.
 
 ### Output backend
 
@@ -114,19 +112,21 @@ RT audio / `Qt`
 
 ### Playback Volume
 
-`0`
+`52`
 
 > Sets the audio volume
 
-`0`
-
-> _NOTE:_ To prevent an ineffective initial volume level, if the current volume is lower than `STARTUP_VOL_MIN` (in `/boot/crankshaft/crankshaft_env.sh`) during startup, volume is reset to 50% as a failsafe.
+_Note:_ To prevent an ineffective initial volume level, if the current volume is lower than `STARTUP_VOL_MIN` (in `/boot/crankshaft/crankshaft_env.sh`) during startup, volume is reset to 50% as a failsafe.
 
 ### Capture Volume
+
+`0`
  
 > Set the volume for your audio input device (mic).
 
-> _Note:_ To prevent an ineffective initial volume level, if the current volume is lower than `STARTUP_VOL_MIN` (in `/boot/crankshaft/crankshaft_env.sh`) during startup, volume is reset to 50% as a failsafe.
+_Note:_ To prevent an ineffective initial volume level, if the current volume is lower than `STARTUP_VOL_MIN` (in `/boot/crankshaft/crankshaft_env.sh`) during startup, volume is reset to 50% as a failsafe.
+
+> _If audio device is changed pulseaudio daemon will restart - reconnect bluetooth is needed to work again!_
 
 ## Input
 
