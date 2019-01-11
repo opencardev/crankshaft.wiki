@@ -1,9 +1,10 @@
 **Support for online updates has started with alpha-1.**
 
-Crankshaft automatically checks for available updates hourly if internet access is accessible.
+Crankshaft now automatically checks for available updates hourly if internet access is accessible.
+
 Alternatively, you can manually trigger a check for updates via the `Check Now` button within the Settings app on the CS-Base tab.
 
-If an update is available, a notification button will appear on the top left of the Crankshaft home screen. 
+If an update is available, a notification button will appear at the top left of the Crankshaft home screen. 
 
 Tap this button and a dialog will appear with a table listing components of Crankshaft that support online updating, which currently invoices:
 
@@ -14,7 +15,7 @@ Tap this button and a dialog will appear with a table listing components of Cran
 
 Each component with a new version available has a red button you can tap to update that component.
 
-^ _Please note: A storage device (USB stick, USB attached HDD) labelled `CSSTORAGE`, with enough free capacity to store the system update file, must be attached to your Crankshaft system to update the system component. 
+^ _Please note: A storage device (USB stick, USB attached HDD) labelled `CSSTORAGE`, with enough free capacity to store the system update file, must be attached to your Crankshaft system to update the system component._
 
 **Updates via shell (ssh):**
 
