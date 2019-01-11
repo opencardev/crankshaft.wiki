@@ -1,24 +1,6 @@
 **_Latest Public_**: [Alpha-1 | 2019-01-06-crankshaft-ng-A8FAA7E.zip](https://github.com/opencardev/crankshaft/releases/download/csng-alpha1/2019-01-06-crankshaft-ng-A8FAA7E.zip)
 
-Starting with CS-NG a lot of things have changed or received enhancement.
 
-Crankshaft is no longer based on Raspbian Lite so there's no need to clean unwanted packages anymore.
-
-Crankshaft is now built with the pi-gen system using debootstrap.
-
-If you are coming from Classic Crankshaft, don't copy config files etc. because some params have changed. Best to do a clean install.
-
-As you can imagine, the documentation for a new, rapidly-growing distribution takes a lot of time
-and can't really be up to date until a stable release has arrived.
-
-## What's generally new?
-
-- A new management tool for central, user-friendly settings  management
-- Crankshaft can now be updated via a USB stick, no need to remove the SD card anymore
-- External storage is now usable for the Kodi home folder and dashcam recordings in read write mode
-- The screen will now wake up if you touch it after it has gone blank
-- Only two timers for auto off screen and auto shutdown
-- Debug mode starting with Pre4
 
 ## Changelog:
 
@@ -354,6 +336,24 @@ Bugfix release:
 - Dashcam/Rearcam with RPi cam module
 - WiFi client / Hotspot in dev mode
 
+# Crankshaft NG versus Classic
+
+Crankshaft NG is no longer based on Raspbian Lite so there's no need to clean unwanted packages anymore.
+
+Crankshaft NG is built with the pi-gen system using debootstrap.
+
+Crankshaft NG uses a different config file format that is incompatible with Classic.
+
+## What's generally new?
+
+- A new management tool for central, user-friendly settings  management
+
+- Crankshaft can now be updated via a USB stick, no need to remove the SD card anymore
+
+- External storage is now usable for the Kodi home folder and dashcam recordings in read write mode
+- The screen will now wake up if you touch it after it has gone blank
+- Only two timers for auto off screen and auto shutdown
+- Debug mode starting with Pre4
 Note:
 If you like our work support us on patreon!
 https://www.patreon.com/crankshaft
