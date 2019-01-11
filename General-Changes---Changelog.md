@@ -1,8 +1,6 @@
 **_Latest Public_**: [Alpha-1 | 2019-01-06-crankshaft-ng-A8FAA7E.zip](https://github.com/opencardev/crankshaft/releases/download/csng-alpha1/2019-01-06-crankshaft-ng-A8FAA7E.zip)
 
-
-
-## Changelog:
+# Alpha
 
 ### Alpha1 | 2019-01-06-crankshaft-ng-A8FAA7E.zip
 
@@ -24,6 +22,8 @@
 Build highlights:
 - use hotspot from mobile phone (reverse WiFi)
 - online update (openauto, csmt, udev rules, full system image)
+
+# Pre-alpha
 
 ### Pre16 | 2018-12-21-crankshaft-ng-9E72D3D.zip
 
