@@ -1,26 +1,24 @@
-**The support for online updates has started with alpha-1.**
+**Support for online updates has started with alpha-1.**
 
-Every full hour the system does a check for new updates if an online connection is available.
-This can also be forced inside the settings menu: CS-Base -> System Updates -> check now.
+Crankshaft automatically checks for available updates hourly if internet access is accessible.
+Alternatively, you can manually trigger a check for updates via the `Check Now` button within the Settings app on the CS-Base tab.
 
-If an update is found you get a notify on top left of mainscreen.
+If an update is available, a notification button will appear on the top left of the Crankshaft home screen. 
 
-You can open the update dialog via the notify. The available update is shown as red colored button.
+Tap this button and a dialog will appear with a table listing components of Crankshaft that support online updating, which currently invoices:
 
-**This parts are currently updateable:**
+- OpenAuto
+- the Crankshaft Management Tool (CSMT)
+- udev rules
+- system ^
 
-**Openauto** -> will update and restart openauto for use without reboot.
+Each component with a new version available has a red button you can tap to update that component.
 
-**CSMT** -> will update and is directly useable.
-
-**Udev** -> will update and is directly useable.
-
-**System** -> This needs the CSSTORAGE to cache the update caused by it's size. If no CSSTORAGE is present the 
-download will fail and you get again the notify for an update available.
+^ _Please note: A storage device (USB stick, USB attached HDD) labelled `CSSTORAGE`, with enough free capacity to store the system update file, must be attached to your Crankshaft system to update the system component. 
 
 **Updates via shell (ssh):**
 
-The online update system is released via csmt. You can manually update, too.
+The online update system is released via `csmt`. You can manually update, too.
 
 1) csmt update openauto
 2) csmt update udev
