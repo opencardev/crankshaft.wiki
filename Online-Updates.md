@@ -2,7 +2,7 @@ With the release of the Alpha1 build, Crankshaft now automatically checks for up
 
 # Updating via GUI
 
-In addition the the automatic hourly checks, a manual update can also be triggered via the `Check Now` button within the Settings app on the CS Base tab.
+In addition the the automatic hourly checks, a manual update check can be triggered via the `Check Now` button within the Settings app on the CS Base tab.
 
 Whether the result of an automatic hourly check or a manual check, if updates are available, a notification button will appear at the top left corner of the Crankshaft home screen. 
 
