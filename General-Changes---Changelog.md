@@ -12,9 +12,7 @@
   WiFi passwords will stay again in plaintext
   (please re enter your credentials and set WIFI_UPDATE_CONFIG=1)
 - Check for configured i2c device (rtc, lightsensor) during boot
-- Added screensaver mode
-  The display power off timer can now be used to show clean
-  background image with xxl clock instead of power off display
+- *New*: Screensaver mode. A background image with an double extra large clock, instead of simply powering off the display and leaving a black / blank screen, is now available
 - If brightness control is disabled, the audio button will also be removed because it's not needed for switching between sliders
 - Optional network info on home screen
 - Apply alpha control to old style menu, too
