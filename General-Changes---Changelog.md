@@ -6,12 +6,15 @@
 
 - A lot of fixes and optimisations across the whole system
 - Allow updating from USB sticks labelled `CSSTORAGE`, no need for a separate stick for updating and media
-- *New*: [Online Update](https://github.com/opencardev/crankshaft/wiki/Online-Updates) feature!
-- *New*: initial support for 'reverse WiFi' (CS as client connecting to your phone's hotspot) for phones that cannot enable WiFi and Mobile Data concurrently
+- ***New***: [Online Update](https://github.com/opencardev/crankshaft/wiki/Online-Updates) feature!
+- ***New***: initial support for 'reverse WiFi' (CS as client connecting to your phone's hotspot) for phones that cannot enable WiFi and Mobile Data concurrently
 - reworked WiFi config to allow two networks.
-- WiFi passwords will stay again in plaintext (please re enter your credentials and set WIFI_UPDATE_CONFIG=1)
+- WiFi passwords in `/boot/crankshaft/crankshaft_env.sh`  are again stored in plaintext instead of the obfuscated `XXXXXXXX` of recent releases.
+
+_Note: please re enter your passwords and add `WIFI_UPDATE_CONFIG=1` on a new line to prompt Crankshaft into recognising the change_
+
 - Check for configured i2c device (rtc, lightsensor) during boot
-- *New*: Screensaver mode. A background image with an double extra large clock, instead of simply powering off the display and leaving a black / blank screen, is now available
+- ***New***: Screensaver mode. A background image with an double extra large clock, instead of simply powering off the display and leaving a black / blank screen, is now available
 - If brightness control is disabled, the audio button will also be removed because it's not needed for switching between sliders
 - Optional network info on home screen
 - Apply alpha control to old style menu, too
