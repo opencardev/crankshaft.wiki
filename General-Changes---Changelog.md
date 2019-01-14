@@ -6,8 +6,8 @@
 
 - A lot of fixes and optimisations across the whole system
 - Allow updating from USB sticks labelled CSSTORAGE, no need for a separate stick for updating and media
-- New: online dynamic update feature!
-- New: initial support for 'reverse WiFi' (CS as client connecting to your phone's hotspot) for phones that cannot enable concurrent WiFi and mobile data
+- *New*: Online Update feature!
+- *New*: initial support for 'reverse WiFi' (CS as client connecting to your phone's hotspot) for phones that cannot enable concurrent WiFi and mobile data
 - reworked WiFi config to allow two networks
   WiFi passwords will stay again in plaintext
   (please re enter your credentials and set WIFI_UPDATE_CONFIG=1)
