@@ -352,6 +352,3 @@ Crankshaft NG uses a different config file format that is incompatible with Clas
 - The screen will now wake up if you touch it after it has gone blank
 - Only two timers for auto off screen and auto shutdown
 - Debug mode starting with Pre4
-Note:
-If you like our work support us on patreon!
-https://www.patreon.com/crankshaft
