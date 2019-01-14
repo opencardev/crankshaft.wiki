@@ -1,14 +1,12 @@
-Support for online updates has started with alpha-1.
+With the release of the Alpha1 build, Crankshaft now automatically checks for updates, hourly, providing internet access is available.
 
 # Updating via GUI
 
-Crankshaft now automatically checks for updates, hourly, providing internet access is available.
+In addition the the automatic hourly checks, a manual update can also be triggered via the `Check Now` button within the Settings app on the CS Base tab.
 
-Alternatively, you can manually trigger a check for updates via the `Check Now` button within the Settings app on the CS Base tab.
+Whether the result of an automatic hourly check or a manual check, if updates are available, a notification button will appear at the top left corner of the Crankshaft home screen. 
 
-If any updates are available, a notification button will appear at the top left corner of the Crankshaft home screen. 
-
-Tap this button and a dialog will appear with a table listing components of Crankshaft that support online updating, which currently invoices:
+To begin updating, tap the update button and a dialog will appear with a table listing components of Crankshaft that support online updating, which currently includes:
 
 - OpenAuto
 - the Crankshaft Management Tool (CSMT)
