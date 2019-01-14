@@ -5,7 +5,7 @@
 ### Alpha1 | 2019-01-06-crankshaft-ng-A8FAA7E.zip
 
 - A lot of fixes and optimisations across the whole system
-- Allow updating from USB sticks labelled CSSTORAGE, no need for a separate stick for updating and media
+- Allow updating from USB sticks labelled `CSSTORAGE`, no need for a separate stick for updating and media
 - *New*: [Online Update](https://github.com/opencardev/crankshaft/wiki/Online-Updates) feature!
 - *New*: initial support for 'reverse WiFi' (CS as client connecting to your phone's hotspot) for phones that cannot enable concurrent WiFi and mobile data
 - reworked WiFi config to allow two networks
