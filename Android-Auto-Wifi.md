@@ -1,14 +1,46 @@
-Starting with the Pre9 version, a Crankshaft head unit can receive the Android Auto _projection_ from your phone over WiFi, instead of a USB cable, by acting as a WiFi hotspot.
+Starting with the Pre9 version, a Crankshaft head unit can receive the Android Auto _projection_ from your phone over WiFi, instead of a USB cable, by acting as a WiFi hotspot or client.
 
-Unlike earlier Crankshaft versions, hotspot mode is now generally available and can be enabled in settings, becoming active after a reboot.
+Crankshaft can work in two different modes:
 
-The start/stop buttons will only work if hotspot is enabled but primarily they are for testing.
+1) **Hotspot:** Crankshaft open's a hotspot where your mobile phone can connect to
+2) **Client:** using an available Wifi network such as your home network or your mobile hotspot
 
-## How to configure Android Auto over WiFi?
+## How to setup?
 
-1. In Crankshaft, Settings, `BT / WiFI`, tick `Enabled` within the `Hotspot` section
-1. Tap Save
-1. Reboot Crankshaft
+## Client Mode:
+
+To use the client mode you need to setup your wifi credentials in `/boot/crankshaft/crankshaft_env.sh`
+
+You will notice two sets of ssid and psk:
+
+- If you only wan't to use your home network to get ssh and internet access use `WIFI_SSID=` and `WIFI_PSK=`
+- If you wan't to use your phone's Hotspot use `WIFI2_SSID=` and `WIFI2_PSK=`
+  (This is needed to let the system know that this is your phone's hotspot)
+- If you wan't to use both enter both but make sue they are not identical!
+  (The system will use the available network. Optional you can force one of both inside the settings menu)
+- Don't forget to enter your wifi country code at `WIFI_COUNTRY=`
+- If credentials are entered set `WIFI_UPDATE_CONFIG=1`: this will force a regen of your wpa_supplicant.conf.
+
+_Special note:_
+If you have a ready to use wpa_supplicant.conf you can copy it to `/boot/crankshaft`.
+If the conf file is detected it will be used without override it by credentials from crankshaft_env.sh (only params like country are checked without changing the credential section)
+
+## Hotspot Mode:
+
+The hotspot mode can be enabled inside the settings menu of your system. You can decide if only running in the current session or on every system start.
+
+## Running in current session:
+   Visit `Settings` -> `BT / WiFi` -> `Wifi Mode` and select `Run Hotspot`.
+   This will start the hotspot and you can connect with your mobile phone (SSID and password is shown inside `Network Information`)
+
+## Start hotspot on every system start:
+  Visit `Settings` -> `BT / WiFi` -> `Wifi Setup` and tick `Enable` at `Start system in Hotspot Mode`.
+- Reboot or start manually like described in session.
+
+
+## How to use Android Auto over WiFi with CS as Hotspot?
+
+1. Check section Hotspot Mode and decide how to run.
 1. Connect your phone to the `CRANKSHAFT-NG` (Crankshaft's hotspot SSID) network
 1. Make sure your phone allows mobile data to be active while WiFi is on
 1. Launch Android Auto on your phone
@@ -16,13 +48,19 @@ The start/stop buttons will only work if hotspot is enabled but primarily they a
 1. Delete all known cars via **&#9776;** hamburger menu -> Settings -> Connected cars -> overflow menu dots -> **Forget all cars** (once-off requirement)
 1. In Android Auto, open **&#9776;** hamburger menu -> Settings -> Info -> overflow menu dots -> Start head unit server
 ![](https://4.bp.blogspot.com/-lEauwzpYdwo/Vd4EYrlUhaI/AAAAAAAAB-w/2hVw-IQcJIY/s1600/image01.png)
-1. In Crankshaft, push the WiFi button - you will get the dialog to connect
-1. Push update to get a list of connected clients
-1. Select a client and connect - that's it
+1. In Crankshaft, push the WiFi button - if there is only one client the system tries to auto connect your mobile phone.
+1. If more than one client select the correct one and push connect.
+1. That's it
 
-If it works, be happy. If not, there's nothing we can do, currently.
+## How to use Android Auto over WiFi with CS as Client (Your mobile as Hotspot)?
 
-## How to activate WiFi and Mobile Data at the same time?
+1. Make sure your mobile hotspot is running and CS has connected.
+1. CS detect's (by it's ssid) your mobile's hotspot and shows the wifi button to connect your mobile.
+1. Push the wifi button and the system attempts to connect.
+1. That's it
+
+
+## How to activate WiFi and Mobile Data at the same time? (CS acting as Hotspot)
 
 ### Samsung (S8): 
 
@@ -36,3 +74,5 @@ Enable "Developer Options" > "Networking" > "Keep Mobile data turned on" > ON
 
 - Toggle `WiFi`
 - Toggle `Mobile data`
+
+If it works, be happy. If not, there's nothing we can do, currently.
