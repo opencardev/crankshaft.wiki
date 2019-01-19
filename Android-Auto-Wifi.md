@@ -8,18 +8,15 @@ In addition, prior to Crankshaft Alpha1, only one set of WiFi credentials was us
 
 Since Alpha1, Crankshaft now allows two sets of WiFi credentials.
 
-
-
-
 Crankshaft WiFi can operate in one of two different modes:
 
 1) **Hotspot:** Crankshaft becomes a hotspot for your mobile phone to connect to
 
-2) **Client:** Crankshaft connects to an available WiFi network such as your mobile running in as a hotspot
+2) **Client:** Crankshaft connects to a WiFi network such as your mobile running as a hotspot or home router
 
 # Client Mode:
 
-To use the Client Mode you need to setup your WiFi credentials in `/boot/crankshaft/crankshaft_env.sh`
+To use Client Mode you need to set up your WiFi credentials in `/boot/crankshaft/crankshaft_env.sh`
 
 You will notice two sets of SSID and PSK:
 
