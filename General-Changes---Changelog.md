@@ -2,6 +2,26 @@
 
 # Alpha
 
+### Alpha2 | 2019-01-19-crankshaft-ng-984C6D2.zip
+
+- Fix wifi issues
+- Switched to direct param readings without autoapp_helper
+- Hide network info while player is visible
+- Auto refresh for system info and network info (inside settings)
+- Player button controls
+- Extend config options for rpi cam
+- Black bg in rearcam mode
+- Some bluetooth reworks
+- Skip zip unpack of update files if same version
+- Allow permamently disable safety warning
+- Support for internet radio streams
+- Optimize aa device handling
+- Hint if screen is locked (no timeout) on main screen
+
+Build highlights:
+- Player button controls
+- Support for internet radio streams
+
 ### Alpha1 | 2019-01-06-crankshaft-ng-A8FAA7E.zip
 
 - A lot of fixes and optimisations across the whole system
