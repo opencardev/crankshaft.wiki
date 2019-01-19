@@ -10,9 +10,8 @@ Since Alpha1, Crankshaft now allows two sets of WiFi credentials.
 
 Crankshaft WiFi can operate in one of two modes:
 
-1) **Hotspot:** Crankshaft becomes a hotspot for your mobile phone to connect to
-
-2) **Client:** Crankshaft connects to a WiFi network such as your mobile running as a hotspot or home router
+1. **Hotspot:** Crankshaft becomes a hotspot for your mobile phone to connect to
+2. **Client:** Crankshaft connects to a WiFi network such as your mobile running as a hotspot or home router
 
 # Client Mode:
 
@@ -32,7 +31,7 @@ _Special note:_
 If you have an existing, functional `wpa_supplicant.conf` file you can use it within `/boot/crankshaft/`.
 If the `wpa_supplicant.conf` file is detected it will not be overwritten wtih credentials from `/boot/crankshaft/crankshaft_env.sh` (only params like country are checked without changing the credential section)
 
-## Enabling Android Auto over WiFi with Crankshaft in Client mode?
+## Enabling Android Auto over WiFi with Crankshaft in Client mode
 
 1. Make sure your mobile hotspot is running and CS has connected.
 1. CS detect's (by it's SSID) your mobile's hotspot and shows the WiFi button to connect your mobile.
