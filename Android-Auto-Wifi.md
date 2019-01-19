@@ -59,8 +59,8 @@ After connecting your phone to the `CRANKSAFT-NG` WiFi network, there's one last
 1. [Enable Android Auto developer mode](/opencardev/crankshaft/wiki/Enabling-Android-Auto-developer-mode)
 1. Delete all known cars via **&#9776;** hamburger menu -> Settings -> Connected cars -> overflow menu dots -> **Forget all cars** (once-off requirement)
 1. In Android Auto ...
-1.1 tap the **&#9776;** hamburger menu
-1.1 tap Settings
+  1 tap the **&#9776;** hamburger menu
+  1 tap Settings
 1.1 tap Info
 1.1 tap the overflow menu dots
 1.2 tap `Start head unit server`
