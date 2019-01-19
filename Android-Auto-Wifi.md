@@ -33,11 +33,9 @@ If the `wpa_supplicant.conf` file is detected it will not be overwritten wtih cr
 
 ## Enabling Android Auto over WiFi with Crankshaft in Client mode
 
-1. Make sure your mobile hotspot is running and CS has connected.
-1. CS detect's (by it's SSID) your mobile's hotspot and shows the WiFi button to connect your mobile.
-1. Push the wifi button and the system attempts to connect.
-
-That's it!
+1. Make sure your mobile phone's hotspot mode is active
+1. Crankshaft will attempt to automatically connect to your phone's hotspot network (via SSID) and, if successful, display a WiFi button on the home screen
+1. Push the WiFi button and Crankshaft will attempt to receive the Android Auto _projection_ from your phone
 
 # Hotspot Mode
 
