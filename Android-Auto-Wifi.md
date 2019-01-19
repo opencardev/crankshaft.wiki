@@ -3,11 +3,10 @@ Starting with the Pre9 version, a Crankshaft head unit can receive the Android A
 Crankshaft can work in two different modes:
 
 1) **Hotspot:** Crankshaft open's a hotspot where your mobile phone can connect to
+
 2) **Client:** using an available Wifi network such as your home network or your mobile hotspot
 
-## How to setup?
-
-## Client Mode:
+# Client Mode:
 
 To use the client mode you need to setup your wifi credentials in `/boot/crankshaft/crankshaft_env.sh`
 
@@ -25,7 +24,7 @@ _Special note:_
 If you have a ready to use wpa_supplicant.conf you can copy it to `/boot/crankshaft`.
 If the conf file is detected it will be used without override it by credentials from crankshaft_env.sh (only params like country are checked without changing the credential section)
 
-## Hotspot Mode:
+# Hotspot Mode:
 
 The hotspot mode can be enabled inside the settings menu of your system. You can decide if only running in the current session or on every system start.
 
@@ -58,7 +57,6 @@ The hotspot mode can be enabled inside the settings menu of your system. You can
 1. CS detect's (by it's ssid) your mobile's hotspot and shows the wifi button to connect your mobile.
 1. Push the wifi button and the system attempts to connect.
 1. That's it
-
 
 ## How to activate WiFi and Mobile Data at the same time? (CS acting as Hotspot)
 
