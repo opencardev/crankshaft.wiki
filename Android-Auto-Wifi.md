@@ -32,6 +32,14 @@ _Special note:_
 If you have an existing, functional `wpa_supplicant.conf` file you can use it within `/boot/crankshaft/`.
 If the `wpa_supplicant.conf` file is detected it will not be overwritten wtih credentials from `/boot/crankshaft/crankshaft_env.sh` (only params like country are checked without changing the credential section)
 
+## Enabling Android Auto over WiFi with Crankshaft in Client mode?
+
+1. Make sure your mobile hotspot is running and CS has connected.
+1. CS detect's (by it's SSID) your mobile's hotspot and shows the WiFi button to connect your mobile.
+1. Push the wifi button and the system attempts to connect.
+
+That's it!
+
 # Hotspot Mode:
 
 The hotspot mode can be enabled inside the settings menu of your system. You can decide if only running in the current session or on every system start.
@@ -44,24 +52,15 @@ The hotspot mode can be enabled inside the settings menu of your system. You can
   Visit `Settings` -> `BT / WiFi` -> `Wifi Setup` and tick `Enable` at `Start system in Hotspot Mode`.
 - Reboot or start manually like described in session.
 
-# Enabling Android Auto over WiFi
+# Enabling Android Auto over WiFi with Crankshaft in Hotspot mode
 
-After connecting Crankshaft over WiFi in either Client or Hotspot mode, there's one last step required to connect to the Android Auto _projection_:
+After connecting your phone to the `CRANKSAFT-NG` WiFi network, there's one last step required to receive the Android Auto _projection_ on your Crankshaft head unit:
 
 1. Launch Android Auto on your phone
 1. [Enable Android Auto developer mode](/opencardev/crankshaft/wiki/Enabling-Android-Auto-developer-mode)
 1. Delete all known cars via **&#9776;** hamburger menu -> Settings -> Connected cars -> overflow menu dots -> **Forget all cars** (once-off requirement)
-1. In Android Auto, open **&#9776;** hamburger menu -> Settings -> Info -> overflow menu dots -> Start head unit server
-  ![](https://4.bp.blogspot.com/-lEauwzpYdwo/Vd4EYrlUhaI/AAAAAAAAB-w/2hVw-IQcJIY/s1600/image01.png)
+1. In Android Auto, open **&#9776;** hamburger menu -> Settings -> Info -> overflow menu dots -> Start head unit server ![](https://4.bp.blogspot.com/-lEauwzpYdwo/Vd4EYrlUhaI/AAAAAAAAB-w/2hVw-IQcJIY/s1600/image01.png)
 1. In Crankshaft, push the WiFi button - if there is only one client the system tries to auto connect your mobile phone.
 1. If more than one client select the correct one and push connect.
-
-That's it!
-
-## How to use Android Auto over WiFi with CS as Client (your mobile as Hotspot)?
-
-1. Make sure your mobile hotspot is running and CS has connected.
-1. CS detect's (by it's SSID) your mobile's hotspot and shows the WiFi button to connect your mobile.
-1. Push the wifi button and the system attempts to connect.
 
 That's it!
