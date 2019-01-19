@@ -44,12 +44,10 @@ The hotspot mode can be enabled inside the settings menu of your system. You can
   Visit `Settings` -> `BT / WiFi` -> `Wifi Setup` and tick `Enable` at `Start system in Hotspot Mode`.
 - Reboot or start manually like described in session.
 
+# Enabling Android Auto over WiFi
 
-## How to use Android Auto over WiFi with CS as Hotspot?
+After connecting Crankshaft over WiFi in either Client or Hotspot mode, there's one last step required to connect to the Android Auto _projection_:
 
-1. Check section Hotspot Mode and decide how to run.
-1. Connect your phone to the `CRANKSHAFT-NG` (Crankshaft's hotspot SSID) network
-1. Make sure your phone allows mobile data to be active while WiFi is on
 1. Launch Android Auto on your phone
 1. [Enable Android Auto developer mode](/opencardev/crankshaft/wiki/Enabling-Android-Auto-developer-mode)
 1. Delete all known cars via **&#9776;** hamburger menu -> Settings -> Connected cars -> overflow menu dots -> **Forget all cars** (once-off requirement)
