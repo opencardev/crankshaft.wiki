@@ -12,6 +12,7 @@
 * [Custom Buttons](https://github.com/opencardev/crankshaft/wiki/Custom-Buttons)
 * [Wireless Mode](https://github.com/opencardev/crankshaft/wiki/Android-Auto-Wifi)
 * [Brightness Sensor](https://github.com/opencardev/crankshaft/wiki/Brightness-Sensor)
+* [Media Player](https://github.com/opencardev/crankshaft/wiki/Media-Player)
 * [Online Update](https://github.com/opencardev/crankshaft/wiki/Online-Updates)
 ## Crankshaft Classic
 * [Home](https://github.com/opencardev/crankshaft/wiki)
