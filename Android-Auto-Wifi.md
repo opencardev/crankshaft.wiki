@@ -29,7 +29,7 @@ You will notice two sets of SSID and PSK:
 
 _Special note:_
 If you have an existing, functional `wpa_supplicant.conf` file you can use it within `/boot/crankshaft/`.
-If the `wpa_supplicant.conf` file is detected it will not be overwritten wtih credentials from `/boot/crankshaft/crankshaft_env.sh` (only params like country are checked without changing the credential section)
+If the `wpa_supplicant.conf` file is detected it will not be overwritten with credentials from `/boot/crankshaft/crankshaft_env.sh` (only params like country are checked without changing the credential section)
 
 ## Enabling Android Auto over WiFi with Crankshaft in Client mode
 
