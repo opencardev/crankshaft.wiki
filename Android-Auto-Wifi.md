@@ -8,7 +8,7 @@ In addition, prior to Crankshaft Alpha1, only one set of WiFi credentials was us
 
 Since Alpha1, Crankshaft now allows two sets of WiFi credentials.
 
-Crankshaft WiFi can operate in one of two different modes:
+Crankshaft WiFi can operate in one of two modes:
 
 1) **Hotspot:** Crankshaft becomes a hotspot for your mobile phone to connect to
 
