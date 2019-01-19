@@ -21,12 +21,12 @@ To use Client Mode you need to set up your WiFi credentials in `/boot/crankshaft
 You will notice two sets of SSID and PSK:
 
 - If you only want to use your home network to get SSH and internet access use `WIFI_SSID=` and `WIFI_PSK=`
-- If you want to use your phone's Hotspot use `WIFI2_SSID=` and `WIFI2_PSK=`
-  (This is needed to let the system know that this is your phone's hotspot)
+- If you want to use your phone's hotspot use `WIFI2_SSID=` and `WIFI2_PSK=`
+  (this is needed to let the system know that this is your phone's hotspot)
 - If you want to use both enter both but make sue they are not identical!
-  (The system will use the available network. Optional you can force one of both inside the settings menu)
+  (the system will use the available network. Optional you can force one of both inside the settings menu)
 - Don't forget to enter your wifi country code at `WIFI_COUNTRY=`
-- If credentials are entered set `WIFI_UPDATE_CONFIG=1`: this will force Crankshaft to regenerate your `wpa_supplicant.conf`, the file Crankshaft uses to authenticate WiFi connections
+- If credentials are entered set `WIFI_UPDATE_CONFIG=1`: this will force Crankshaft to regenerate your `/boot/crankshaft/wpa_supplicant.conf`, the file Crankshaft uses to handle WiFi connections
 
 _Special note:_
 If you have an existing, functional `wpa_supplicant.conf` file you can use it within `/boot/crankshaft/`.
