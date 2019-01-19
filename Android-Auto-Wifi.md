@@ -1,4 +1,4 @@
-NOTE: This page is being re-written. GitHub does not provide a drafting tool so re-writes are done on-the-fly. This note will be removed when the re-write is finished (at least, by me!).
+**NOTE: This page is being re-written. GitHub does not provide a drafting tool so re-writes are done on-the-fly. This note will be removed when the re-write is finished (at least, by me!).**
 
 Starting with the Pre9 version, a Crankshaft head unit has been able to receive the Android Auto _projection_, from your phone, over WiFi instead of a USB cable.
 
@@ -57,11 +57,13 @@ The hotspot mode can be enabled inside the settings menu of your system. You can
 ![](https://4.bp.blogspot.com/-lEauwzpYdwo/Vd4EYrlUhaI/AAAAAAAAB-w/2hVw-IQcJIY/s1600/image01.png)
 1. In Crankshaft, push the WiFi button - if there is only one client the system tries to auto connect your mobile phone.
 1. If more than one client select the correct one and push connect.
-1. That's it
 
-## How to use Android Auto over WiFi with CS as Client (Your mobile as Hotspot)?
+That's it!
+
+## How to use Android Auto over WiFi with CS as Client (your mobile as Hotspot)?
 
 1. Make sure your mobile hotspot is running and CS has connected.
-1. CS detect's (by it's ssid) your mobile's hotspot and shows the wifi button to connect your mobile.
+1. CS detect's (by it's SSID) your mobile's hotspot and shows the WiFi button to connect your mobile.
 1. Push the wifi button and the system attempts to connect.
-1. That's it
+
+That's it!
