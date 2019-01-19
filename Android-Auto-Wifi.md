@@ -57,20 +57,3 @@ The hotspot mode can be enabled inside the settings menu of your system. You can
 1. CS detect's (by it's ssid) your mobile's hotspot and shows the wifi button to connect your mobile.
 1. Push the wifi button and the system attempts to connect.
 1. That's it
-
-## How to activate WiFi and Mobile Data at the same time? (CS acting as Hotspot)
-
-### Samsung (S8): 
-
-Enable "Developer Options" > "Networking" > "Keep Mobile data turned on" > ON
-
-![Samsung Photo](https://i.imgur.com/tQtqFiC.png)
-
-### ASUS Zenfone 2
-
-(AFAIK, no special setting required)
-
-- Toggle `WiFi`
-- Toggle `Mobile data`
-
-If it works, be happy. If not, there's nothing we can do, currently.
