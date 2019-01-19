@@ -56,16 +56,24 @@ The hotspot mode can be enabled inside the settings menu of your system. You can
 After connecting your phone to the `CRANKSAFT-NG` WiFi network, there's one last step required to receive the Android Auto _projection_ on your Crankshaft head unit:
 
 1. Launch Android Auto on your phone
-1. [Enable Android Auto developer mode](/opencardev/crankshaft/wiki/Enabling-Android-Auto-developer-mode)
-1. Delete all known cars via **&#9776;** hamburger menu -> Settings -> Connected cars -> overflow menu dots -> **Forget all cars** (once-off requirement)
-1. In Android Auto ...
-  1 tap the **&#9776;** hamburger menu
-  1 tap Settings
-1.1 tap Info
-1.1 tap the overflow menu dots
-1.2 tap `Start head unit server`
-![](https://4.bp.blogspot.com/-lEauwzpYdwo/Vd4EYrlUhaI/AAAAAAAAB-w/2hVw-IQcJIY/s1600/image01.png)
-1. In Crankshaft, push the WiFi button - if there is only one client the system tries to auto connect your mobile phone.
-1. If more than one client select the correct one and push connect.
+2. [Enable Android Auto developer mode](/opencardev/crankshaft/wiki/Enabling-Android-Auto-developer-mode)
+3. Delete all known cars (a once-off requirement) via:
 
-That's it!
+* tap the **&#9776;** hamburger menu
+* tap Settings
+* tap Connected cars
+* tap overflow menu dots 
+* tap `Forget all cars`
+
+4. In Android Auto:
+
+* tap the **&#9776;** hamburger menu
+* tap Settings
+* tap Info
+* tap the overflow menu dots
+* tap `Start head unit server`
+
+![](https://4.bp.blogspot.com/-lEauwzpYdwo/Vd4EYrlUhaI/AAAAAAAAB-w/2hVw-IQcJIY/s1600/image01.png)
+
+5. In Crankshaft, push the WiFi button - if there is only one client the system tries to auto connect your mobile phone.
+6. If more than one client select the correct one and push connect.
