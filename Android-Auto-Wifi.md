@@ -13,7 +13,7 @@ Crankshaft WiFi can operate in one of two modes:
 1. **Hotspot:** Crankshaft becomes a hotspot for your mobile phone to connect to
 2. **Client:** Crankshaft connects to a WiFi network such as your mobile running as a hotspot or home router
 
-# Client Mode:
+# Client Mode
 
 To use Client Mode you need to set up your WiFi credentials in `/boot/crankshaft/crankshaft_env.sh`
 
@@ -39,7 +39,7 @@ If the `wpa_supplicant.conf` file is detected it will not be overwritten wtih cr
 
 That's it!
 
-# Hotspot Mode:
+# Hotspot Mode
 
 The hotspot mode can be enabled inside the settings menu of your system. You can decide if only running in the current session or on every system start.
 
@@ -51,7 +51,7 @@ The hotspot mode can be enabled inside the settings menu of your system. You can
   Visit `Settings` -> `BT / WiFi` -> `Wifi Setup` and tick `Enable` at `Start system in Hotspot Mode`.
 - Reboot or start manually like described in session.
 
-# Enabling Android Auto over WiFi with Crankshaft in Hotspot mode
+## Enabling Android Auto over WiFi with Crankshaft in Hotspot mode
 
 After connecting your phone to the `CRANKSAFT-NG` WiFi network, there's one last step required to receive the Android Auto _projection_ on your Crankshaft head unit:
 
