@@ -15,7 +15,7 @@ To begin updating, tap the update button and a dialog will appear with a table l
 
 Each component with a new version available has a red button you can tap to update that component.
 
-\* _Please note: individual component update buttons will only be active if a new image is not yet available as a new system version will include the other components, thereby superceding the need for individual updates._
+\* _Please note: individual component update buttons will only be active if a new system version is not yet available as a new system version will include the other components, thereby superceding the need for individual updates._
 
 # Updating via SSH terminal
 
