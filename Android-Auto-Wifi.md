@@ -1,4 +1,16 @@
-Starting with the Pre9 version, a Crankshaft head unit can receive the Android Auto _projection_ from your phone over WiFi, instead of a USB cable, by acting as a WiFi hotspot or client.
+NOTE: This page is being re-written. GitHub does not provide a drafting tool so re-writes are done on-the-fly. This note will be removed when the re-write is finished (at least, by me!).
+
+Starting with the Pre9 version, a Crankshaft head unit has been able to receive the Android Auto _projection_, from your phone, over WiFi instead of a USB cable.
+
+However, the practicality of using Crankshaft over WiFi was limited to phones that allowed concurrent WiFi and Mobile Data. The Android Auto _projection_ would be broadcast from phone to Crankshaft and the phone's Mobile Data used for supplying internet connectivity to provide mapping, streaming downloads, etc.
+
+In addition, prior to Crankshaft Alpha1, only one set of WiFi credentials was usable at a time. This made switching WiFi modes difficult if, for example, a user would like to use one set of credentials for Client Mode to connect to a home or public WiFi router whilst parked, and to their phone's hotspot mode to use Mobile Data whilst driving.
+
+Since Alpha1, Crankshaft now allows for two sets of WiFi credentials.
+
+Regardless of WiFi mode (Client or Hotspot), Crankshaft requires manual editing of the `/boot/crankshaft/crankshaft_env.sh` text file to enter WiFi credentials, from which the required `/boot/crankshaft/wpa_supplicant.conf` WiFi configuration file is generated (unless you have a `wpa_supplicant.conf` file in place that you prepared earlier).
+
+
 
 Crankshaft WiFi can operate in one of two different modes:
 
