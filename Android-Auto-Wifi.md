@@ -6,7 +6,7 @@ However, the practicality of using Crankshaft over WiFi was limited to phones th
 
 In addition, prior to Crankshaft Alpha1, only one set of WiFi credentials was usable at a time. This made switching WiFi modes difficult if, for example, a user would like to use one set of credentials for Client Mode to connect to a home or public WiFi router whilst parked, and to their phone's hotspot mode to use Mobile Data whilst driving.
 
-Since Alpha1, Crankshaft now allows for two sets of WiFi credentials.
+Since Alpha1, Crankshaft now allows two sets of WiFi credentials.
 
 Regardless of WiFi mode (Client or Hotspot), Crankshaft requires manual editing of the `/boot/crankshaft/crankshaft_env.sh` text file to enter WiFi credentials, from which the required `/boot/crankshaft/wpa_supplicant.conf` WiFi configuration file is generated (unless you have a `wpa_supplicant.conf` file in place that you prepared earlier).
 
