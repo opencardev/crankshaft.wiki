@@ -1,28 +1,28 @@
 Starting with the Pre9 version, a Crankshaft head unit can receive the Android Auto _projection_ from your phone over WiFi, instead of a USB cable, by acting as a WiFi hotspot or client.
 
-Crankshaft can work in two different modes:
+Crankshaft WiFi can operate in one of two different modes:
 
-1) **Hotspot:** Crankshaft open's a hotspot where your mobile phone can connect to
+1) **Hotspot:** Crankshaft opens a hotspot for your mobile phone to connect to
 
-2) **Client:** using an available Wifi network such as your home network or your mobile hotspot
+2) **Client:** Crankshaft connects to an available WiFi network such as your mobile running in as a hotspot
 
 # Client Mode:
 
-To use the client mode you need to setup your wifi credentials in `/boot/crankshaft/crankshaft_env.sh`
+To use the Client Mode you need to setup your WiFi credentials in `/boot/crankshaft/crankshaft_env.sh`
 
-You will notice two sets of ssid and psk:
+You will notice two sets of SSID and PSK:
 
-- If you only wan't to use your home network to get ssh and internet access use `WIFI_SSID=` and `WIFI_PSK=`
-- If you wan't to use your phone's Hotspot use `WIFI2_SSID=` and `WIFI2_PSK=`
+- If you only want to use your home network to get SSH and internet access use `WIFI_SSID=` and `WIFI_PSK=`
+- If you want to use your phone's Hotspot use `WIFI2_SSID=` and `WIFI2_PSK=`
   (This is needed to let the system know that this is your phone's hotspot)
-- If you wan't to use both enter both but make sue they are not identical!
+- If you want to use both enter both but make sue they are not identical!
   (The system will use the available network. Optional you can force one of both inside the settings menu)
 - Don't forget to enter your wifi country code at `WIFI_COUNTRY=`
-- If credentials are entered set `WIFI_UPDATE_CONFIG=1`: this will force a regen of your wpa_supplicant.conf.
+- If credentials are entered set `WIFI_UPDATE_CONFIG=1`: this will force Crankshaft to regenerate your `wpa_supplicant.conf`, the file Crankshaft uses to authenticate WiFi connections
 
 _Special note:_
-If you have a ready to use wpa_supplicant.conf you can copy it to `/boot/crankshaft`.
-If the conf file is detected it will be used without override it by credentials from crankshaft_env.sh (only params like country are checked without changing the credential section)
+If you have an existing, functional `wpa_supplicant.conf` file you can use it within `/boot/crankshaft/`.
+If the `wpa_supplicant.conf` file is detected it will not be overwritten wtih credentials from `/boot/crankshaft/crankshaft_env.sh` (only params like country are checked without changing the credential section)
 
 # Hotspot Mode:
 
