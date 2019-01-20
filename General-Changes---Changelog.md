@@ -2,27 +2,32 @@
 
 # Alpha
 
-### Alpha2 | 2019-01-19-crankshaft-ng-984C6D2.zip
+## Alpha2 | 2019-01-19-crankshaft-ng-984C6D2.zip
 
-- Fix wifi issues
-- Switched to direct param readings without autoapp_helper
-- Hide network info while player is visible
-- Auto refresh for system info and network info (inside settings)
-- Player button controls
-- Extend config options for rpi cam
-- Black bg in rearcam mode
-- Some bluetooth reworks
-- Skip zip unpack of update files if same version
-- Allow permamently disable safety warning
-- Support for internet radio streams
-- Optimize aa device handling
+**_New_**: Allow permanent disabling of safety warning
+- Optimized Android Auto device handling
+- Skip unpacking update zip files if not a newer version
 - Hint if screen is locked (no timeout) on main screen
+- Switched to direct param readings without autoapp_helper
+- Auto refresh system and network information in Settings app
 
-Build highlights:
-- Player button controls
-- Support for internet radio streams
+### Media Player
 
-### Alpha1 | 2019-01-06-crankshaft-ng-A8FAA7E.zip
+- **_New_**: Support for internet radio!
+- **_New_**: Player control buttons
+- Hide network information while player is visible
+
+### Cameras
+
+- Extend config options for RPi cam
+- Black background in rearcam mode
+
+### Wireless
+
+- Fixed WiFi issues
+- Some Bluetooth refactoring
+
+## Alpha1 | 2019-01-06-crankshaft-ng-A8FAA7E.zip
 
 - A lot of fixes and optimisations across the whole system
 - Allow updating from USB sticks labelled `CSSTORAGE`, no need for a separate stick for updating and media
