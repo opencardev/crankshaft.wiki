@@ -44,10 +44,6 @@ _Note: please re enter your passwords and add `WIFI_UPDATE_CONFIG=1` on a new li
 - Optional network info on home screen
 - Apply alpha control to old style menu, too
 
-Build highlights:
-- use hotspot from mobile phone (reverse WiFi)
-- online update (openauto, csmt, udev rules, full system image)
-
 # Pre-alpha
 
 ## Pre16 | 2018-12-21-crankshaft-ng-9E72D3D.zip
