@@ -50,7 +50,7 @@ Build highlights:
 
 # Pre-alpha
 
-### Pre16 | 2018-12-21-crankshaft-ng-9E72D3D.zip
+## Pre16 | 2018-12-21-crankshaft-ng-9E72D3D.zip
 
 - Day/Night by RTC can now be disabled (only show time)
 - Optimized, extended logging
@@ -74,7 +74,7 @@ Build highlights:
 - Info box for CSSTORAGE added (on the CS Base tab)
 - Add option to show/hide player while auto play is triggered
 
-### Pre15 | 2018-12-07-crankshaft-ng-E9028A9
+## Pre15 | 2018-12-07-crankshaft-ng-E9028A9
 
 - Alias 'csmt' for command 'crankshaft'
 - Shorter fs commands for crankshaft like
@@ -104,7 +104,7 @@ Build Highlights:
 
 Note: Android Auto wifi is still buggy and won't work as expected.
 
-### Pre14 | 2018-11-24-crankshaft-ng-363CAE5.zip
+## Pre14 | 2018-11-24-crankshaft-ng-363CAE5.zip
 
 - Full rework of usb handling
   - Devices are now fully handled by udev which
@@ -129,7 +129,7 @@ Note: Android Auto wifi is still buggy and won't work as expected.
 - Instant use of changed GUI settings like clock visible etc.
 - More dynamic main GUI (tiles) / reduced custom buttons to 6
 
-### Pre13 | 2018-10-20-crankshaft-ng-A7DD682.zip
+## Pre13 | 2018-10-20-crankshaft-ng-A7DD682.zip
 
 - Ignore MacOS-specific files during USB updates #247
 - Added option to skip USB device detection during boot to provide a small boot time speed improvement
@@ -144,12 +144,12 @@ Note: Android Auto wifi is still buggy and won't work as expected.
 - Added preload package
 - Screen now remains awake while offline media is playing
 
-### Pre13-1 | 2018-10-24-crankshaft-ng-02865AB.zip
+## Pre13-1 | 2018-10-24-crankshaft-ng-02865AB.zip
 
 - Bugfix release
 - Failed start of openauto fixed.
 
-### Pre12 | 2018-10-05-crankshaft-ng-839AAA9.zip
+## Pre12 | 2018-10-05-crankshaft-ng-839AAA9.zip
 
 - Keep screen on while aa wifi is connected (please report back fails)
 - Clear gui to prevent from unwanted touch input while screen
@@ -163,7 +163,7 @@ Note: Android Auto wifi is still buggy and won't work as expected.
   excluding home dir redirect to CSSTORAGE which will stay available
 - Audiotest via csmt and gui - Record 5 secs via mic and playback
 
-### Pre11 | 2018-09-28-crankshaft-ng-D3279BA.zip
+## Pre11 | 2018-09-28-crankshaft-ng-D3279BA.zip
 
 - add back a Pulseaudio module which caused trouble on some soundcards [#220](https://github.com/opencardev/crankshaft/issues/220)
 - Fixed Pulseaudio multiple cards warning during boot
@@ -194,7 +194,7 @@ Note: Android Auto wifi is still buggy and won't work as expected.
 - CPU governor setting changed back to _performance_, for better latency
 - Allow higher ignition delay time
 
-### Pre10 | 2018-09-21-crankshaft-ng-CA77914.zip
+## Pre10 | 2018-09-21-crankshaft-ng-CA77914.zip
 
 - final fix RTC / `fake-hwclock` fully removed
 - cleanups and remove duplicated calls inside scripts
@@ -221,7 +221,7 @@ MP3 Features:
 - Currently MP3 folders are scanned on startup of OpenAuto
   An extended use for hotplugging USB sticks will be included in next build(s)
 
-### Pre9 | 2018-09-14-crankshaft-ng-F6184EB.zip
+## Pre9 | 2018-09-14-crankshaft-ng-F6184EB.zip
 
 - restyled settings menu
 - no ignition shutdown while phone connected via cable or bluetooth (#219)
@@ -244,7 +244,7 @@ MP3 Features:
 - Connected devices list (IPs) can be updated in connect dialog
 - Lot's of smaller fixes i forgot :-)
 
-### Pre8-1 | 2018-09-04-crankshaft-ng-EA64959.zip
+## Pre8-1 | 2018-09-04-crankshaft-ng-EA64959.zip
 
 Bugfix release:
 
@@ -252,7 +252,7 @@ Bugfix release:
 - slow GUI fixed
 - audio problems fixed by removing problematic Pulseaudio params
 
-### Pre8 | 2018-08-31-crankshaft-ng-A009157.zip
+## Pre8 | 2018-08-31-crankshaft-ng-A009157.zip
 
 - Updated Pulseaudio params to hopefully enhance sound quality
 - Add `/boot/crankshaft/custom/` to backup restore during flash
@@ -274,14 +274,14 @@ Bugfix release:
 - CSMT can now control day/night state (`crankshaft state day|night`)
 - OpenAuto will now restart after a crash
 
-### Pre7 | 2018-08-24-crankshaft-ng-41EC137.zip
+## Pre7 | 2018-08-24-crankshaft-ng-41EC137.zip
 
 - A lot of bugfixes and optimizations
 - Added python serial library request #205
 - EGL now respects overscan settings
 - Bootup can (not must) be a bit faster now by reworks of usbdetect service
 
-### Pre6 | 2018-08-17-crankshaft-ng-DF972BC.zip
+## Pre6 | 2018-08-17-crankshaft-ng-DF972BC.zip
 
 - Fix start mode. Start mode is now again day without rtc
 - Initial support for Bluetooth - auto pairing, auto reconnect after boot, A2DP streaming through RPi (auto pair on first 120 secs / after this time you have to push the bluetooth symbol on mainscreen to make it pairable again Currently hfp not working - it's work in progress so please be patient...
@@ -290,13 +290,13 @@ Bugfix release:
 - Add `/boot/crankshaft/custom_brightness_command` to backup/restore path list
 - Small fixes
 
-### Pre5-1 | 2018-08-11-crankshaft-ng-38F2EEF.zip
+## Pre5-1 | 2018-08-11-crankshaft-ng-38F2EEF.zip
 
 - Removed handling of WiFi credentials. This caused some breaks - sorry.
   Only the SSID which is configured is shown now. Setup must be done like before in `/boot/crankshaft/crankshaft_env.sh`
 - Setup for RPi-Cam module was added
 
-### Pre5 | 2018-08-10-crankshaft-ng-56D1948.zip
+## Pre5 | 2018-08-10-crankshaft-ng-56D1948.zip
 
 - Brightness slider not accessible fixed
 - Reorganize settings menu
@@ -314,7 +314,7 @@ Bugfix release:
 - Fixed startup state day/night if RTC is used
 - For Kodi users: GUI will now show a black image while Kodi is running to prevent unwanted OpenAuto GUI sections displaying behind videos or dimmed Kodi GUI
 
-### Pre4 | 2018-08-03-crankshaft-ng-937374A.zip
+## Pre4 | 2018-08-03-crankshaft-ng-937374A.zip
 
 - Hardware setup via GUI / Setup for audio DAC's and RTC's can be done via GUI
 - IQaudIO DAC's added / some general setup optimizations for DAC's
@@ -329,7 +329,7 @@ Bugfix release:
 - Added shutdown by ignition - GPIO must be low for Delay time to trigger shutdown
 - Ignition shutdown and timer shutdown will now save last settings/status
 
-### Pre3 | 2018-07-13-crankshaft-ng-9B0FBA9.zip
+## Pre3 | 2018-07-13-crankshaft-ng-9B0FBA9.zip
 
 - Fixes / cleanups
 - Extended settings with full config for GPIOs | day/night time | EGL/X11 | flipped/unflipped | timer adjustment
@@ -339,7 +339,7 @@ Bugfix release:
 - GUI rework
 - Performance tuning OS
 
-### Pre2 | 2018-07-08-crankshaft-ng-D28B897.zip
+## Pre2 | 2018-07-08-crankshaft-ng-D28B897.zip
 
 - Rework external storage "RECORD" to "CSSTORAGE" to also address #133
   Now permanent storage is available for system
@@ -355,7 +355,7 @@ Bugfix release:
 - Inclusion of additional redirects to tmpfs
 - Fixed audio volume restore by changed handling
 
-### Pre1 | 2018-07-01-crankshaft-ng-C223D7B.zip (1st published pre release)
+## Pre1 | 2018-07-01-crankshaft-ng-C223D7B.zip (1st published pre release)
 
 - Added day/night switching to OpenAuto GUI. It also triggers Android Auto to day/night on connect.
 - Dashcam/Rearcam with RPi cam module
