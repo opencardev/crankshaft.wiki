@@ -232,7 +232,7 @@ Password (default) `1234567890`
 
 ## CS Base
 
-![](https://i.imgur.com/r05kgJI.png)
+![](https://i.imgur.com/4SMonCy.png)
 
 ### System Information
 
