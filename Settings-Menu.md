@@ -414,6 +414,10 @@ Resolution `720`
 
 ### Bluetooth
 
+- `none`
+- builtin
+- external
+
 > Here you can select the internal Raspberry Pi Bluetooth adaptor, an external Bluetooth adapter, or none.
 
 ### SDCard OC
