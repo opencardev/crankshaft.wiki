@@ -51,7 +51,7 @@ Which side of the road do you drive on in your region?
 
 ## Video
 
-![](https://i.imgur.com/J0OkXVm.png)
+![](https://i.imgur.com/qUEaBNx.png)
 
 ### Frame rate
 
