@@ -4,7 +4,7 @@
 
 ## Alpha2 | 2019-01-19-crankshaft-ng-984C6D2.zip
 
-**_New_**: Allow permanent disabling of safety warning
+- **_New_**: Allow permanent disabling of safety warning
 - Optimized Android Auto device handling
 - Skip unpacking update zip files if not a newer version
 - Hint if screen is locked (no timeout) on main screen
