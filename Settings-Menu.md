@@ -2,7 +2,7 @@
 
 ## General
 
-![](https://i.imgur.com/lvsieJu.png)
+![](https://i.imgur.com/kXpKfZO.png)
 
 ### Handedness of traffic
 
