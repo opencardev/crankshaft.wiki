@@ -406,7 +406,7 @@ _Note:_ If you select `none` the RTC config will be removed.
 
 &#9744; FlipY
 
-Rotation &#8451; `0`
+Rotation &deg; `0`
 
 Resolution `720`
 
