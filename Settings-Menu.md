@@ -2,7 +2,7 @@
 
 ## General
 
-![](https://i.imgur.com/PVCmahh.png)
+![](https://i.imgur.com/lvsieJu.png)
 
 ### Handedness of traffic
 
@@ -10,6 +10,10 @@ Which side of the road do you drive on in your region?
 
 - `Left-hand drive`
 - Right-hand drive
+
+### Safety Warning
+
+&#9744; Don't show again
 
 ### GUI
 
