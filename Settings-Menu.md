@@ -134,32 +134,53 @@ _Note:_ To prevent an ineffective initial volume level, if the current volume is
 
 ## Input
 
-![](https://i.imgur.com/htoRkU9.png)
+![](https://i.imgur.com/2ZiNWjV.png)
+
+### General
 
 &#9745; Enable touchscreen
 
 > Toggle touch screen input for the Raspberry Pi.
 
-### Buttons
+&#9744; Show cursor (needs reboot!)
 
-- &#9744; Play
-- &#9744; Pause
-- &#9744; Toggle play
-- &#9744; Next track
-- &#9744; Previous track
-- &#9744; Home
-- &#9744; Phone
-- &#9744; Call end
-- &#9744; Voice command
-- &#9744; Left
-- &#9744; Right 
-- &#9744; Up
-- &#9744; Down
-- &#9744; Scroll wheel
-- &#9744; Back
-- &#9744; Enter
+> Enable a cursor for use with touch pad remote controls
+
+### Button Controls Android Auto
+
+- &#9744; Play [X]
+- &#9744; Pause [C]
+- &#9744; Toggle play [B]
+- &#9744; Next track [N]
+- &#9744; Enter [Enter]
+- &#9744; Previous track [V]
+- &#9744; Home [H]
+- &#9744; Phone [P]
+- &#9744; Call end [O]
+- &#9744; Voice command [M]
+- &#9744; Left [Left]
+- &#9744; Right [Right]
+- &#9744; Up [Up]
+- &#9744; Down {Down]
+- &#9744; Scroll wheel [1] / [2]
+- &#9744; Back [Esc]
 
 > Allows mapping of keyboard keys to Android Auto actions.
+
+### Button Controls Android Auto
+
+&#9744; Enable Controls
+
+- Play [X]
+- Pause [C]
+- Toggle Play [B]
+- Home [H]
+- Next track [N]
+- Previous track [V]
+- Next album [A]
+- Previous album [L]
+
+> Allows mapping of keyboard keys to Crankshaft Media Player actions.
 
 ## BT / WiFi
 
