@@ -355,7 +355,7 @@ _Note:_ Requires configured realtime clock (RTC) hardware.
 
 ## CS HW
 
-![](https://i.imgur.com/ZDsh0FY.png)
+![](https://i.imgur.com/ESlrYqx.png)
 
 ### System time
 
@@ -363,11 +363,17 @@ Hour
 
 Minute
 
+[Set current time now!]
+
+[NTP Sync]
+
 ### Hardware Setup
 
 > Set up additional hardware attached on top (HAT) devices you may have installed, including selected digital to analogue converters (DAC) and realtime clocks (RTC).
 
 ### DAC
+
+`Raspberry Pi - Onboard`
 
 > This list contains the DAC devices Crankshaft can set up. If a supported DAC is detected, it will be pre-selected from this list.
 
@@ -376,6 +382,8 @@ Minute
 _Note:_ If you select `custom` the default input and output devices are removed from Pulseaudio `/etc/pulseaudio/client.conf` and volume control sliders will not work because Crankshaft doesn't know which device should be controlled. The config for Crankshaft-supported DACs will be removed from `/boot/config.txt`.
 
 ### RTC
+
+`none`
 
 > This list contains the RTC devices Crankshaft can set up. If a supported RTC is detected, it will be pre-selected from the list. To set it up select your RTC, check the box `Exec setup on save` and save.
 
@@ -389,7 +397,20 @@ _Note:_ If you select `none` the RTC config will be removed.
 
 ### RPi-Cam
 
+- `none`
+- enabled
+
 > Toggle RPi-Cam module
+
+&#9744; FlipX
+
+&#9744; FlipY
+
+Rotation &#8451; `0`
+
+Resolution `720`
+
+> Adjust RPi-Cam (reversing camera) settings
 
 ### Bluetooth
 
