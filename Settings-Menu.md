@@ -51,7 +51,7 @@ Which side of the road do you drive on in your region?
 
 ## Video
 
-![](https://i.imgur.com/eZoGyqO.png)
+![](https://i.imgur.com/J0OkXVm.png)
 
 ### Frame rate
 
@@ -86,7 +86,7 @@ Margin height: `0`
 
 ### Android Auto Screen DPI
 
-`100`
+`140`
     
 > This changes the size of the objects on the screen (Android Auto, not the main gui), soft buttons, cards, etc ... Larger values will increase the size.
 
