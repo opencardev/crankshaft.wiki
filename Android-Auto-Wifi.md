@@ -4,31 +4,35 @@ Starting with the Pre9 version, a Crankshaft head unit has been able to receive 
 
 However, the practicality of using Crankshaft over WiFi was limited to phones that allowed concurrent WiFi and Mobile Data. The Android Auto _projection_ would be broadcast from phone to Crankshaft and the phone's Mobile Data used for supplying internet connectivity to provide mapping, streaming downloads, etc.
 
-In addition, prior to Crankshaft Alpha1, only one set of WiFi credentials was usable at a time. This made switching WiFi modes difficult if, for example, a user would like to use one set of credentials for Client Mode to connect to a home or public WiFi router whilst parked, and to their phone's hotspot mode to use Mobile Data whilst driving.
+In addition, prior to Crankshaft Alpha1, only one set of WiFi credentials was usable at a time. This meant it was not possible to use Client Mode and one set of credentials for connecting to a home or public WiFi router, whilst parked, and a second set of credentials for connecting to your phone's hotspot mode to use Mobile Data whilst driving.
 
-To set up WiFi in Crankshaft, you need to edit the `/boot/crankshaft/crankshaft_env.sh` file, most likely over an SSH connection, to add network credentials.
+To set up WiFi in Crankshaft, you need to edit the `/boot/crankshaft/crankshaft_env.sh` file, most likely over an SSH connection using a text editor such as `nano`.
+
+_Note:_ The `/boot/` partition will need to be unlocked from read-only mode via `csmt boot unlock` before you can save changes to your `/boot/crankshaft/crankshaft_env.sh` file.
 
 # WiFi country code
 
 In both Client and Hotspot modes, Crankshaft will need to use the appropriate country code for your region.
 
-Whilst you can set the WiFi country code in the `Settings` app on the `BT / WiFi` tab, you can also set it while editing the `/boot/crankshaft/crankshaft_env.sh` file, such as when adding WiFi credentials as described below, by adding your [two-letter (uppercase) country code](https://www.arubanetworks.com/techdocs/InstantWenger_Mobile/Advanced/Content/Instant%20User%20Guide%20-%20volumes/Country_Codes_List.htm) to this line:
+Whilst you can set the WiFi country code in the `Settings` app on the `BT / WiFi` tab, you can also set it while editing the `/boot/crankshaft/crankshaft_env.sh` file, such as when adding WiFi credentials as described below, by appending your [two-letter (uppercase) country code](https://www.arubanetworks.com/techdocs/InstantWenger_Mobile/Advanced/Content/Instant%20User%20Guide%20-%20volumes/Country_Codes_List.htm) to this line:
 
 - `WIFI_COUNTRY=`
 
 # Forcing an update
 
-Once you have set your WiFi credentials by editing the `/boot/crankshaft/crankshaft_env.sh` file (as described below), regeneration of the `/boot/crankshaft/wpa_supplicant.conf` file Crankshaft uses for WiFi networking will be required. To force Crankshaft to regenerate this file, edit the following line in your `/boot/crankshaft/crankshaft_env.sh` file from:
+Once you have set your WiFi credentials by editing the `/boot/crankshaft/crankshaft_env.sh` file (as described below), regeneration of the `/boot/crankshaft/wpa_supplicant.conf` file Crankshaft uses for WiFi networking will be required. 
+
+To force Crankshaft to regenerate this the `/boot/crankshaft/wpa_supplicant.conf` file, edit the following line in your `/boot/crankshaft/crankshaft_env.sh` file, from:
 
 - `WIFI_UPDATE_CONFIG=0`
 
-to
+... to:
 
 - `WIFI_UPDATE_CONFIG=1`
 
 _Special note:_
 If you have an existing, functional `wpa_supplicant.conf` file you can use it within `/boot/crankshaft/`.
-If the `wpa_supplicant.conf` file is detected it will not be overwritten with credentials from `/boot/crankshaft/crankshaft_env.sh` (only params like country are checked without changing the credential section)
+If the `wpa_supplicant.conf` file is detected it will not be overwritten with credentials from `/boot/crankshaft/crankshaft_env.sh` (only params like country are checked without changing the credential section).
 
 Crankshaft WiFi can operate in one of two modes:
 
@@ -39,7 +43,11 @@ Crankshaft WiFi can operate in one of two modes:
 
 Since Alpha1, Crankshaft can use two sets of WiFi credentials in Client Mode.
 
-To use Client Mode you need to set up your WiFi credentials in `/boot/crankshaft/crankshaft_env.sh`, most likely via SSH using a text editor such as `nano`. The `crankshaft_env.sh` file contains a lot of settings including default `"sample"` settings for `WIFI`. Since Alpha1, two sets of SSID (network name) and PSK (network password) are supported:
+To use Client Mode you need to enter your WiFi credentials in the `/boot/crankshaft/crankshaft_env.sh` file.
+
+Default `"sample"` settings for `WIFI` may already be in place.
+
+Since Alpha1, two sets of SSID (network name) and PSK (network password) are supported.
 
 ## Connecting to a WiFi router
 
@@ -50,20 +58,25 @@ To connect to a WiFi router such as a home, work or public router, edit the firs
 
 ## Connecting to your phone's WiFi hotspot
 
-To connect to your phone's WiFi hotspot edit the second pair of credentials:
+To connect to your phone's WiFi hotspot, edit the second pair of credentials:
 
 - `WIFI2_SSID="sample"`
 - `WIFI2_PSK="sample"`
  
-## Setting up two Client networks
+## Setting up two Client Mode networks
 
-To set up a choice between two Client mode WiFi networks, edit both sets of credentials. 
+To set up a choice between two Client Mode WiFi networks, edit both sets of credentials:
+
+- `WIFI_SSID="sample"`
+- `WIFI_PSK="sample"`
+- `WIFI2_SSID="sample"`
+- `WIFI2_PSK="sample"`
 
 As long as the credentials are distinctly unique, Crankshaft will automatically use the stronger network signal if both networks are available. 
 
 Alternatively, you can force which Client mode WiFi network you wish to use in the `Settings` app, on the `BT / WiFi` tab.
 
-## Enabling Android Auto over WiFi with Crankshaft in Client mode
+## Enabling Android Auto over WiFi with Crankshaft in Client Mode
 
 1. Make sure your mobile phone's hotspot mode is active
 1. Crankshaft will attempt to automatically connect to your phone's hotspot network (via SSID) and, if successful, display a WiFi button on the home screen
