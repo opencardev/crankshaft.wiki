@@ -10,7 +10,7 @@ In addition, prior to Crankshaft Alpha1, only one set of WiFi credentials was us
 
 In both Client and Hotspot modes, Crankshaft will need to use the appropriate country code for your region.
 
-Whilst you can set the WiFi country code in the `Settings` app on the `BT/ WiFi` tab, you can also set it while editing the `/boot/crankshaft/crankshaft_env.sh` file by adding the country code to this line:
+Whilst you can set the WiFi country code in the `Settings` app on the `BT / WiFi` tab, you can also set it while editing the `/boot/crankshaft/crankshaft_env.sh` file, such as when adding WiFi credentials as described below, by adding your [two-letter (uppercase) country code](https://www.arubanetworks.com/techdocs/InstantWenger_Mobile/Advanced/Content/Instant%20User%20Guide%20-%20volumes/Country_Codes_List.htm) to this line:
 
 - `WIFI_COUNTRY=`
 
