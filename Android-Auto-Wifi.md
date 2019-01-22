@@ -36,7 +36,7 @@ If the `wpa_supplicant.conf` file is detected it will not be overwritten with cr
 
 Crankshaft WiFi can operate in one of two modes:
 
-1. **Client:** Crankshaft connects to a WiFi network, such as a your home router, or your phone running in hotspot mode
+1. **Client:** Crankshaft connects to a router (home, work, public) or your phone's hotspot
 2. **Hotspot:** Crankshaft becomes a hotspot for your mobile phone to connect to
 
 # Client Mode
