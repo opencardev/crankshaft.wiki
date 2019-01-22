@@ -5,10 +5,10 @@
 * Hardware
   * [Bluetooth](https://github.com/opencardev/crankshaft/wiki/Bluetooth)
   * [Brightness Sensor](https://github.com/opencardev/crankshaft/wiki/Brightness-Sensor)
-  * [Custom Buttons](https://github.com/opencardev/crankshaft/wiki/Custom-Buttons)
   * [Supported RPI's](https://github.com/opencardev/crankshaft/wiki/Supported-RPi's)
 * Configuration
   * [Audio Setup](https://github.com/opencardev/crankshaft/wiki/Audio-Setup)
+  * [Custom Buttons](https://github.com/opencardev/crankshaft/wiki/Custom-Buttons)
   * [External Storage](https://github.com/opencardev/crankshaft/wiki/External-Storage)
   * [Settings Menu](https://github.com/opencardev/crankshaft/wiki/Settings-Menu)
 * Features
