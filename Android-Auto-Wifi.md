@@ -15,17 +15,47 @@ Crankshaft WiFi can operate in one of two modes:
 
 # Client Mode
 
-To use Client Mode you need to set up your WiFi credentials in `/boot/crankshaft/crankshaft_env.sh`
+To use Client Mode you need to set up your WiFi credentials in `/boot/crankshaft/crankshaft_env.sh`, most likely via SSH using a text editor such as `nano`. The `crankshaft_env.sh` file contains a lot of settings including default `"sample"` settings for `WIFI`. Since Alpha1, two sets of SSID (network name) and PSK (network password) are supported:
 
-You will notice two sets of SSID and PSK:
+## Connecting to a WiFi router
 
-- If you only want to use your home network to get SSH and internet access use `WIFI_SSID=` and `WIFI_PSK=`
-- If you want to use your phone's hotspot use `WIFI2_SSID=` and `WIFI2_PSK=`
-  (this is needed to let the system know that this is your phone's hotspot)
-- If you want to use both enter both but make sue they are not identical!
-  (the system will use the available network. Optional you can force one of both inside the settings menu)
-- Don't forget to enter your wifi country code at `WIFI_COUNTRY=`
-- If credentials are entered set `WIFI_UPDATE_CONFIG=1`: this will force Crankshaft to regenerate your `/boot/crankshaft/wpa_supplicant.conf`, the file Crankshaft uses to handle WiFi connections
+To connect to a WiFi router such as a home, work or public router, edit the first pair of credentials:
+
+- `WIFI_SSID="sample"`
+- `WIFI_PSK="sample"`
+
+## Connecting to your phone's WiFi hotspot
+
+To connect to your phone's WiFi hotspot edit the second pair of credentials:
+
+- `WIFI2_SSID="sample"`
+- `WIFI2_PSK="sample"`
+ 
+## Setting up two Client networks
+
+To have the option to use two Client mode WiFi networks, edit both sets of credentials. 
+
+As long as the credentials are distinctly unique, Crankshaft will automatically use the stronger network signal if both networks are available. 
+
+Alternatively, you can force which Client mode WiFi network you wish to use in the `Settings` app, on the `BT / WiFi` tab.
+
+# WiFi country code
+
+In both Client and Hotspot modes, Crankshaft will need to use the appropriate country code for your region.
+
+Whilst you can set the WiFi country code in the `Settings` app on the `BT/ WiFi` tab, you can also set it while editing the `/boot/crankshaft/crankshaft_env.sh` file by adding the country code to this line:
+
+- `WIFI_COUNTRY=`
+
+# Forcing an update
+
+If you have set your WiFi credentials by editing the `/boot/crankshaft/crankshaft_env.sh` file (as described above), regeneration of the `/boot/crankshaft/wpa_supplicant.conf` file Crankshaft uses for WiFi networking will be required. To force Crankshaft to regenerate this file, edit the following line in your `/boot/crankshaft/crankshaft_env.sh` file from:
+
+- `WIFI_UPDATE_CONFIG=0`
+
+to
+
+- `WIFI_UPDATE_CONFIG=1`
 
 _Special note:_
 If you have an existing, functional `wpa_supplicant.conf` file you can use it within `/boot/crankshaft/`.
