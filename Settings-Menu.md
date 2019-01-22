@@ -212,9 +212,7 @@ Show network info on mainscreen
 
 ### Wifi Mode
 
-&#9744; Client Mode
-
-&#9745; Run Hotspot
+&#x25e6; Client Mode &#x2022; Run Hotspot
 
 Force Client Network To Use
 
