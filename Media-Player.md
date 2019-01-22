@@ -1,7 +1,9 @@
-Crankshaft has a builtin media player which supports the most common audio formats.
+Crankshaft has a built-in media player with support for common audio formats.
 
-## What is supported:
-The following audio formats are currently playable from storage:
+## What is supported
+
+The following audio formats are currently playable from `CSSTORAGE`:
+
 * mp3
 * flac
 * aac
@@ -14,10 +16,11 @@ Since `Alpha-2` you can also listen to mp3-streams (see below).
 ## How to add your media for playback?
 
 You can store your media files in `/Music` in the following locations:
-- On internal SD-card (`CSSTORAGE`)
-- On an external USB storage device
 
-Note that the `Music`-folder should be in the root of the drive. The name is case sensitive. Subfolders inside the `Music` folder are detected as album folders containing media files.
+- On the internal MicroSD card 
+- On an external USB storage device labelled `CSSTORAGE` 
+
+Note that the `Music` folder should be in the root of the drive. The name is case sensitive. Subfolders inside the `Music` folder are detected as album folders containing media files.
 
 External USB storage can be used hot plug. On connect new media is scanned and on remove it is cleaned up from the player. For `CSSTORAGE` this is not the case.
 
