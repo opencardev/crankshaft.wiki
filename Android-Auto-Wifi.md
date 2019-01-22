@@ -1,6 +1,6 @@
 **NOTE: This page is being re-written. GitHub does not provide a drafting tool so re-writes are done on-the-fly. This note will be removed when the re-write is finished (at least, by me!).**
 
-Starting with the Pre9 version, a Crankshaft head unit has been able to receive the Android Auto _projection_, from your phone, over WiFi instead of a USB cable.
+Starting with the Pre9 version, a Crankshaft head unit has been able to receive the Android Auto _projection_ from your phone over WiFi instead of a USB cable.
 
 However, the practicality of using Crankshaft over WiFi was limited to phones that allowed concurrent WiFi and Mobile Data. The Android Auto _projection_ would be broadcast from phone to Crankshaft and the phone's Mobile Data used for supplying internet connectivity to provide mapping, streaming downloads, etc.
 
