@@ -6,7 +6,27 @@ However, the practicality of using Crankshaft over WiFi was limited to phones th
 
 In addition, prior to Crankshaft Alpha1, only one set of WiFi credentials was usable at a time. This made switching WiFi modes difficult if, for example, a user would like to use one set of credentials for Client Mode to connect to a home or public WiFi router whilst parked, and to their phone's hotspot mode to use Mobile Data whilst driving.
 
-Since Alpha1, Crankshaft now allows two sets of WiFi credentials.
+# WiFi country code
+
+In both Client and Hotspot modes, Crankshaft will need to use the appropriate country code for your region.
+
+Whilst you can set the WiFi country code in the `Settings` app on the `BT/ WiFi` tab, you can also set it while editing the `/boot/crankshaft/crankshaft_env.sh` file by adding the country code to this line:
+
+- `WIFI_COUNTRY=`
+
+# Forcing an update
+
+Once you have set your WiFi credentials by editing the `/boot/crankshaft/crankshaft_env.sh` file (as described below), regeneration of the `/boot/crankshaft/wpa_supplicant.conf` file Crankshaft uses for WiFi networking will be required. To force Crankshaft to regenerate this file, edit the following line in your `/boot/crankshaft/crankshaft_env.sh` file from:
+
+- `WIFI_UPDATE_CONFIG=0`
+
+to
+
+- `WIFI_UPDATE_CONFIG=1`
+
+_Special note:_
+If you have an existing, functional `wpa_supplicant.conf` file you can use it within `/boot/crankshaft/`.
+If the `wpa_supplicant.conf` file is detected it will not be overwritten with credentials from `/boot/crankshaft/crankshaft_env.sh` (only params like country are checked without changing the credential section)
 
 Crankshaft WiFi can operate in one of two modes:
 
@@ -14,6 +34,8 @@ Crankshaft WiFi can operate in one of two modes:
 2. **Client:** Crankshaft connects to a WiFi network such as your mobile running as a hotspot or home router
 
 # Client Mode
+
+Since Alpha1, Crankshaft can use two sets of WiFi credentials in Client Mode.
 
 To use Client Mode you need to set up your WiFi credentials in `/boot/crankshaft/crankshaft_env.sh`, most likely via SSH using a text editor such as `nano`. The `crankshaft_env.sh` file contains a lot of settings including default `"sample"` settings for `WIFI`. Since Alpha1, two sets of SSID (network name) and PSK (network password) are supported:
 
@@ -38,28 +60,6 @@ To have the option to use two Client mode WiFi networks, edit both sets of crede
 As long as the credentials are distinctly unique, Crankshaft will automatically use the stronger network signal if both networks are available. 
 
 Alternatively, you can force which Client mode WiFi network you wish to use in the `Settings` app, on the `BT / WiFi` tab.
-
-# WiFi country code
-
-In both Client and Hotspot modes, Crankshaft will need to use the appropriate country code for your region.
-
-Whilst you can set the WiFi country code in the `Settings` app on the `BT/ WiFi` tab, you can also set it while editing the `/boot/crankshaft/crankshaft_env.sh` file by adding the country code to this line:
-
-- `WIFI_COUNTRY=`
-
-# Forcing an update
-
-If you have set your WiFi credentials by editing the `/boot/crankshaft/crankshaft_env.sh` file (as described above), regeneration of the `/boot/crankshaft/wpa_supplicant.conf` file Crankshaft uses for WiFi networking will be required. To force Crankshaft to regenerate this file, edit the following line in your `/boot/crankshaft/crankshaft_env.sh` file from:
-
-- `WIFI_UPDATE_CONFIG=0`
-
-to
-
-- `WIFI_UPDATE_CONFIG=1`
-
-_Special note:_
-If you have an existing, functional `wpa_supplicant.conf` file you can use it within `/boot/crankshaft/`.
-If the `wpa_supplicant.conf` file is detected it will not be overwritten with credentials from `/boot/crankshaft/crankshaft_env.sh` (only params like country are checked without changing the credential section)
 
 ## Enabling Android Auto over WiFi with Crankshaft in Client mode
 
