@@ -1,16 +1,20 @@
 **NOTE: This page is being re-written. GitHub does not provide a drafting tool so re-writes are done on-the-fly. This note will be removed when the re-write is finished (at least, by me!).**
 
-Starting with the Pre9 version, a Crankshaft head unit has been able to receive the Android Auto _projection_ from your phone over WiFi instead of a USB cable.
+Since the 9th Pre-Alpha version, Crankshaft can receive an Android Auto _projection_ from your phone over WiFi instead of a USB cable.
 
-However, the practicality of using Crankshaft over WiFi was limited to phones that allowed concurrent WiFi and Mobile Data. The Android Auto _projection_ would be broadcast from phone to Crankshaft and the phone's Mobile Data used for supplying internet connectivity to provide mapping, streaming downloads, etc.
+However, the practicality of using Crankshaft over WiFi was limited to phones that allowed concurrent WiFi and Mobile Data. The Android Auto _projection_ would be broadcast from phone to Crankshaft and the phone's Mobile Data used for supplying internet connectivity to provide mapping, streaming downloads, etc. As some Android phone OEMs choose to limit or block concurrent WiFi and Mobile Data, Android Auto over WiFi was not practical for users of these phones.
 
-In addition, prior to Crankshaft Alpha1, only one set of WiFi credentials was usable at a time. This meant it was not possible to use Client Mode and one set of credentials for connecting to a home or public WiFi router, whilst parked, and a second set of credentials for connecting to your phone's hotspot mode to use Mobile Data whilst driving.
+In addition, prior to Crankshaft Alpha1, only one set of WiFi credentials was usable at a time. Therefore Crankshaft could not connect to your phone's WiFi hotspot, to use Mobile Data whilst on the move, and connect to your home, work or a public WiFi router when parked to potentially save on expensive Mobile Data fees.
+
+Crankshaft Alpha1 has addressed these issues by enabling two sets of credentials in Client Mode whilst Hotspot Mode now has default credentials to enable easier testing should you wish to continue using Hotspot Mode.
+
+# Crankshaft WiFi setup
 
 To set up WiFi in Crankshaft, you need to edit the `/boot/crankshaft/crankshaft_env.sh` file, most likely over an SSH connection using a text editor such as `nano`.
 
 _Note:_ The `/boot/` partition will need to be unlocked from read-only mode via `csmt boot unlock` before you can save changes to your `/boot/crankshaft/crankshaft_env.sh` file.
 
-# WiFi country code
+## WiFi country code
 
 In both Client and Hotspot modes, Crankshaft will need to use the appropriate country code for your region.
 
@@ -18,7 +22,7 @@ Whilst you can set the WiFi country code in the `Settings` app on the `BT / WiFi
 
 - `WIFI_COUNTRY=`
 
-# Forcing an update
+## Forcing an update
 
 Once you have set your WiFi credentials by editing the `/boot/crankshaft/crankshaft_env.sh` file (as described below), regeneration of the `/boot/crankshaft/wpa_supplicant.conf` file Crankshaft uses for WiFi networking will be required. 
 
@@ -34,6 +38,8 @@ _Special note:_
 If you have an existing, functional `wpa_supplicant.conf` file you can use it within `/boot/crankshaft/`.
 If the `wpa_supplicant.conf` file is detected it will not be overwritten with credentials from `/boot/crankshaft/crankshaft_env.sh` (only params like country are checked without changing the credential section).
 
+## Choosing Crankshaft's WiFi mode
+
 Crankshaft WiFi can operate in one of two modes:
 
 1. **Client:** Crankshaft connects to a router (home, work, public) or your phone's hotspot
@@ -41,13 +47,9 @@ Crankshaft WiFi can operate in one of two modes:
 
 # Client Mode
 
-Since Alpha1, Crankshaft can use two sets of WiFi credentials in Client Mode.
-
-To use Client Mode you need to enter your WiFi credentials in the `/boot/crankshaft/crankshaft_env.sh` file.
+To use Client Mode you need to enter WiFi credentials in the `/boot/crankshaft/crankshaft_env.sh` file.
 
 Default `"sample"` settings for `WIFI` may already be in place.
-
-Since Alpha1, two sets of SSID (network name) and PSK (network password) are supported.
 
 ## Connecting to a WiFi router
 
@@ -72,9 +74,11 @@ To set up a choice between two Client Mode WiFi networks, edit both sets of cred
 - `WIFI2_SSID="sample"`
 - `WIFI2_PSK="sample"`
 
-As long as the credentials are distinctly unique, Crankshaft will automatically use the stronger network signal if both networks are available. 
+### Priority
 
-Alternatively, you can force which Client mode WiFi network you wish to use in the `Settings` app, on the `BT / WiFi` tab.
+As long as the credentials are unique, Crankshaft will automatically use the stronger network signal if both networks are available. 
+
+Alternatively, you can force which Client Mode WiFi network you wish to use in the `Settings` app, on the `BT / WiFi` tab,  under the `Wifi Mode` section.
 
 ## Enabling Android Auto over WiFi with Crankshaft in Client Mode
 
