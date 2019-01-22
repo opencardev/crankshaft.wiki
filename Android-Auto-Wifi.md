@@ -6,6 +6,8 @@ However, the practicality of using Crankshaft over WiFi was limited to phones th
 
 In addition, prior to Crankshaft Alpha1, only one set of WiFi credentials was usable at a time. This made switching WiFi modes difficult if, for example, a user would like to use one set of credentials for Client Mode to connect to a home or public WiFi router whilst parked, and to their phone's hotspot mode to use Mobile Data whilst driving.
 
+To set up WiFi in Crankshaft, you need to edit the `/boot/crankshaft/crankshaft_env.sh` file, most likely over an SSH connection, to add network credentials.
+
 # WiFi country code
 
 In both Client and Hotspot modes, Crankshaft will need to use the appropriate country code for your region.
@@ -30,8 +32,8 @@ If the `wpa_supplicant.conf` file is detected it will not be overwritten with cr
 
 Crankshaft WiFi can operate in one of two modes:
 
-1. **Hotspot:** Crankshaft becomes a hotspot for your mobile phone to connect to
-2. **Client:** Crankshaft connects to a WiFi network such as your mobile running as a hotspot or home router
+1. **Client:** Crankshaft connects to a WiFi network, such as a your home router, or your phone running in hotspot mode
+2. **Hotspot:** Crankshaft becomes a hotspot for your mobile phone to connect to
 
 # Client Mode
 
