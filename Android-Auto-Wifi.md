@@ -55,7 +55,7 @@ To connect to your phone's WiFi hotspot edit the second pair of credentials:
  
 ## Setting up two Client networks
 
-To have the option to use two Client mode WiFi networks, edit both sets of credentials. 
+To set up a choice between two Client mode WiFi networks, edit both sets of credentials. 
 
 As long as the credentials are distinctly unique, Crankshaft will automatically use the stronger network signal if both networks are available. 
 
