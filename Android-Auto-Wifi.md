@@ -84,15 +84,27 @@ Alternatively, you can force which Client mode WiFi network you wish to use in t
 
 # Hotspot Mode
 
-The hotspot mode can be enabled inside the settings menu of your system. You can decide if only running in the current session or on every system start.
+## Starting Crankshaft's Hotspot Mode temporarily
 
-## Running in current session:
-   Visit `Settings` -> `BT / WiFi` -> `Wifi Mode` and select `Run Hotspot`.
-   This will start the hotspot and you can connect with your mobile phone (SSID and password is shown inside `Network Information`)
+1. Tap the `Settings` button
+2. Tap the `BT / WiFi` tab
+3. Under `Wifi Mode`, tap `Run Hotspot`
 
-## Start hotspot on every system start:
-  Visit `Settings` -> `BT / WiFi` -> `Wifi Setup` and tick `Enable` at `Start system in Hotspot Mode`.
-- Reboot or start manually like described in session.
+Crankshaft will immediately attempt to initialize WiFi in Hotspot Mode and if successful, the SSID and Password (PSK) credentials required to connect to Crankshaft (from your phone, tablet, laptop, etc) will be displayed within the Network Information section. These credentials will be the following defaults unless you have changed them by editing the `/boot/crankshaft/crankshaft_env.sh` file:
+
+- SSID: `CRANKSHAFT-NG`
+- Password: `1234567890`
+
+4. Tap the Save button
+
+## Starting Crankshaft in Hotspot Mode permanently
+
+1. Tap the `Settings` button
+2. Tap the `BT / WiFi` tab
+3. Under `Wifi Setup`, tick `Enable` alongside `Start system in Hotspot Mode`
+4. Tap the Save button
+5. Tap the Power button
+6. Tap the Reboot button
 
 ## Enabling Android Auto over WiFi with Crankshaft in Hotspot mode
 
