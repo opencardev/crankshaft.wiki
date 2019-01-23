@@ -78,12 +78,6 @@ As long as the credentials are unique, Crankshaft will automatically use the str
 
 Alternatively, you can force which Client Mode WiFi network you wish to use in the `Settings` app, on the `BT / WiFi` tab,  under the `Wifi Mode` section.
 
-## Enabling Android Auto over WiFi with Crankshaft in Client Mode
-
-1. Make sure your mobile phone's hotspot mode is active
-1. Crankshaft will attempt to automatically connect to your phone's hotspot network (via SSID) and, if successful, display a WiFi button on the home screen
-1. Push the WiFi button and Crankshaft will attempt to receive the Android Auto _projection_ from your phone
-
 # Hotspot Mode
 
 ## Starting Crankshaft's Hotspot Mode temporarily
@@ -108,7 +102,7 @@ Crankshaft will immediately attempt to initialize WiFi in Hotspot Mode and if su
 5. Tap the Power button
 6. Tap the Reboot button
 
-## Enabling Android Auto over WiFi with Crankshaft in Hotspot mode
+# Enabling Android Auto over WiFi with Crankshaft
 
 After connecting your phone to the `CRANKSAFT-NG` WiFi network, there's one last step required to receive the Android Auto _projection_ on your Crankshaft head unit:
 
@@ -132,5 +126,12 @@ After connecting your phone to the `CRANKSAFT-NG` WiFi network, there's one last
 
 ![](https://4.bp.blogspot.com/-lEauwzpYdwo/Vd4EYrlUhaI/AAAAAAAAB-w/2hVw-IQcJIY/s1600/image01.png)
 
-5. In Crankshaft, push the WiFi button - if there is only one client the system tries to auto connect your mobile phone.
-6. If more than one client select the correct one and push connect.
+5. In Crankshaft, push the WiFi button on the top left of the home screen
+
+Crankshaft will attempt to automatically connect to the Android Auto _projection_ on your phone.
+
+If, after a delay, Android Auto takes over the screen on your Crankshaft head unit, you're up and running!
+
+If Crankshaft is unable to detect the Android Auto _projection_ automatically, a dialog will appear with a list of detected IP addresses. Choose the IP address of the device (most likely your phone) running Android Auto and tap `Connect`.
+
+After a delay, Android Auto should take over the Crankshaft screen and you're up and running!
