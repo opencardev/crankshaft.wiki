@@ -3,7 +3,7 @@
 1. Download the `zip` file of the latest version available at the top of [the Releases section](https://github.com/opencardev/crankshaft/releases), under [the Code tab](https://github.com/opencardev/crankshaft)
 1. Unpack the zip to a temporary location
 1. Write the `.img` file to your SD card, for example with Win32DiskImager (on Windows) 
-1. Insert the SD card into your Pi
+1. Insert the MicroSD card into your Pi
 
 Thats it.
 
@@ -25,10 +25,10 @@ Two methods are available:
 1. During startup the USB stick which is containing your zip (or `.img` and the `.md5`) will be detected
 1. If flash file is a zip it will be unpacked to the USB stick
 1. Now the system is preparing the flash mode and backing up default config files. When finished, it will reboot into flash mode
-8. The system starts now to flash the sd card
+8. The system starts now to flash the MicroSD card
 9. After successfull flash the `config.txt` and `crankshaft_env.sh` will be restored to ensure your display is working again if custom settings are needed for your display
 10. System is rebooting again in normal mode
-11. During first boot some intial setup processes are run, including resizing your SD card (2nd partition)
+11. During first boot some intial setup processes are run, including resizing your MicroSD card (2nd partition)
 12. After initial setup your backup is restored from USB stick
 13. Now all is done and your system will boot normally with the new software version
 14. The USB stick is no longer needed and can be removed
