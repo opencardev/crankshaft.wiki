@@ -1,8 +1,8 @@
 ## CSSTORAGE
 
-By default Crankshaft runs in read-only mode to prevent damage to the file system from sudden power interruptions. However this precaution prevents using any extra storage available on the SD card running your Crankshaft head unit. 
+By default Crankshaft runs in read-only mode to prevent damage to the file system from sudden power interruptions. However, this precaution prevents using any extra storage available on the MicroSD card running your Crankshaft head unit. 
 
-To provide permament storage, Crankshaft is configured to recognise and auto mount any USB stick where a  partition labelled `CSSTORAGE` is detected.
+To provide permament storage, Crankshaft is configured to recognise and auto mount any USB stick where a partition labelled `CSSTORAGE` is detected.
 
 ## Preparation
 
@@ -19,4 +19,4 @@ To provide permament storage, Crankshaft is configured to recognise and auto mou
 
 In addition to any storage needs you may have, `/media/CSSTORAGE` is also currently used for storing dashcam recordings.
 
-Since the Pre10 release, `/media/CSSTORAGE/Music/` is one location Crankshaft will scan for music to play in the new mp3 player.
+Since the Pre10 release, `/media/CSSTORAGE/Music/` is one location Crankshaft will scan for music to play in the new Media Player.
