@@ -2,7 +2,7 @@
 
 1. Download the `zip` file of the latest version available at the top of [the Releases section](https://github.com/opencardev/crankshaft/releases), under [the Code tab](https://github.com/opencardev/crankshaft)
 1. Unpack the zip to a temporary location
-1. Write the `.img` file to your SD card, for example with Win32DiskImager (on Windows) 
+1. Write the `.img` file to your MicroSD card, for example with Win32DiskImager (on Windows) 
 1. Insert the MicroSD card into your Pi
 
 Thats it.
