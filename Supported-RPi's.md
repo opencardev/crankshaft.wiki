@@ -1,9 +1,9 @@
-Working:
+Supported:
 
-- **Raspberry Pi3** (recommended)
-- Raspberry Pi2 will also work.
+- **Raspberry Pi 3** (recommended)
+- Raspberry Pi 2
 
 Not Supported:
 
-All single core RPi's (armv6):
-They are to slow and Qt5 is compiled with a min of RPi2.
+All single-core RPi's (armv6):
+They are too slow and `Qt5` is compiled with a min of RPi2.
