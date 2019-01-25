@@ -1,4 +1,4 @@
-**_Latest Public_**: [Alpha-1 | 2019-01-06-crankshaft-ng-A8FAA7E.zip](https://github.com/opencardev/crankshaft/releases/download/csng-alpha1/2019-01-06-crankshaft-ng-A8FAA7E.zip)
+**_Latest Public_**: [Alpha-2 | 2019-01-19-crankshaft-ng-984C6D2.zip](https://github.com/opencardev/crankshaft/releases/tag/csng-alpha2)
 
 # Alpha
 
