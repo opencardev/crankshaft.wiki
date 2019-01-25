@@ -5,5 +5,5 @@ Supported:
 
 Not Supported:
 
-All single-core RPi's (armv6):
+All single-core RPi's (`armv6`). 
 They are too slow and `Qt5` is compiled with a min of RPi2.
