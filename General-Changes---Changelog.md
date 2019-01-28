@@ -1,6 +1,22 @@
-**_Latest Public_**: [Alpha-2 | 2019-01-19-crankshaft-ng-984C6D2.zip](https://github.com/opencardev/crankshaft/releases/tag/csng-alpha2)
+**_Latest Public_**: [Alpha-3 | 2019-01-27-crankshaft-ng-6B8A704.zip](https://github.com/opencardev/crankshaft/releases/tag/csng-alpha3)
 
 # Alpha
+
+## Alpha3 | 2019-01-27-crankshaft-ng-6B8A704.zip
+What's new:
+- Samba server to allow network shares for some cs related parts
+  (Start manually with button inside settings menu)
+- EXP, AWB, FPS and auto recording for dashcam via gui settings
+  Additional res / switch to python3
+- Exclude system image update if no csstorage present
+- Optinal usb webcam as rearcam with cam_overlay by meekys
+- SD overclock removed
+- Fix bg on exit from rearcam while inside media player
+- Current title in player set to bigger size if enough space available
+
+Build highlights:
+- Samba server to allow network shares for some cs related parts
+- Optinal usb webcam as rearcam with cam_overlay by meekys
 
 ## Alpha2 | 2019-01-19-crankshaft-ng-984C6D2.zip
 
