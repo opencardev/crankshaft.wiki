@@ -6,7 +6,9 @@ To provide permament storage, Crankshaft is configured to recognise and auto mou
 
 ## Preparation
 
-1. Format your USB stick using the FAT32, EXT(2|3|4), NTFS, or EXFAT file systems
+1. Format your USB stick using the FAT32, EXT(2|3|4), NTFS, or EXFAT file systems<br>
+   (It's recommended to use a native supported linux compatible filesystem to prevent from problems.<br>
+    This is FAT32 and EXT(2|3|4))
 1. Ensure the formatted partition is labeled `CSSTORAGE`
 
 ## Using
