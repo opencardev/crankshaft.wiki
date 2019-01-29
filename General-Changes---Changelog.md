@@ -4,7 +4,7 @@
 
 ## Alpha3 | 2019-01-27-crankshaft-ng-6B8A704.zip
 What's new:
-- Samba server to allow network shares for some CS related partsv(start manually with button inside settings menu)
+- Samba server to allow network shares for some CS related parts (start manually with button inside settings menu)
 - EXP, AWB, FPS and auto recording for dashcam via GUI settings
   Additional res / switch to python3
 - Exclude system image update if  `CSSTORAGE` is not available
