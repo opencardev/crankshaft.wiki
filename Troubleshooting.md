@@ -17,3 +17,11 @@ To resolve this problem, you can try:
 - upgrading your GPIO wires
 - powering your unit via the touchscreen's Micro-USB port instead of the Raspberry Pi's Micro-USB port
 - using the Official, 90-degree, Type-A to Micro-USB [Raspberry Pi Touch Screen USB Power Cable](https://www.modmypi.com/raspberry-pi/accessories-198/output-adaptors/adaptors-and-extension-cables/raspberry-pi-official-touch-screen-usb-power-cable)
+
+# Time is not remembered
+
+Unlike traditional motherboards, the Raspberry Pi does not have a Real Time Clock (RTC) and battery to save the time between reboots. 
+
+If you frequently connect to the internet, system time can be set dynamically via Network Time Protocol (NTP). You can also update the time manually via Settings, CS HW, NTP Sync.
+
+Alternatively, CS supports several hardware RTC add-ons.
