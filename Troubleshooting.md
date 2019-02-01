@@ -22,6 +22,6 @@ To resolve this problem, you can try:
 
 Unlike traditional motherboards, the Raspberry Pi does not have a Real Time Clock (RTC) and battery to save the time between reboots. 
 
-If you frequently connect to the internet, system time can be set dynamically via Network Time Protocol (NTP). You can also update the time manually via Settings, CS HW, NTP Sync.
+If you frequently connect to the internet, system time can be set dynamically via Network Time Protocol (NTP). You can also update the time manually via `Settings`, `CS HW`, [NTP-Sync].
 
 Alternatively, CS supports several hardware RTC add-ons.
