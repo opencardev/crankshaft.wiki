@@ -167,7 +167,7 @@ _Note:_ To prevent an ineffective initial volume level, if the current volume is
 
 > Allows mapping of keyboard keys to Android Auto actions.
 
-### Button Controls Android Auto
+### Button Controls Media Player
 
 &#9744; Enable Controls
 
