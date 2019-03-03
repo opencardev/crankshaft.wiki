@@ -1,6 +1,12 @@
-**_Latest Public_**: [Alpha-3 | 2019-01-27-crankshaft-ng-6B8A704.zip](https://github.com/opencardev/crankshaft/releases/tag/csng-alpha3)
+**_Latest Public_**: [Alpha-4 | 2019-03-03-crankshaft-ng-299C16C.zip](https://github.com/opencardev/crankshaft/releases/tag/csng-alpha4)
 
 # Alpha
+
+## Alpha4 | 2019-03-03-crankshaft-ng-299C16C.zip
+What's new:
+- Fix for disconnect from android auto after some seconds
+- Fix wifi connect from windows clients
+- Crash on start of openauto while connecting phone seems to be gone.
 
 ## Alpha3 | 2019-01-27-crankshaft-ng-6B8A704.zip
 What's new:
