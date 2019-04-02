@@ -18,6 +18,7 @@
   * [Online Update](https://github.com/opencardev/crankshaft/wiki/Online-Updates)
   * [Wireless Mode](https://github.com/opencardev/crankshaft/wiki/Android-Auto-Wifi)
   * [Samba Server](https://github.com/opencardev/crankshaft/wiki/Samba-Server)
+  * [Camera in Maps] (https://github.com/opencardev/crankshaft/wiki/Camera-in-Map)
 ## Crankshaft Classic
 * [Home](https://github.com/opencardev/crankshaft/wiki)
   * [Philosophy](https://github.com/opencardev/crankshaft/wiki/Project-philosophy)
