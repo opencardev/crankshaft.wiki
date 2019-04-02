@@ -9,8 +9,8 @@ This is based on the work from Everlanders (https://gist.github.com/Everlanders)
 - Pi camera DISABLED in Crankshaft
 - X11 Enabled (EGL makes the map flicker every second)
 - SSH Access to the device
-- Reboot the machine once you are sure all the settings are as above
 - A press button connected to a GPIO (take a note of which one it is)
+- Reboot the machine once you are sure all the settings are as above
 
 # How to
 SSH into the pi and log on. 
