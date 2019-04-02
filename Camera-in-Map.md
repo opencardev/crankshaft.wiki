@@ -1,7 +1,7 @@
 
-If you wish to have the camera in the map area - this is easy to do (I watch the horses in the back with it).
-
 This is based on the work from Everlanders (https://gist.github.com/Everlanders) and adapted to my specific needs - so very big thank you to Everlands and of course this project.
+
+It will allow you to have camera in maps. I have not worked on video recording etc... this is not something I require, but please feel free to add in (or add this function to the main app)
 
 # Prereq
 - Android Auto in Dev mode with 720p enabled
