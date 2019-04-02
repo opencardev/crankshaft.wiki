@@ -15,13 +15,20 @@ This is based on the work from Everlanders (https://gist.github.com/Everlanders)
 # How to
 SSH into the pi and log on. 
 Unlock the system OS
+
 `crankshaft system unlock` 
+
 Run the setup program
+
 `sudo rasp-config` 
+
 enable the camera under the interfaces and save
+
 Test the camera by running this
+
 `raspivid -t 0 -vf -h 480 -w 800`
-IF you have errors - resolve these errors prior to continuing
+
+IF you have errors (and no picture) - resolve these errors prior to continuing
 
 Adding the script
 Unlock the boot partition
@@ -34,11 +41,14 @@ create the file using this command
 Paste the code from https://gist.github.com/Beebock/fe722044e5098906e406b14aa286dd84 (my fork of the main code)
 As you an see from the code, it is also able to control the brightness - this I have not documented / used, however you will just need to add a button to the GPIO as declared at the front of the script.
 
-Add the script to the startup
-'sudo nano startup.py'
+Add the script to the startup.
+
+Edit the startup file.
+
+`sudo nano startup.py`
 
 Add this line
-import 'camera'
+`import 'camera'`
 
 _save and exit nano, reboot the pi._
 
