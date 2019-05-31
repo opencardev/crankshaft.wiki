@@ -8,7 +8,7 @@ The files must follow a `button_1`, `button_2` naming convention with a maximum 
 
 You can create the config files yourself or through the Crankshaft Management Tool, within a terminal:
 
-    crankshaft buttons 1
+    crankshaft buttons create 1
 
 ... for example, creates a config file for button 1 with default details, allowing you to then customize the button to your specific needs.
 
