@@ -2,6 +2,29 @@
 
 # Alpha
 
+## Alpha5 | 2019-06-08-crankshaft-ng-E2B068B.zip
+What's new:
+cs-ng:
+- switch to exfat-nofuse with dkms build system
+- Add password backup / recovery while updating to new version
+- update to newest raspbian
+- Some merges from pigen
+- Set boot partition fixed to 64MB
+- mp3 player select album via cover (auto creating cover cache in CSSTORAGE)
+  (covers can be placed as folder.png or folder.jpg inside the mp3 album folder)
+- RTC fixes
+- GUI adjustments
+- Auto resize backgrounds to match screen resolution
+- Ensure cleaning up old backups on all drives before creating a new one
+- Updte to Qt5.12.3
+
+csmt:
+- rework usb handling
+- add systemcheck
+  (currently rebuild dkms / check systemd udev mount flag / will be extended... )
+- standalone setup of timezone
+- add background resize option
+
 ## Alpha4 | 2019-03-03-crankshaft-ng-299C16C.zip
 What's new:
 - Fix for disconnect from android auto after some seconds
