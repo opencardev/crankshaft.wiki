@@ -1,4 +1,4 @@
-**_Latest Public_**: [Alpha-4 | 2019-03-03-crankshaft-ng-299C16C.zip](https://github.com/opencardev/crankshaft/releases/tag/csng-alpha4)
+**_Latest Public_**: [Alpha-5 | 2019-06-08-crankshaft-ng-E2B068B.zip](https://github.com/opencardev/crankshaft/releases/latest)
 
 # Alpha
 
