@@ -1,6 +1,11 @@
-**_Latest Public_**: [Alpha-5 | 2019-06-08-crankshaft-ng-E2B068B.zip](https://github.com/opencardev/crankshaft/releases/latest)
+**_Latest Public_**: [Alpha-5.1 | 2019-08-08-crankshaft-ng-E2B068B.zip](https://github.com/opencardev/crankshaft/releases/latest)
 
 # Alpha
+
+## Alpha5.1 | 2019-08-08-crankshaft-ng-E2B068B.zip
+What's new:
+- Fix for touch not working inside Android Auto
+- Verified operation with Android Auto UI update
 
 ## Alpha5 | 2019-06-08-crankshaft-ng-E2B068B.zip
 What's new:
