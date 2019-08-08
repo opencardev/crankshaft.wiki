@@ -9,6 +9,7 @@ What's new:
 
 ## Alpha5 | 2019-06-08-crankshaft-ng-E2B068B.zip
 What's new:
+
 cs-ng:
 - switch to exfat-nofuse with dkms build system
 - Add password backup / recovery while updating to new version
