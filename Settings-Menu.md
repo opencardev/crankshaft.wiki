@@ -314,7 +314,7 @@ _Note:_ If your screen goes to sleep tap the screen to reactivate and restart th
 
 - Android Pin `---`
 
-- Ignition Pin `---`
+- [Ignition Pin](https://github.com/opencardev/crankshaft/wiki/Boot,-reboot-and-shutdown-the-Pi-with-ignition-key) `---`
 
 - Delay `60`
 
