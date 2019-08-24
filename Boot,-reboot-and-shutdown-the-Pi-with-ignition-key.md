@@ -62,3 +62,7 @@ But if you turn the ignition OFF for just 2 seconds, then turn the ignition ON a
 I suggest setting the reboot time to 5 seconds and the shutdown time to 10 seconds to avoid unwanted reboots when starting your car's engine which causes the relay to lose power.
 
 Have Fun :)
+
+P.S. Note: Unfortunately GPIO3 is on the same pin as SCL. So if you keep this pin grounded with a relay when the pi is on, you can't use I2C.
+
+Also, note that the referenced shutdown_button script requires that you hold the "button" down 5 seconds, then release it. So you will have to modify it if you are just going to shut the ignition off and leave it off.
