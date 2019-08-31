@@ -7,6 +7,9 @@ What's new:
 - Fix for touch not working inside Android Auto
 - Verified operation with Android Auto UI update
 
+Known Issues:
+- X11 mode crashes. Workaround: `sudo apt install libxcb-icccm4 libxcb-image0 libxcb-keysyms1 libxcb-randr0 libxcb-render-util0 libxcb-shape0 libxcb-xinerama0`
+
 ## Alpha5 | 2019-06-08-crankshaft-ng-E2B068B.zip
 What's new:
 
