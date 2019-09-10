@@ -66,7 +66,7 @@ You'll need the following
 
 1. A Raspberry Pi: 
 
-    - The 3B or 3B+ models are the sensible choice.
+    - The 3B, 3B+ or 4B models are the sensible choice.
 
     - The Pi 2 would be suitable but lacks WiFi and Bluetooth onboard which could come in handy.
 
