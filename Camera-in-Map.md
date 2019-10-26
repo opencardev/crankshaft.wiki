@@ -20,7 +20,7 @@ Unlock the system OS
 
 Run the setup program
 
-`sudo rasp-config` 
+`sudo raspi-config` 
 
 enable the camera under the interfaces and save
 
