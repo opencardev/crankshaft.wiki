@@ -48,7 +48,7 @@ Edit the startup file.
 `sudo nano startup.py`
 
 Add this line
-`import 'camera'`
+`import camera`
 
 _save and exit nano, reboot the pi._
 
