@@ -5,6 +5,7 @@
 * Hardware
   * [Bluetooth](https://github.com/opencardev/crankshaft/wiki/Bluetooth)
   * [Brightness Sensor](https://github.com/opencardev/crankshaft/wiki/Brightness-Sensor)
+  * [TSL2591 Brightness Sensor](https://github.com/opencardev/crankshaft/wiki/TSL2591)
   * [Supported RPI's](https://github.com/opencardev/crankshaft/wiki/Supported-RPi's)
 * Configuration
   * [Audio Setup](https://github.com/opencardev/crankshaft/wiki/Audio-Setup)
@@ -39,4 +40,5 @@
   * [Berryboot Bootloader](https://github.com/opencardev/crankshaft/wiki/Crankshaft-and-Berryboot)
   * [Porting](https://github.com/opencardev/crankshaft/wiki/Porting-guide-for-new-hardware)
   * [Building](https://github.com/opencardev/crankshaft/wiki/Building-the-binary-blobs)
+  * [Ignition AND brightness](https://github.com/opencardev/crankshaft/wiki/Ignition-switch-AND-i2c-brightness)
 * [Et Cetera](https://github.com/opencardev/crankshaft/wiki/Hidden-tips,-tricks,-settings,-etc.)
