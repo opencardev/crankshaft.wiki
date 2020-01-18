@@ -17,7 +17,7 @@ Since Alpha2 you can also listen to mp3 streams (see below).
 
 Media files from an external USB storage device or `CSSTORAGE`, in a folder named `Music`, will be loaded into the Crankshaft Media Player when Crankshaft boots up.
 
-Note that the `Music` folder should be in the root of the drive. The name is case sensitive. Subfolders inside the `Music` folder are detected as album folders containing media files.
+Note that the `Music` folder should be in the root of the drive. The name is case sensitive. Subfolders inside the `Music` folder are detected as album folders containing media files.  Files that are not in subfolders will not be detected.
 
 External USB storage can be used hot plug. On connect new media is scanned and on remove it is cleaned up from the player. For `CSSTORAGE` this is not the case.
 
