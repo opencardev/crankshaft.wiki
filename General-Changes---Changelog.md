@@ -1,6 +1,10 @@
-**_Latest Public_**: [Alpha-5.1 | 2019-08-08-crankshaft-ng-E2B068B.zip](https://github.com/opencardev/crankshaft/releases/latest)
+**_Latest Public_**: [Alpha-5.2](https://github.com/opencardev/crankshaft/releases/latest)
 
 # Alpha
+
+## Alpha5.2 | 
+What's new:
+- Rebuilt using Buster
 
 ## Alpha5.1 | 2019-08-08-crankshaft-ng-E2B068B.zip
 What's new:
