@@ -1,10 +1,15 @@
-**_Latest Public_**: [Alpha-5.2](https://github.com/opencardev/crankshaft/releases/latest)
+**_Latest Public_**: [Alpha-5.3](https://github.com/opencardev/crankshaft/releases/latest)
 
 # Alpha
 
-## Alpha5.2 | 
+## Alpha 5.3 | v1-csng-alpha53-buster.zip
+What's new:
+- Minor typo fixes in build scripts due to Buster upgrade
+
+## Alpha5.2 | v1-csng-alpha52-buster.zip
 What's new:
 - Rebuilt using Buster
+- Initial Rpi4 support
 
 ## Alpha5.1 | 2019-08-08-crankshaft-ng-E2B068B.zip
 What's new:
