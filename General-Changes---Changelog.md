@@ -1,6 +1,33 @@
-**_Latest Public_**: [Alpha-5.3](https://github.com/opencardev/crankshaft/releases/latest)
+**_Latest Public_**: [Alpha-7](https://github.com/opencardev/crankshaft/releases/latest)
 
 # Alpha
+
+## Alpha 7 | 2020-10-26-crankshaft-ng-f8d7ba3.zip
+Rebuilt OpenAuto, AASDK and QT5 from Prebuilts.
+
+### Fixes
+- Crash on Waveshare screen, and other screens #371 #385
+- MD5/SHA/SHA256 generation
+- version display in cs base tab
+- Crash on X11 #366 
+- X11 display issue #308
+
+### Enhancements
+- Rotary Controls #122
+
+### AASDK/OpenAuto
+Applied fixes for:
+- PlayStore
+
+## Alpha 6 | unreleased
+Rebuilt OpenAuto, AASDK and QT5 from Prebuilts.
+
+### Enhancements
+- Rotary Controls #122
+
+### AASDK/OpenAuto
+Applied fixes for:
+- PlayStore
 
 ## Alpha 5.3 | v1-csng-alpha53-buster.zip
 What's new:
