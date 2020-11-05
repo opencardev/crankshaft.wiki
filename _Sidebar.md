@@ -7,6 +7,7 @@
   * [Brightness Sensor](https://github.com/opencardev/crankshaft/wiki/Brightness-Sensor)
   * [TSL2591 Brightness Sensor](https://github.com/opencardev/crankshaft/wiki/TSL2591)
   * [Supported RPI's](https://github.com/opencardev/crankshaft/wiki/Supported-RPi's)
+  * [Specific Screen Configurations](https://github.com/opencardev/crankshaft/wiki/Specific-Configurations-for-certain-screens)
 * Configuration
   * [Audio Setup](https://github.com/opencardev/crankshaft/wiki/Audio-Setup)
   * [Custom Buttons](https://github.com/opencardev/crankshaft/wiki/Custom-Buttons)
