@@ -1,6 +1,33 @@
-**_Latest Public_**: [Alpha-7](https://github.com/opencardev/crankshaft/releases/latest)
+**_Latest Public_**: [Alpha-7.2](https://github.com/opencardev/crankshaft/releases/latest)
 
 # Alpha
+
+## Alpha 7.2 | 2021-02-09-crankshaft-ng-d5fffdd.zip
+Extended support for TSL 2561 to include 2591
+WIFI AA Fixes
+
+## Hardware configurations
+
+Some screens require manual configuration please check [Wiki](https://github.com/opencardev/crankshaft/wiki/Specific-Configurations-for-certain-screens) for specifics
+TSL 2561 support is the default using address 0x29 as shown below. To switch to TSL2591 change the setting LIGHTSENSOR_TYPE='TSL2691'
+```bash
+# LightSensor
+LIGHTSENSOR_TYPE='TSL2561' # Allowed Values TSL2561 TSL2591
+# the address of TSL2561/TSL2591 can be
+# 0x29, 0x39 or 0x49
+TSL_I2C_BUS=1
+TSL_ADDR=0x29
+```
+
+## Fixes
+- Wifi AA not working #389 #443
+
+## Enhancements
+- TSL 2561/2591 Support #436
+
+## AASDK/OpenAuto
+Applied fixes for:
+- None
 
 ## Alpha 7 | 2020-10-26-crankshaft-ng-f8d7ba3.zip
 Rebuilt OpenAuto, AASDK and QT5 from Prebuilts.
