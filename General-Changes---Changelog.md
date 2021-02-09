@@ -21,6 +21,7 @@ TSL_ADDR=0x29
 
 ## Fixes
 - Wifi AA not working #389 #443
+- Debug mode not working #444 
 
 ## Enhancements
 - TSL 2561/2591 Support #436
