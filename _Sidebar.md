@@ -1,7 +1,10 @@
 ## Crankshaft NG
 * [Home](https://github.com/opencardev/crankshaft/wiki)
+* [Roadmap](https://github.com/opencardev/crankshaft/wiki/roadmap)
 * [General Changes / Changelog](https://github.com/opencardev/crankshaft/wiki/General-Changes---Changelog)
 * [Installing / Updating](https://github.com/opencardev/crankshaft/wiki/Installing-and-Updating)
+* When Issue occur
+  * [Crash Diagnosis](https://github.com/opencardev/crankshaft/wiki/Crash-diagnosis)
 * Hardware
   * [Bluetooth](https://github.com/opencardev/crankshaft/wiki/Bluetooth)
   * [Brightness Sensor](https://github.com/opencardev/crankshaft/wiki/Brightness-Sensor)
