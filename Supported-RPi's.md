@@ -5,7 +5,11 @@ Supported:
 - Raspberry Pi 3A
 - Raspberry Pi 2
 
-If using a RPI Pi 3A, you need to edit config.txt to change the GPU_MEM to 128
+If using a RPI Pi 3A or Zero 2 W, you need to edit config.txt to change the GPU_MEM to 128
+
+Untested:
+
+- Raspberry Pi Zero 2 W
 
 Not Supported:
 
