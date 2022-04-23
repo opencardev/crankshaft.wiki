@@ -8,12 +8,12 @@ Wallpaper 💖
 
 From image 2018-03-09 (alpha 0.1.7) on, to use a wallpaper for the "plug the phone in" screen, simply put a PNG file named `wallpaper.png` (it might be case sensitive, the `.png` is lowercase, be careful) to the `boot` partition and inside the `crankshaft`  folder. If you use Windows, `boot` is only partition your computer can see when you plug in your Cranskshaft SD card. Just drag the PNG file into the folder and enjoy your beautiful car screen :)
 
-The wallpaper should have the dimensions 800px*480px (if you use the official screen), or whatever your screen resolution is.
+The wallpaper should have the dimensions 800 &times; 480&nbsp;px (if you use the official screen), or whatever your screen resolution is.
 
 GPIO triggers for Open Auto actions
 --
 
-You can add GPIO buttons to do really cool things. You can use physical buttons to adjust the volume or brightness or to activate the "OK Google" Assistant. Note that all the GPIO pins are customizable. Volume control by GPIO is enabled by default, but everything else requires you to open the `/boot/crankshaft/gpio2kbd.cfg` and uncomment a single line.
+You can add GPIO buttons to do really cool things. You can use physical buttons to adjust the volume or brightness or to activate the *OK Google* Assistant. Note that all the GPIO pins are customizable. Volume control by GPIO is enabled by default, but everything else requires you to open the `/boot/crankshaft/gpio2kbd.cfg` and uncomment a single line.
 
 Here is one example:
 
