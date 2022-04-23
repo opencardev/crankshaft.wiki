@@ -18,9 +18,9 @@ Write the Crankshaft image (later than 2018-03-10) on a microSD card. Connect th
 
 I see a lightning bolt in the upper right corner. What is it for?
 -------------
-The lighting bolt comes from the Raspberry Pi firmware and indicates the Pi is currently being underpowered. Make sure you have a good power supply and/or USB cable. A 5V, 2.5A power supply is recommended for the Raspberry Pi 3.
+The lighting bolt comes from the Raspberry Pi firmware and indicates the Pi is currently being underpowered. Make sure you have a good power supply and/or USB cable. A 5&nbsp;V, 2.5&nbsp;A power supply is recommended for the Raspberry Pi 3.
 
-Why should I purchase an 800x480 resolution screen instead of a higher resolution 1024x600 screen?
+Why should I purchase an 800 × 480 resolution screen instead of a higher resolution 1024 × 600 screen?
 ------------
 Android Auto only supports a few fixed resolutions, of which 600p is not an option.  A scaled 480p video stream fromvthe phone will look worse on a 600p screen because 600 is not an integer multiple of 480.  The known supported resolutions of Android Auto are as follows:
 - 480p
@@ -38,8 +38,8 @@ Crankshaft is in an early stage of development so, where possible, bugs get prio
 
 Personally, Huan is currently writing his thesis so he might get extremely busy and none of the things that he promised to do might happen at a reasonable time at all. However, this project is hoping to get to a point that anyone can build the system automatically, so Huan can step down from being the dictator who releases new versions of Crankshaft.
 
-## Can I access On Board Diagnostics (OBD) whilst using Crankshaft?
+## Can I access On-board Diagnostics (OBD) whilst using Crankshaft?
 
 Emil Borconi Szedressy, an XDA Forums "Recognized Developer", has created [OBD2 for AA](https://labs.xda-developers.com/store/app/uk.co.boconi.emil.obd2aa): a plugin for the Pro version of Torque, a popular OBD interfacing app for Android. 
 
-In the Crankshaft SubReddit, at least [one user has reported](https://www.reddit.com/r/crankshaft/comments/9f5eyk/using_canutils_with_crankshaft/e5wnhje) using OBD2 for AA successfully within a Crankshaft setup, although this is limited to six gauges.
+In the Crankshaft sub-Reddit, at least [one user has reported](https://www.reddit.com/r/crankshaft/comments/9f5eyk/using_canutils_with_crankshaft/e5wnhje) using OBD2 for AA successfully within a Crankshaft setup, although this is limited to six gauges.
