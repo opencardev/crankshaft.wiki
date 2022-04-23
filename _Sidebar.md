@@ -35,10 +35,10 @@
     * [IQAudio Soundcard](https://github.com/opencardev/crankshaft/wiki/IQAudio-Soundcard)
   * [Ignition Switch Integration](https://github.com/opencardev/crankshaft/wiki/Boot,-reboot-and-shutdown-the-Pi-with-ignition-key)
   * [Use Bluetooth Stereo](https://github.com/opencardev/crankshaft/wiki/Using-your-Bluetooth-stereo)
-  * [Customised Display](https://github.com/opencardev/crankshaft/wiki/Custom-touchscreens)
+  * [Customized Display](https://github.com/opencardev/crankshaft/wiki/Custom-touchscreens)
 * Software and Settings
   * [About the Settings Menu](https://github.com/opencardev/crankshaft/wiki/Understanding-OpenAuto-Settings)
-  * [Customising Crankshaft](https://github.com/opencardev/crankshaft/wiki/Customizing-Crankshaft)
+  * [Customizing Crankshaft](https://github.com/opencardev/crankshaft/wiki/Customizing-Crankshaft)
 * For Advanced Users
   * [Console Mode](https://github.com/opencardev/crankshaft/wiki/Crankshaft-dev-mode)
   * [Berryboot Bootloader](https://github.com/opencardev/crankshaft/wiki/Crankshaft-and-Berryboot)
