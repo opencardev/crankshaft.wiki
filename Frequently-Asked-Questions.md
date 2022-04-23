@@ -22,7 +22,7 @@ The lighting bolt comes from the Raspberry Pi firmware and indicates the Pi is c
 
 Why should I purchase an 800 × 480 resolution screen instead of a higher resolution 1024 × 600 screen?
 ------------
-Android Auto only supports a few fixed resolutions, of which 600p is not an option.  A scaled 480p video stream fromvthe phone will look worse on a 600p screen because 600 is not an integer multiple of 480.  The known supported resolutions of Android Auto are as follows:
+Android Auto only supports a few fixed resolutions, of which 600p is not an option.  A scaled 480p video stream from the phone will look worse on a 600p screen because 600 is not an integer multiple of 480.  The known supported resolutions of Android Auto are as follows:
 - 480p
 - 720p (requires dev mode enabled)
 - 1080p (requires dev mode enabled)
