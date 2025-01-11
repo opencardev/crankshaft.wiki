@@ -5,6 +5,7 @@
 * [Installing / Updating](https://github.com/opencardev/crankshaft/wiki/Installing-and-Updating)
 * When Issue occur
   * [Crash Diagnosis](https://github.com/opencardev/crankshaft/wiki/Crash-diagnosis)
+  * [Running in VNC](https://github.com/opencardev/crankshaft/wiki/Running-in-VNC)
 * Hardware
   * [Bluetooth](https://github.com/opencardev/crankshaft/wiki/Bluetooth)
   * [Brightness Sensor](https://github.com/opencardev/crankshaft/wiki/Brightness-Sensor)
