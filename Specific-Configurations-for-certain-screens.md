@@ -29,3 +29,10 @@ hdmi_mode=87
 hdmi_cvt 800 480 60 6 0 0 0
 hdmi_drive=1
 ```
+
+## 7 inch Offical RPI screen v1 on a RPI5
+
+* Add the following to config.txt
+```bash
+dtoverlay=vc4-kms-dsi-7inch,sizex=400,invx,invy
+```
